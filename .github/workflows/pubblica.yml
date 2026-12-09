@@ -1,0 +1,46 @@
+name: Pubblica post
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # ogni 15 minuti
+  workflow_dispatch:          # pulsante "Run workflow" per lanciarlo a mano
+  push:
+    paths:
+      - "post/**"             # appena arrivano post nuovi manda subito le anteprime
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa dipendenze
+        run: pip install requests
+
+      - name: Anteprime e pubblicazione
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python bot/pubblica.py
+
+      - name: Salva lo stato
+        run: |
+          git config user.name "hp-fanclub-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add stato/stato.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Aggiorna stato [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

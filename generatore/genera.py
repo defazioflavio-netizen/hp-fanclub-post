@@ -1,0 +1,206 @@
+"""Genera le immagini e il file post.json di un post a partire da una "scheda" JSON.
+
+Uso:  python generatore/genera.py scheda.json
+La scheda descrive testi e illustrazione (SVG); questo script impagina tutto nello
+stile del fan club (blu notte e oro, 1080x1350) e salva in post/<data>/<slot>/.
+Serve Google Chrome/Chromium (headless) e Pillow.
+"""
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+
+from PIL import Image
+
+RADICE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CSS = os.path.join(RADICE, "generatore", "modelli", "base.css")
+HANDLE = "@harry_potter_fanclub_italiano"
+W, H = 1080, 1350
+
+SFONDI = {
+    "notte": "radial-gradient(900px 700px at 50% 30%,#3a2f6b 0%,#1a1438 45%,#0a0816 100%)",
+    "candela": "radial-gradient(900px 800px at 50% 25%,#4a3a22 0%,#22180e 50%,#0d0905 100%)",
+    "cielo": "radial-gradient(1000px 800px at 50% 20%,#1d3a5c 0%,#0e1b30 50%,#060a14 100%)",
+    "rubino": "radial-gradient(1100px 800px at 50% 0%,#4a1420 0%,#220a12 55%,#0e0508 100%)",
+    "smeraldo": "radial-gradient(1000px 800px at 50% 20%,#143a2c 0%,#0b1f18 50%,#050c09 100%)",
+}
+
+
+def oro(testo):
+    """Il testo tra *asterischi* diventa dorato; tutto il resto viene messo in sicurezza."""
+    t = html.escape(testo or "")
+    return re.sub(r"\*(.+?)\*", r'<span class="oro">\1</span>', t)
+
+
+def grassetto(testo):
+    t = html.escape(testo or "")
+    return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
+
+
+def pagina(corpo, stile="", sfondo="notte"):
+    return f"""<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="file://{CSS}">
+<style>.s{{background:{SFONDI.get(sfondo, SFONDI['notte'])}}}{stile}</style></head>
+<body><div class="s"><div class="cornice"></div>{corpo}</div></body></html>"""
+
+
+def svg_sicuro(svg):
+    svg = (svg or "").strip()
+    if not svg.startswith("<svg"):
+        return ""
+    # niente script o riferimenti esterni dentro le illustrazioni
+    svg = re.sub(r"<script.*?</script>", "", svg, flags=re.S | re.I)
+    svg = re.sub(r"\son\w+=\"[^\"]*\"", "", svg)
+    svg = re.sub(r"(href|xlink:href)=\"(?!#)[^\"]*\"", "", svg)
+    return svg
+
+
+# ------------------------------------------------------------------ modelli
+def quiz_domanda(s, versione):
+    opz = "".join(f'<div class="o"><span>{l}</span>{html.escape(t)}</div>'
+                  for l, t in zip("ABCD", s["opzioni"]))
+    if versione == "facebook":
+        piede = ('<div class="piede"><div>Scrivi la lettera nei commenti 👇</div>'
+                 '<div class="fb">Risposta su Instagram</div></div>')
+    else:
+        piede = '<div class="piede"><div>Scrivi la lettera nei commenti 👇</div><div class="sw">Scorri ➜</div></div>'
+    lunghe = max(len(t) for t in s["opzioni"]) > 16
+    stile = f"""
+.ill{{height:460px;margin-top:20px;display:flex;justify-content:center;align-items:center}}
+.ill svg{{width:460px;height:460px}}
+h1{{font-size:{66 if len(s['domanda']) > 60 else 72}px;margin-top:8px;text-align:center}}
+.opz{{display:grid;grid-template-columns:{'1fr' if lunghe else '1fr 1fr'};gap:{14 if lunghe else 20}px;margin-top:{30 if lunghe else 44}px}}
+.o{{display:flex;align-items:center;gap:20px;padding:{14 if lunghe else 22}px 24px;border-radius:22px;background:#ffffff0d;border:2px solid #ffffff1f;font:500 {32 if lunghe else 36}px "Poppins";white-space:nowrap;overflow:hidden}}
+.o span{{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 30px "Cardo",serif;color:#0a0816;background:linear-gradient(180deg,#fff1c1,#c9a24d)}}
+.fb{{font:600 26px "Poppins";color:#0a0816;background:#e6c26e;padding:10px 22px;border-radius:999px;white-space:nowrap}}"""
+    if lunghe:
+        stile += ".ill{height:360px}.ill svg{width:360px;height:360px}"
+    corpo = (f'<div class="tag">☕ Quiz del buongiorno <i></i> ✦</div>'
+             f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
+             f'<h1>{oro(s["domanda"])}</h1><div class="opz">{opz}</div>{piede}')
+    return pagina(corpo, stile, s.get("sfondo", "notte"))
+
+
+def quiz_risposta(s):
+    lettera = s["corretta"].upper()
+    testo_giusto = s["opzioni"]["ABCD".index(lettera)]
+    righe = "".join(f'<div class="r">✨ {grassetto(t)}</div>' for t in s.get("spiegazioni", [])[:3])
+    stile = """
+.lettera{margin-top:56px;width:250px;height:250px;border-radius:50%;display:grid;place-items:center;align-self:center;font:700 160px "Cardo",serif;color:#0a0816;background:radial-gradient(circle at 35% 30%,#fff6d6,#e6c26e 45%,#8a6219);box-shadow:0 0 120px #e6c26e55}
+h2{font:700 80px/1.1 "Cardo",serif;text-align:center;margin-top:36px}
+.sub{font:400 32px/1.45 "Poppins";color:#ded3bb;text-align:center;margin-top:14px}
+.lista{margin-top:34px;display:grid;gap:14px}
+.r{font:400 31px/1.4 "Poppins";color:#ded3bb;padding:16px 24px;border-radius:18px;background:#ffffff0a;border:1px solid #ffffff1a}
+.r b{color:#fff1c1;font-weight:600}"""
+    corpo = (f'<div class="tag">✦ Risposta <i></i> quiz del buongiorno</div><div class="lettera">{lettera}</div>'
+             f'<h2 class="oro">{html.escape(testo_giusto)}</h2><div class="sub">{grassetto(s.get("spiegazione", ""))}</div>'
+             f'<div class="lista">{righe}</div>'
+             '<div class="piede"><div>Hai indovinato? ✨</div><div><b>Segui</b> per il quiz di domani</div></div>')
+    return pagina(corpo, stile, s.get("sfondo", "notte"))
+
+
+def curiosita(s):
+    stile = """
+.ill{height:540px;display:flex;justify-content:center;align-items:center;margin-top:10px}
+.ill svg{width:540px;height:540px}
+h1{font-size:70px;text-align:center;margin-top:0}
+p{font:400 35px/1.5 "Poppins";color:#e6dcc4;text-align:center;margin-top:24px}"""
+    corpo = (f'<div class="tag">✦ Lo sapevi che…? <i></i> curiosità</div>'
+             f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
+             f'<h1>{oro(s["titolo"])}</h1><p>{grassetto(s["testo"])}</p>'
+             f'<div class="piede"><div>{html.escape(s.get("chiusura", "Te lo ricordavi? ✨"))}</div><div><b>{HANDLE}</b></div></div>')
+    return pagina(corpo, stile, s.get("sfondo", "candela"))
+
+
+def notizia(s):
+    info = "".join(f'<div><b>{html.escape(v)}</b>{html.escape(e)}</div>' for v, e in s.get("info", [])[:3])
+    grande = ""
+    if s.get("grande"):
+        grande = (f'<div class="cd"><b class="oro">{html.escape(s["grande"])}</b>'
+                  f'<span>{html.escape(s.get("sotto_grande", ""))}</span></div>')
+    stile = """
+.ill{height:420px;display:flex;justify-content:center;align-items:center;margin-top:20px;position:relative}
+.ill svg{width:900px;height:420px}
+.cd{position:absolute;top:110px;text-align:center;width:100%}
+.cd b{display:block;font:700 200px/1 "Cardo",serif}
+.cd span{font:600 34px "Poppins";letter-spacing:10px;color:#e6c26e}
+h1{font-size:66px;text-align:center;margin-top:26px}
+p{font:400 32px/1.45 "Poppins";color:#d9e2ee;text-align:center;margin-top:18px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.info div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:20px 10px;text-align:center;font:400 27px/1.35 "Poppins";color:#d9e2ee}
+.info b{display:block;font:700 44px "Cardo",serif;color:#fff1c1}
+.badge{align-self:center;margin-top:10px;font:700 26px "Poppins";color:#fff;background:#c4122f;border-radius:8px;padding:6px 16px;letter-spacing:3px}"""
+    badge = f'<div class="badge">{html.escape(s["badge"])}</div>' if s.get("badge") else ""
+    testo = f'<p>{grassetto(s["testo"])}</p>' if s.get("testo") else ""
+    corpo = (f'<div class="tag">✦ Notizia del giorno <i></i> {html.escape(s.get("etichetta", "mondo magico"))}</div>'
+             f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}{grande}</div>{badge}'
+             f'<h1>{oro(s["titolo"])}</h1>{testo}'
+             + (f'<div class="info">{info}</div>' if info else "")
+             + f'<div class="piede"><div>{html.escape(s.get("chiusura", "Che ne pensi? 👇"))}</div><div><b>{HANDLE}</b></div></div>')
+    return pagina(corpo, stile, s.get("sfondo", "cielo"))
+
+
+# ------------------------------------------------------------------ rendering
+def trova_chrome():
+    for nome in ("google-chrome", "chromium", "chromium-browser", "google-chrome-stable"):
+        p = shutil.which(nome)
+        if p:
+            return p
+    sys.exit("Chrome/Chromium non trovato")
+
+
+def renderizza(html_testo, uscita_jpg):
+    with tempfile.TemporaryDirectory() as tmp:
+        f_html = os.path.join(tmp, "p.html")
+        f_png = os.path.join(tmp, "p.png")
+        with open(f_html, "w", encoding="utf-8") as f:
+            f.write(html_testo)
+        subprocess.run([trova_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                        "--force-device-scale-factor=1", f"--window-size={W},{H}", "--virtual-time-budget=2500",
+                        "--allow-file-access-from-files", f"--screenshot={f_png}", "file://" + f_html],
+                       check=True, capture_output=True, timeout=120)
+        im = Image.open(f_png).convert("RGB")
+        if im.size != (W, H):
+            im = im.resize((W, H))
+        # controllo: niente zone bianche dovute a testo che esce dai bordi
+        bianchi = sum(1 for x in range(0, W, 10) for y in range(0, H, 10) if im.getpixel((x, y)) == (255, 255, 255))
+        if bianchi > 20:
+            raise RuntimeError(f"{uscita_jpg}: {bianchi} punti bianchi, probabilmente un testo troppo lungo")
+        im.save(uscita_jpg, "JPEG", quality=92, optimize=True)
+
+
+def genera(scheda):
+    s = scheda
+    cartella = os.path.join(RADICE, "post", s["data"], s["slot"])
+    os.makedirs(cartella, exist_ok=True)
+    risultato = {"data": s["data"], "slot": s["slot"], "orario": s["orario"], "tipo": s["tipo"],
+                 "argomento": s.get("argomento", ""), "didascalia": s["didascalia_ig"], "immagini": []}
+    if s["tipo"] == "quiz":
+        renderizza(quiz_domanda(s, "instagram"), os.path.join(cartella, "1.jpg"))
+        renderizza(quiz_risposta(s), os.path.join(cartella, "2.jpg"))
+        renderizza(quiz_domanda(s, "facebook"), os.path.join(cartella, "facebook.jpg"))
+        risultato["immagini"] = ["1.jpg", "2.jpg"]
+        risultato["facebook"] = {"immagine": "facebook.jpg", "testo": s.get("didascalia_fb", "")}
+    elif s["tipo"] == "curiosita":
+        renderizza(curiosita(s), os.path.join(cartella, "1.jpg"))
+        risultato["immagini"] = ["1.jpg"]
+    elif s["tipo"] == "notizia":
+        renderizza(notizia(s), os.path.join(cartella, "1.jpg"))
+        risultato["immagini"] = ["1.jpg"]
+        risultato["fonti"] = s.get("fonti", [])
+    else:
+        sys.exit("tipo sconosciuto: " + s["tipo"])
+    with open(os.path.join(cartella, "post.json"), "w", encoding="utf-8") as f:
+        json.dump(risultato, f, ensure_ascii=False, indent=2)
+    with open(os.path.join(cartella, "scheda.json"), "w", encoding="utf-8") as f:
+        json.dump(s, f, ensure_ascii=False, indent=2)
+    print("creato:", cartella, risultato["immagini"])
+
+
+if __name__ == "__main__":
+    with open(sys.argv[1], encoding="utf-8") as f:
+        genera(json.load(f))

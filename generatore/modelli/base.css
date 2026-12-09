@@ -1,0 +1,18 @@
+*{margin:0;box-sizing:border-box}
+html{background:#0a0816;overflow:hidden;width:1080px;height:1350px}
+body{width:1080px;height:1350px;overflow:hidden;font-family:"Poppins",sans-serif;color:#f3e9d2}
+.s{position:relative;width:1080px;height:1350px;padding:90px 90px 80px;display:flex;flex-direction:column;
+ background:radial-gradient(1200px 800px at 50% -10%,#2b2350 0%,#141029 45%,#0a0816 100%)}
+.s::before{content:"";position:absolute;inset:0;opacity:.55;background-image:
+ radial-gradient(2px 2px at 120px 160px,#fff8 50%,transparent),radial-gradient(1.5px 1.5px at 860px 120px,#fff9 50%,transparent),
+ radial-gradient(2px 2px at 960px 420px,#fff6 50%,transparent),radial-gradient(1.5px 1.5px at 200px 620px,#fff7 50%,transparent),
+ radial-gradient(2px 2px at 700px 260px,#fff5 50%,transparent),radial-gradient(1.5px 1.5px at 420px 90px,#fff8 50%,transparent),
+ radial-gradient(1.5px 1.5px at 980px 900px,#fff6 50%,transparent),radial-gradient(2px 2px at 80px 1000px,#fff5 50%,transparent)}
+.cornice{position:absolute;inset:34px;border:2px solid #c9a24d66;border-radius:28px;pointer-events:none}
+.tag{font:600 30px "Poppins";letter-spacing:8px;color:#e6c26e;text-transform:uppercase;display:flex;align-items:center;gap:18px}
+.tag i{flex:1;height:2px;background:linear-gradient(90deg,#e6c26e,transparent)}
+.oro{background:linear-gradient(180deg,#fff1c1 0%,#e6c26e 45%,#a87a26 100%);-webkit-background-clip:text;color:transparent}
+h1{font:700 86px/1.08 "Cardo",serif;margin-top:40px}
+.piede{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font:500 26px "Poppins";color:#cdbf9f}
+.piede b{color:#e6c26e;font-weight:600}
+.sw{font:600 26px "Poppins";color:#0a0816;background:#e6c26e;padding:10px 22px;border-radius:999px}
