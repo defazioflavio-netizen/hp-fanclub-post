@@ -1,0 +1,1 @@
+Qui vengono salvati i post pronti (immagini + testi), una cartella per giorno.
