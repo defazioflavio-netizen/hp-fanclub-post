@@ -76,9 +76,9 @@ def quiz_domanda(s, versione):
     opz = "".join(f'<div class="o"><span>{l}</span>{html.escape(t)}</div>'
                   for l, t in zip("ABCD", s["opzioni"]))
     if versione == "facebook":
-        piede = cta("💬 Scrivi la lettera nei commenti", f"📸 La risposta è su Instagram: <b>{HANDLE}</b>")
+        piede = cta("💬 Scrivi la lettera nei commenti!", f"📸 La risposta è su Instagram: <b>{HANDLE}</b>")
     else:
-        piede = cta("💬 Scrivi la lettera nei commenti", "poi <b>scorri ➜</b> per scoprire la risposta")
+        piede = cta("💬 Scrivi la lettera nei commenti!", "poi <b>scorri ➜</b> per scoprire la risposta")
     lunghe = max(len(t) for t in s["opzioni"]) > 16
     stile = f"""
 .ill{{height:400px;margin-top:14px;display:flex;justify-content:center;align-items:center}}
@@ -90,9 +90,14 @@ h1{{font-size:{66 if len(s['domanda']) > 60 else 72}px;margin-top:8px;text-align
 .fb{{font:600 26px "Poppins";color:#0a0816;background:#e6c26e;padding:10px 22px;border-radius:999px;white-space:nowrap}}"""
     if lunghe:
         stile += ".ill{height:300px}.ill svg{width:300px;height:300px}"
-    corpo = (f'<div class="tag">☕ Quiz del buongiorno <i></i> ✦</div>'
+    stile += """
+.centro{flex:1;display:flex;flex-direction:column;justify-content:center}
+.centro .cta{margin-top:44px}
+.centro .cta .grande{font-size:52px;padding:22px 48px;background:linear-gradient(180deg,#e6c26e,#b8862b);color:#140f05;border:none;box-shadow:0 8px 40px #e6c26e55}
+.centro .cta .piccolo{font-size:30px}"""
+    corpo = (f'<div class="tag">☕ Quiz del buongiorno <i></i> ✦</div><div class="centro">'
              f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
-             f'<h1>{oro(s["domanda"])}</h1><div class="opz">{opz}</div>{piede}')
+             f'<h1>{oro(s["domanda"])}</h1><div class="opz">{opz}</div>{piede}</div>')
     return pagina(corpo, stile, s.get("sfondo", "notte"))
 
 
