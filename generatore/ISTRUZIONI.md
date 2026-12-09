@@ -27,7 +27,7 @@ Se una cartella `post/<data>/<slot>/` esiste già, non rifarla.
 
 ## Illustrazioni SVG
 - Stile: vettoriale pulito, gradienti morbidi, palette **oro/crema** (#fff1c1, #e6c26e, #c9a24d) su sfondi scuri, con piccoli accenti di colore (rosso sigillo #9e1b22, verde pozione #7cf2b0, legno #5a3d22). Aggiungi qualche stellina dorata.
-- `viewBox="0 0 400 400"` per quiz e curiosità; `viewBox="0 0 900 420"` per le notizie (scena larga, ad esempio una silhouette di castello o un cielo).
+- Quiz: `viewBox="0 0 400 400"`, con un soggetto centrale. Curiosità e notizie: scena completa 940×520 o 940×560 (vedi sotto).
 - **Scrivi sempre gli attributi tra virgolette** (`width="10"`, non `width=10`) e chiudi ogni tag. Niente immagini esterne, font o script.
 
 ## La scheda (JSON) da passare a `python generatore/genera.py scheda.json`
@@ -45,25 +45,31 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
 - Domanda: massimo circa 70 caratteri. Opzioni: massimo circa 22 caratteri ciascuna. La posizione della risposta giusta cambia di giorno in giorno.
 - `spiegazioni`: una riga per ciascuna delle 3 opzioni sbagliate, massimo circa 50 caratteri.
 
-### curiosita
+### curiosita (sfondo dorato, fisso)
 ```json
-{"tipo":"curiosita","titolo":"Le lettere arrivarono persino *dentro le uova*",
- "testo":"Nel primo libro, mentre zio Vernon cerca di bloccare le lettere di Hogwarts…",
- "chiusura":"Te lo ricordavi? 🥚", "didascalia_ig":"…"}
+{"tipo":"curiosita","titolo":"Le lettere di Hogwarts arrivarono *dentro le uova!*",
+ "testo":"Nel primo libro, mentre zio Vernon cerca di bloccarle, le lettere arrivano anche **arrotolate dentro le uova** consegnate a casa!",
+ "chiusura":"🥚 Te lo ricordavi?", "illustrazione_svg":"<svg viewBox=\"0 0 940 520\" …>", "didascalia_ig":"…", "didascalia_fb":"…"}
 ```
-- Titolo: massimo circa 55 caratteri. Testo: massimo circa 230 caratteri.
-- `chiusura`: è la **call to action grande e centrata** in fondo all'immagine. Deve essere una domanda breve che inviti a commentare (massimo circa 32 caratteri, con 1 emoji).
+- `titolo`: si deve capire **subito, anche dalla miniatura nel feed**, di cosa parla il post (massimo circa 60 caratteri, la parte chiave tra *asterischi*).
+- `testo`: una riga di dettaglio (massimo circa 140 caratteri).
+- `sopratitolo` (facoltativo): una riga dorata in maiuscolo sopra il titolo.
+- Per la promo Pampling si può aggiungere `"sfondo":"rubino"` ed `"etichetta_grande":"🧦 PAMPLING"`.
 
-### notizia
+### notizia (sfondo blu, fisso)
 ```json
-{"tipo":"notizia","etichetta":"serie tv","badge":"HBO MAX","grande":"-15","sotto_grande":"GIORNI",
- "titolo":"La nuova serie arriva *a Natale*","testo":"(facoltativo, massimo circa 150 caratteri)",
- "info":[["25/12","debutto mondiale"],["2","episodi subito"],["8","episodi in tutto"]],
- "chiusura":"La guarderai a Natale? 🎄","fonti":["https://…"],"didascalia_ig":"…"}
+{"tipo":"notizia","sopratitolo":"SERIE HBO DI HARRY POTTER","titolo":"arriva tra *16* giorni",
+ "dettagli":"📅 **25 dicembre** · primi **2 episodi** subito su HBO Max · **8** in tutto",
+ "chiusura":"🎄 La guarderai a Natale?","fonti":["https://…"], "illustrazione_svg":"<svg viewBox=\"0 0 940 560\" …>", "didascalia_ig":"…", "didascalia_fb":"…"}
 ```
-- `grande`/`sotto_grande` facoltativi: usali per un numero d'impatto (conto alla rovescia, anni, ecc.). Se non ci sono, l'illustrazione resta da sola.
-- `info`: da 0 a 3 riquadri, valori brevi.
-- `chiusura`: call to action grande e centrata, cioè una domanda breve che inviti a commentare (massimo circa 32 caratteri, con 1 emoji).
+- `sopratitolo`: **di cosa si parla**, in maiuscolo e breve (massimo circa 28 caratteri), ad esempio "SERIE HBO DI HARRY POTTER", "HOGWARTS LEGACY 2", "MOSTRA A MILANO".
+- `titolo`: **la notizia** in pochissime parole (massimo circa 30 caratteri). Il numero o la parola chiave tra *asterischi* diventa rossa.
+- `dettagli`: una riga con le informazioni essenziali (massimo circa 90 caratteri).
+
+### Regole comuni a curiosità e notizie
+- `chiusura` è la **call to action**: il pulsante dorato centrale, a cui il generatore aggiunge sotto "Scrivilo nei commenti 👇". Deve essere una domanda breve che inviti a commentare, con 1 emoji all'inizio (massimo circa 30 caratteri).
+- **L'illustrazione è una scena completa**, non un'icona: un ambiente con più elementi, luce, profondità e primo piano/sfondo, che racconti l'argomento a colpo d'occhio. Per esempio un soggiorno natalizio con la TV accesa sul castello, una tavola con uova e lettere che volano, una biblioteca a lume di candela, un binario con treno a vapore e fumo, un'aula di pozioni con calderoni.
+- `viewBox="0 0 940 520"` (curiosità) o `"0 0 940 560"` (notizia), con sfondo pieno su tutta l'area. Sempre senza personaggi riconoscibili.
 
 ## Didascalie
 **Instagram (`didascalia_ig`)**

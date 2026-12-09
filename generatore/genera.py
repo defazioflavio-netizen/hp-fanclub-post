@@ -119,45 +119,52 @@ h2{font:700 80px/1.1 "Cardo",serif;text-align:center;margin-top:36px}
     return pagina(corpo, stile, s.get("sfondo", "notte"))
 
 
+SCENA_CSS = """
+.s{padding:70px 70px 64px}
+.kick{align-self:center;font:700 26px Poppins;letter-spacing:6px;color:#0a0816;background:#e6c26e;border-radius:999px;padding:8px 22px}
+.centro{flex:1;display:flex;flex-direction:column;justify-content:center}
+.t1{font:700 54px/1.05 Cardo,serif;text-align:center;letter-spacing:1px}
+.t2{font:700 78px/1.05 Cardo,serif;text-align:center;color:#fff;margin-top:6px}
+.scena{margin-top:26px;border-radius:28px;overflow:hidden;box-shadow:0 20px 60px #0008;border:2px solid #e6c26e55;line-height:0}
+.scena svg{width:940px;height:auto;max-height:560px}
+.info{font:400 30px/1.45 Poppins;color:#e6dcc4;text-align:center;margin-top:24px}
+.info b{color:#fff1c1;font-weight:600}
+.centro .cta{margin-top:40px;gap:12px}
+.centro .cta .grande{font:700 44px Poppins;color:#140f05;background:linear-gradient(180deg,#e6c26e,#b8862b);border:none;border-radius:999px;padding:18px 44px;box-shadow:0 8px 40px #e6c26e55}
+.centro .cta .piccolo{font:600 36px Poppins;color:#f3e9d2}
+.handle{text-align:center;font:600 28px Poppins;color:#e6c26e;margin-top:10px}"""
+
+SFONDO_NOTIZIA = "radial-gradient(1000px 800px at 50% 30%,#22305a 0%,#0e1530 55%,#060812 100%)"
+SFONDO_CURIOSITA = "radial-gradient(1000px 800px at 50% 30%,#3a2a18 0%,#1c130a 55%,#0b0704 100%)"
+
+
+def scena(s, etichetta, sopra, titolo_html, extra_css, sfondo):
+    dettagli = s.get("dettagli") or s.get("testo") or ""
+    if not dettagli and s.get("info"):
+        dettagli = " · ".join(f"**{v}** {e}" for v, e in s["info"][:3])
+    sopra_html = f'<div class="t1 oro">{html.escape(sopra)}</div>' if sopra else ""
+    corpo = (f'<div class="kick">{etichetta}</div><div class="centro">{sopra_html}'
+             f'<div class="t2">{titolo_html}</div>'
+             f'<div class="scena">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
+             + (f'<div class="info">{grassetto(dettagli)}</div>' if dettagli else "")
+             + cta(html.escape(s.get("chiusura", "Che ne pensi? 💬")), "Scrivilo nei commenti 👇")
+             + f'</div><div class="handle">{HANDLE}</div>')
+    pag = pagina(corpo, SCENA_CSS + extra_css)
+    return pag.replace(f".s{{background:{SFONDI['notte']}}}", f".s{{background:{sfondo}}}", 1)
+
+
 def curiosita(s):
-    stile = """
-.ill{height:480px;display:flex;justify-content:center;align-items:center;margin-top:10px}
-.ill svg{width:480px;height:480px}
-h1{font-size:70px;text-align:center;margin-top:0}
-p{font:400 35px/1.5 "Poppins";color:#e6dcc4;text-align:center;margin-top:24px}"""
-    corpo = (f'<div class="tag">✦ Lo sapevi che…? <i></i> curiosità</div>'
-             f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
-             f'<h1>{oro(s["titolo"])}</h1><p>{grassetto(s["testo"])}</p>'
-             + cta(html.escape(s.get("chiusura", "Te lo ricordavi? ✨")), f"Rispondi nei commenti · <b>{HANDLE}</b>"))
-    return pagina(corpo, stile, s.get("sfondo", "candela"))
+    sfondo = SFONDI["rubino"] if s.get("sfondo") == "rubino" else SFONDO_CURIOSITA
+    titolo = oro(s["titolo"])
+    css = ".t2{font-size:%dpx}" % (70 if len(s["titolo"]) <= 50 else 62)
+    return scena(s, s.get("etichetta_grande", "🪄 LO SAPEVI CHE…?"), s.get("sopratitolo", ""), titolo, css, sfondo)
 
 
 def notizia(s):
-    info = "".join(f'<div><b>{html.escape(v)}</b>{html.escape(e)}</div>' for v, e in s.get("info", [])[:3])
-    grande = ""
-    if s.get("grande"):
-        grande = (f'<div class="cd"><b class="oro">{html.escape(s["grande"])}</b>'
-                  f'<span>{html.escape(s.get("sotto_grande", ""))}</span></div>')
-    stile = """
-.ill{height:420px;display:flex;justify-content:center;align-items:center;margin-top:20px;position:relative}
-.ill svg{width:900px;height:420px}
-.cd{position:absolute;top:110px;text-align:center;width:100%}
-.cd b{display:block;font:700 200px/1 "Cardo",serif}
-.cd span{font:600 34px "Poppins";letter-spacing:10px;color:#e6c26e}
-h1{font-size:66px;text-align:center;margin-top:26px}
-p{font:400 32px/1.45 "Poppins";color:#d9e2ee;text-align:center;margin-top:18px}
-.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.info div{background:#ffffff0d;border:1px solid #ffffff22;border-radius:20px;padding:20px 10px;text-align:center;font:400 27px/1.35 "Poppins";color:#d9e2ee}
-.info b{display:block;font:700 44px "Cardo",serif;color:#fff1c1}
-.badge{align-self:center;margin-top:10px;font:700 26px "Poppins";color:#fff;background:#c4122f;border-radius:8px;padding:6px 16px;letter-spacing:3px}"""
-    badge = f'<div class="badge">{html.escape(s["badge"])}</div>' if s.get("badge") else ""
-    testo = f'<p>{grassetto(s["testo"])}</p>' if s.get("testo") else ""
-    corpo = (f'<div class="tag">✦ Notizia del giorno <i></i> {html.escape(s.get("etichetta", "mondo magico"))}</div>'
-             f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}{grande}</div>{badge}'
-             f'<h1>{oro(s["titolo"])}</h1>{testo}'
-             + (f'<div class="info">{info}</div>' if info else "")
-             + cta(html.escape(s.get("chiusura", "Che ne pensi? 💬")), f"Rispondi nei commenti · <b>{HANDLE}</b>"))
-    return pagina(corpo, stile, s.get("sfondo", "cielo"))
+    titolo = oro(s["titolo"])
+    css = ".t2 .oro{background:none;-webkit-background-clip:initial;background-clip:initial;color:#ff6b6b}"
+    css += ".t2{font-size:%dpx}" % (84 if len(s["titolo"]) <= 24 else 70)
+    return scena(s, "📰 NOTIZIA", s.get("sopratitolo", ""), titolo, css, SFONDO_NOTIZIA)
 
 
 # ------------------------------------------------------------------ rendering
@@ -176,7 +183,8 @@ def renderizza(html_testo, uscita_jpg):
         with open(f_html, "w", encoding="utf-8") as f:
             f.write(html_testo)
         subprocess.run([trova_chrome(), "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-                        "--force-device-scale-factor=1", f"--window-size={W},{H}", "--virtual-time-budget=2500",
+                        "--force-device-scale-factor=1", f"--window-size={W},{H}", "--virtual-time-budget=5000",
+                        "--run-all-compositor-stages-before-draw",
                         "--allow-file-access-from-files", f"--screenshot={f_png}", "file://" + f_html],
                        check=True, capture_output=True, timeout=120)
         im = Image.open(f_png).convert("RGB")
