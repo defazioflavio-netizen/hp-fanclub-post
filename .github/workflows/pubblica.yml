@@ -2,7 +2,7 @@ name: Pubblica post
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # ogni 15 minuti
+    - cron: "*/15 * * * *"   # ogni 15 minuti ok
   workflow_dispatch:          # pulsante "Run workflow" per lanciarlo a mano
   push:
     paths:
