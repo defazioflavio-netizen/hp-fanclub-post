@@ -25,7 +25,8 @@ TG_CHAT = os.environ.get("TELEGRAM_CHAT_ID", "")
 IG_TOKEN = os.environ.get("IG_TOKEN", "")
 IG_ID = os.environ.get("IG_USER_ID", "17841451857948383")
 REPO = os.environ.get("GITHUB_REPOSITORY", "defazioflavio-netizen/hp-fanclub-post")
-RAMO = os.environ.get("GITHUB_REF_NAME", "main")
+# usa il commit esatto: evita che GitHub serva una versione vecchia (in cache) delle immagini
+RAMO = os.environ.get("GITHUB_SHA") or os.environ.get("GITHUB_REF_NAME", "main")
 GRAPH = "https://graph.facebook.com"
 FINESTRA_ORE = 4  # se un post è in ritardo di più di 4 ore non viene più pubblicato
 
@@ -151,32 +152,34 @@ def manda_riepilogo(stato, posts):
 
 
 def manda_foto(cartella, nomi, didascalia, chiave):
-    """Manda una o più foto: prima tramite URL pubblico, se fallisce caricandole."""
-    media = [{"type": "photo", "media": url_immagine(chiave, n)} for n in nomi]
+    """Manda una o più foto caricandole direttamente (sempre la versione aggiornata);
+    se il caricamento non riesce, usa l'indirizzo pubblico su GitHub."""
+    media = [{"type": "photo", "media": f"attach://f{i}"} for i in range(len(nomi))]
     media[0]["caption"] = didascalia
-    if len(media) == 1:
-        ok = tg("sendPhoto", {"chat_id": TG_CHAT, "photo": media[0]["media"], "caption": didascalia})
-    else:
-        ok = tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)})
-    if ok:
-        return True
     files = {f"f{i}": open(os.path.join(cartella, n), "rb") for i, n in enumerate(nomi)}
     try:
         if len(nomi) == 1:
-            return bool(tg("sendPhoto", {"chat_id": TG_CHAT, "caption": didascalia}, {"photo": files["f0"]}))
-        for i, m in enumerate(media):
-            m["media"] = f"attach://f{i}"
-        return bool(tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}, files))
+            ok = tg("sendPhoto", {"chat_id": TG_CHAT, "caption": didascalia}, {"photo": files["f0"]})
+        else:
+            ok = tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}, files)
     finally:
         for fh in files.values():
             fh.close()
+    if ok:
+        return True
+    media = [{"type": "photo", "media": url_immagine(chiave, n)} for n in nomi]
+    media[0]["caption"] = didascalia
+    if len(media) == 1:
+        return bool(tg("sendPhoto", {"chat_id": TG_CHAT, "photo": media[0]["media"], "caption": didascalia}))
+    return bool(tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}))
 
 
 def manda_anteprima(chiave, cartella, p):
     quando = orario_post(p).strftime("%d/%m alle %H:%M")
     if not manda_foto(cartella, p["immagini"], f"👀 Anteprima Instagram — {quando}", chiave):
         return False
-    testo = (f"<b>{p['tipo'].upper()}</b> — {quando}\n\n{_esc(limita_hashtag(p['didascalia']))}\n\n"
+    nota = "🔄 <b>VERSIONE AGGIORNATA</b>\n" if p.get("aggiornato") else ""
+    testo = (f"{nota}<b>{p['tipo'].upper()}</b> — {quando}\n\n{_esc(limita_hashtag(p['didascalia']))}\n\n"
              "Se non tocchi niente viene pubblicato da solo all'orario.")
     tasti = {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": "ok|" + chiave},
                                   {"text": "❌ Non pubblicare", "callback_data": "no|" + chiave}]]}
