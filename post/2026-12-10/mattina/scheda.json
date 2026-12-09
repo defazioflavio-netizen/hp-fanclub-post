@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-10",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "casa di Luna Lovegood",
+  "domanda": "In quale casa viene smistata *Luna Lovegood*?",
+  "opzioni": [
+    "Tassorosso",
+    "Corvonero",
+    "Grifondoro",
+    "Serpeverde"
+  ],
+  "corretta": "B",
+  "spiegazione": "La casa di chi ama **ingegno e saggezza**: perfetta per una mente originale come quella di Luna.",
+  "spiegazioni": [
+    "**Tassorosso** è la casa di Cedric Diggory",
+    "**Grifondoro** è la casa di Harry, Ron ed Hermione",
+    "**Serpeverde** è la casa di Draco Malfoy"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"g\"><stop offset=\"0\" stop-color=\"#fff6d6\" stop-opacity=\"0.45\"/><stop offset=\"1\" stop-color=\"#fff6d6\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"185\" fill=\"url(#g)\"/><g stroke=\"#e6c26e\" stroke-width=\"5\"><path d=\"M70 90 h100 v60 q0 55 -50 80 q-50 -25 -50 -80Z\" fill=\"#8a1c24\"/><path d=\"M230 90 h100 v60 q0 55 -50 80 q-50 -25 -50 -80Z\" fill=\"#c9a227\"/><path d=\"M70 230 h100 v60 q0 55 -50 80 q-50 -25 -50 -80Z\" fill=\"#1f3f7a\"/><path d=\"M230 230 h100 v60 q0 55 -50 80 q-50 -25 -50 -80Z\" fill=\"#1d5a3a\"/></g><g fill=\"#fff1c1\"><path d=\"M120 130 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z\"/><path d=\"M280 130 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z\"/><path d=\"M120 270 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z\"/><path d=\"M280 270 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z\"/></g><text x=\"200\" y=\"222\" text-anchor=\"middle\" font-family=\"Cardo\" font-weight=\"700\" font-size=\"64\" fill=\"#fff1c1\">?</text></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nIn quale casa viene smistata Luna Lovegood?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE tu, in quale casa saresti? 🏰\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #potterhead #harrypotteritalia #quizharrypotter #lunalovegood #corvonero #hogwarts #smistamento #wizardingworld #magia",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nIn quale casa viene smistata Luna Lovegood?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram!\n👉 instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}

@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "data": "2026-12-09",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "conto alla rovescia serie HBO (-16)"
+ },
+ {
+  "data": "2026-12-10",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "casa di Luna Lovegood"
+ },
+ {
+  "data": "2026-12-09",
+  "slot": "manuale",
+  "tipo": "quiz",
+  "argomento": "Wingardium Leviosa (pubblicato a mano)"
+ }
+]
