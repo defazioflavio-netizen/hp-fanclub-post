@@ -55,11 +55,20 @@ def salva_stato(s):
 
 
 def tg(metodo, dati=None, files=None):
-    r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{metodo}", data=dati, files=files, timeout=60)
-    j = r.json()
-    if not j.get("ok"):
-        print(f"[telegram] {metodo}: {j.get('description')}")
-    return j.get("result")
+    for tentativo in range(3):
+        try:
+            if files:
+                for fh in files.values():
+                    fh.seek(0)
+            r = requests.post(f"https://api.telegram.org/bot{TG_TOKEN}/{metodo}", data=dati, files=files, timeout=60)
+            j = r.json()
+            if not j.get("ok"):
+                print(f"[telegram] {metodo}: {j.get('description')}")
+            return j.get("result")
+        except (requests.RequestException, ValueError) as e:
+            print(f"[telegram] {metodo} tentativo {tentativo + 1}: {e}")
+            time.sleep(3 * (tentativo + 1))
+    return None
 
 
 def avvisa(testo):
@@ -140,28 +149,45 @@ def manda_riepilogo(stato, posts):
     avvisa("\n".join(righe))
 
 
+def manda_foto(cartella, nomi, didascalia, chiave):
+    """Manda una o più foto: prima tramite URL pubblico, se fallisce caricandole."""
+    media = [{"type": "photo", "media": url_immagine(chiave, n)} for n in nomi]
+    media[0]["caption"] = didascalia
+    if len(media) == 1:
+        ok = tg("sendPhoto", {"chat_id": TG_CHAT, "photo": media[0]["media"], "caption": didascalia})
+    else:
+        ok = tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)})
+    if ok:
+        return True
+    files = {f"f{i}": open(os.path.join(cartella, n), "rb") for i, n in enumerate(nomi)}
+    try:
+        if len(nomi) == 1:
+            return bool(tg("sendPhoto", {"chat_id": TG_CHAT, "caption": didascalia}, {"photo": files["f0"]}))
+        for i, m in enumerate(media):
+            m["media"] = f"attach://f{i}"
+        return bool(tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}, files))
+    finally:
+        for fh in files.values():
+            fh.close()
+
+
 def manda_anteprima(chiave, cartella, p):
     quando = orario_post(p).strftime("%d/%m alle %H:%M")
-    files, media = {}, []
-    for i, nome in enumerate(p["immagini"]):
-        files[f"f{i}"] = open(os.path.join(cartella, nome), "rb")
-        media.append({"type": "photo", "media": f"attach://f{i}"})
-    media[0]["caption"] = f"👀 Anteprima Instagram — {quando}"
-    tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}, files)
-    for fh in files.values():
-        fh.close()
+    if not manda_foto(cartella, p["immagini"], f"👀 Anteprima Instagram — {quando}", chiave):
+        return False
     testo = (f"<b>{p['tipo'].upper()}</b> — {quando}\n\n{_esc(p['didascalia'])}\n\n"
              "Se non tocchi niente viene pubblicato da solo all'orario.")
     tasti = {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": "ok|" + chiave},
                                   {"text": "❌ Non pubblicare", "callback_data": "no|" + chiave}]]}
-    tg("sendMessage", {"chat_id": TG_CHAT, "text": testo[:4000], "parse_mode": "HTML",
-                       "reply_markup": json.dumps(tasti)})
+    if not tg("sendMessage", {"chat_id": TG_CHAT, "text": testo[:4000], "parse_mode": "HTML",
+                              "reply_markup": json.dumps(tasti)}):
+        return False
     fb = p.get("facebook")
     if fb:
-        with open(os.path.join(cartella, fb["immagine"]), "rb") as fh:
-            tg("sendPhoto", {"chat_id": TG_CHAT, "caption": f"📘 Per il gruppo Facebook — {quando}\n(salva l'immagine e copia il testo qui sotto)"},
-               {"photo": fh})
+        manda_foto(cartella, [fb["immagine"]],
+                   f"📘 Per il gruppo Facebook — {quando}\n(salva l'immagine e copia il testo qui sotto)", chiave)
         tg("sendMessage", {"chat_id": TG_CHAT, "text": fb["testo"][:4000]})
+    return True
 
 
 def _esc(t):
@@ -230,8 +256,7 @@ def main():
             info["saltato"] = "troppo vecchio"
             continue
         if not info.get("anteprima"):
-            manda_anteprima(chiave, cartella, p)
-            info["anteprima"] = True
+            info["anteprima"] = bool(manda_anteprima(chiave, cartella, p))
         if info.get("pubblicato") or info.get("decisione") == "no" or info.get("saltato"):
             continue
         if adesso >= quando:
