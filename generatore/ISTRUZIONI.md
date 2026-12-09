@@ -69,7 +69,7 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
 - Il contenuto in 1–3 righe. Per il quiz: "Scrivi la tua risposta nei commenti PRIMA di scorrere 👇 Poi scorri ➡️".
 - Una domanda per far commentare.
 - "🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina".
-- 8–12 hashtag pertinenti: sempre #harrypotter #potterhead #harrypotteritalia, più quelli specifici del post.
+- **Massimo 5 hashtag** (limite di Instagram dal dicembre 2025): sempre #harrypotter e #harrypotteritalia, più 3 specifici del post. Meglio pochi e mirati.
 - Per le notizie, cita la fonte a parole ("secondo HBO…").
 
 **Facebook (`didascalia_fb`, solo quiz)**

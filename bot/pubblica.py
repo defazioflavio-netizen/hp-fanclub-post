@@ -8,6 +8,7 @@ Lo stato è salvato in stato/stato.json.
 """
 import json
 import os
+import re
 import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -175,7 +176,7 @@ def manda_anteprima(chiave, cartella, p):
     quando = orario_post(p).strftime("%d/%m alle %H:%M")
     if not manda_foto(cartella, p["immagini"], f"👀 Anteprima Instagram — {quando}", chiave):
         return False
-    testo = (f"<b>{p['tipo'].upper()}</b> — {quando}\n\n{_esc(p['didascalia'])}\n\n"
+    testo = (f"<b>{p['tipo'].upper()}</b> — {quando}\n\n{_esc(limita_hashtag(p['didascalia']))}\n\n"
              "Se non tocchi niente viene pubblicato da solo all'orario.")
     tasti = {"inline_keyboard": [[{"text": "✅ Pubblica", "callback_data": "ok|" + chiave},
                                   {"text": "❌ Non pubblicare", "callback_data": "no|" + chiave}]]}
@@ -216,11 +217,25 @@ def aspetta_pronto(container_id):
     raise RuntimeError("Instagram non ha finito di elaborare il post in tempo")
 
 
+def limita_hashtag(testo, massimo=5):
+    """Instagram accetta al massimo 5 hashtag per post: tiene i primi 5 e toglie gli altri."""
+    visti = []
+
+    def sostituisci(m):
+        if len(visti) < massimo:
+            visti.append(m.group(0))
+            return m.group(0)
+        return ""
+    t = re.sub(r"#\w+", sostituisci, testo or "")
+    return re.sub(r"[ \t]+\n", "\n", re.sub(r"[ \t]{2,}", " ", t)).rstrip()
+
+
 def url_immagine(chiave, nome):
     return f"https://raw.githubusercontent.com/{REPO}/{RAMO}/post/{chiave}/{nome}"
 
 
 def pubblica_instagram(chiave, p):
+    p = dict(p, didascalia=limita_hashtag(p["didascalia"]))
     urls = [url_immagine(chiave, n) for n in p["immagini"]]
     if len(urls) == 1:
         c = ig("POST", f"{IG_ID}/media", image_url=urls[0], caption=p["didascalia"])["id"]
