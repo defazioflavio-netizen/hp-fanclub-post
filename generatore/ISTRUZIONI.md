@@ -72,7 +72,9 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
 - **Massimo 5 hashtag** (limite di Instagram dal dicembre 2025): sempre #harrypotter e #harrypotteritalia, più 3 specifici del post. Meglio pochi e mirati.
 - Per le notizie, cita la fonte a parole ("secondo HBO…").
 
-**Facebook (`didascalia_fb`, solo quiz)**
+**Facebook (`didascalia_fb`, per tutti i post)**
+Per curiosità e notizie: stessa immagine di Instagram, testo breve senza hashtag e con invito a seguire l'account Instagram ("👉 instagram.com/harry_potter_fanclub_italiano").
+Per il quiz:
 "☕ QUIZ DEL BUONGIORNO ✨", la domanda, "A, B, C o D? Scrivi la tua risposta nei commenti 👇", "📸 La risposta la trovi sul nostro Instagram! 👉 instagram.com/harry_potter_fanclub_italiano", e un invito a seguire. Niente hashtag.
 
 ## Promo Pampling

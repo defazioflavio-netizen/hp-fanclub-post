@@ -194,6 +194,8 @@ def genera(scheda):
         risultato["fonti"] = s.get("fonti", [])
     else:
         sys.exit("tipo sconosciuto: " + s["tipo"])
+    if s["tipo"] != "quiz" and s.get("didascalia_fb"):
+        risultato["facebook"] = {"immagine": "1.jpg", "testo": s["didascalia_fb"]}
     with open(os.path.join(cartella, "post.json"), "w", encoding="utf-8") as f:
         json.dump(risultato, f, ensure_ascii=False, indent=2)
     with open(os.path.join(cartella, "scheda.json"), "w", encoding="utf-8") as f:
