@@ -52,6 +52,7 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
  "chiusura":"Te lo ricordavi? 🥚", "didascalia_ig":"…"}
 ```
 - Titolo: massimo circa 55 caratteri. Testo: massimo circa 230 caratteri.
+- `chiusura`: è la **call to action grande e centrata** in fondo all'immagine. Deve essere una domanda breve che inviti a commentare (massimo circa 32 caratteri, con 1 emoji).
 
 ### notizia
 ```json
@@ -62,6 +63,7 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
 ```
 - `grande`/`sotto_grande` facoltativi: usali per un numero d'impatto (conto alla rovescia, anni, ecc.). Se non ci sono, l'illustrazione resta da sola.
 - `info`: da 0 a 3 riquadri, valori brevi.
+- `chiusura`: call to action grande e centrata, cioè una domanda breve che inviti a commentare (massimo circa 32 caratteri, con 1 emoji).
 
 ## Didascalie
 **Instagram (`didascalia_ig`)**

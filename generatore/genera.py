@@ -41,10 +41,22 @@ def grassetto(testo):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t)
 
 
+CTA_CSS = """
+.cta{margin-top:auto;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.cta .grande{font:600 44px/1.2 "Poppins";color:#fff1c1;background:linear-gradient(180deg,#ffffff14,#ffffff08);border:2px solid #e6c26e;border-radius:999px;padding:18px 40px;box-shadow:0 0 50px #e6c26e33;max-width:900px}
+.cta .piccolo{font:500 27px "Poppins";color:#cdbf9f}
+.cta .piccolo b{color:#e6c26e;font-weight:600}"""
+
+
+def cta(grande, piccolo):
+    stile = ' style="font-size:36px"' if len(grande) > 32 else ""
+    return f'<div class="cta"><div class="grande"{stile}>{grande}</div><div class="piccolo">{piccolo}</div></div>'
+
+
 def pagina(corpo, stile="", sfondo="notte"):
     return f"""<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="file://{CSS}">
-<style>.s{{background:{SFONDI.get(sfondo, SFONDI['notte'])}}}{stile}</style></head>
+<style>.s{{background:{SFONDI.get(sfondo, SFONDI['notte'])}}}{CTA_CSS}{stile}</style></head>
 <body><div class="s"><div class="cornice"></div>{corpo}</div></body></html>"""
 
 
@@ -64,21 +76,20 @@ def quiz_domanda(s, versione):
     opz = "".join(f'<div class="o"><span>{l}</span>{html.escape(t)}</div>'
                   for l, t in zip("ABCD", s["opzioni"]))
     if versione == "facebook":
-        piede = ('<div class="piede"><div>Scrivi la lettera nei commenti 👇</div>'
-                 '<div class="fb">Risposta su Instagram</div></div>')
+        piede = cta("💬 Scrivi la lettera nei commenti", f"📸 La risposta è su Instagram: <b>{HANDLE}</b>")
     else:
-        piede = '<div class="piede"><div>Scrivi la lettera nei commenti 👇</div><div class="sw">Scorri ➜</div></div>'
+        piede = cta("💬 Scrivi la lettera nei commenti", "poi <b>scorri ➜</b> per scoprire la risposta")
     lunghe = max(len(t) for t in s["opzioni"]) > 16
     stile = f"""
-.ill{{height:460px;margin-top:20px;display:flex;justify-content:center;align-items:center}}
-.ill svg{{width:460px;height:460px}}
+.ill{{height:400px;margin-top:14px;display:flex;justify-content:center;align-items:center}}
+.ill svg{{width:400px;height:400px}}
 h1{{font-size:{66 if len(s['domanda']) > 60 else 72}px;margin-top:8px;text-align:center}}
-.opz{{display:grid;grid-template-columns:{'1fr' if lunghe else '1fr 1fr'};gap:{14 if lunghe else 20}px;margin-top:{30 if lunghe else 44}px}}
+.opz{{display:grid;grid-template-columns:{'1fr' if lunghe else '1fr 1fr'};gap:{12 if lunghe else 18}px;margin-top:{26 if lunghe else 36}px}}
 .o{{display:flex;align-items:center;gap:20px;padding:{14 if lunghe else 22}px 24px;border-radius:22px;background:#ffffff0d;border:2px solid #ffffff1f;font:500 {32 if lunghe else 36}px "Poppins";white-space:nowrap;overflow:hidden}}
 .o span{{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 30px "Cardo",serif;color:#0a0816;background:linear-gradient(180deg,#fff1c1,#c9a24d)}}
 .fb{{font:600 26px "Poppins";color:#0a0816;background:#e6c26e;padding:10px 22px;border-radius:999px;white-space:nowrap}}"""
     if lunghe:
-        stile += ".ill{height:360px}.ill svg{width:360px;height:360px}"
+        stile += ".ill{height:300px}.ill svg{width:300px;height:300px}"
     corpo = (f'<div class="tag">☕ Quiz del buongiorno <i></i> ✦</div>'
              f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
              f'<h1>{oro(s["domanda"])}</h1><div class="opz">{opz}</div>{piede}')
@@ -99,20 +110,20 @@ h2{font:700 80px/1.1 "Cardo",serif;text-align:center;margin-top:36px}
     corpo = (f'<div class="tag">✦ Risposta <i></i> quiz del buongiorno</div><div class="lettera">{lettera}</div>'
              f'<h2 class="oro">{html.escape(testo_giusto)}</h2><div class="sub">{grassetto(s.get("spiegazione", ""))}</div>'
              f'<div class="lista">{righe}</div>'
-             '<div class="piede"><div>Hai indovinato? ✨</div><div><b>Segui</b> per il quiz di domani</div></div>')
+             + cta("🔔 Segui per il quiz di domani", f"Hai indovinato? Dillo nei commenti ✨ <b>{HANDLE}</b>"))
     return pagina(corpo, stile, s.get("sfondo", "notte"))
 
 
 def curiosita(s):
     stile = """
-.ill{height:540px;display:flex;justify-content:center;align-items:center;margin-top:10px}
-.ill svg{width:540px;height:540px}
+.ill{height:480px;display:flex;justify-content:center;align-items:center;margin-top:10px}
+.ill svg{width:480px;height:480px}
 h1{font-size:70px;text-align:center;margin-top:0}
 p{font:400 35px/1.5 "Poppins";color:#e6dcc4;text-align:center;margin-top:24px}"""
     corpo = (f'<div class="tag">✦ Lo sapevi che…? <i></i> curiosità</div>'
              f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}</div>'
              f'<h1>{oro(s["titolo"])}</h1><p>{grassetto(s["testo"])}</p>'
-             f'<div class="piede"><div>{html.escape(s.get("chiusura", "Te lo ricordavi? ✨"))}</div><div><b>{HANDLE}</b></div></div>')
+             + cta(html.escape(s.get("chiusura", "Te lo ricordavi? ✨")), f"Rispondi nei commenti · <b>{HANDLE}</b>"))
     return pagina(corpo, stile, s.get("sfondo", "candela"))
 
 
@@ -140,7 +151,7 @@ p{font:400 32px/1.45 "Poppins";color:#d9e2ee;text-align:center;margin-top:18px}
              f'<div class="ill">{svg_sicuro(s.get("illustrazione_svg"))}{grande}</div>{badge}'
              f'<h1>{oro(s["titolo"])}</h1>{testo}'
              + (f'<div class="info">{info}</div>' if info else "")
-             + f'<div class="piede"><div>{html.escape(s.get("chiusura", "Che ne pensi? 👇"))}</div><div><b>{HANDLE}</b></div></div>')
+             + cta(html.escape(s.get("chiusura", "Che ne pensi? 💬")), f"Rispondi nei commenti · <b>{HANDLE}</b>"))
     return pagina(corpo, stile, s.get("sfondo", "cielo"))
 
 
@@ -167,8 +178,10 @@ def renderizza(html_testo, uscita_jpg):
         if im.size != (W, H):
             im = im.resize((W, H))
         # controllo: niente zone bianche dovute a testo che esce dai bordi
-        bianchi = sum(1 for x in range(0, W, 10) for y in range(0, H, 10) if im.getpixel((x, y)) == (255, 255, 255))
-        if bianchi > 20:
+        bordi = [(x, y) for x in range(W - 30, W, 5) for y in range(0, H, 10)] + \
+                [(x, y) for x in range(0, W, 10) for y in range(H - 20, H, 5)]
+        bianchi = sum(1 for xy in bordi if im.getpixel(xy) == (255, 255, 255))
+        if bianchi > 5:
             raise RuntimeError(f"{uscita_jpg}: {bianchi} punti bianchi, probabilmente un testo troppo lungo")
         im.save(uscita_jpg, "JPEG", quality=92, optimize=True)
 
