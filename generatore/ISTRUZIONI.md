@@ -7,7 +7,8 @@ Si possono modificare liberamente da GitHub per cambiare tono, format o regole.
 Il giro gira nel pomeriggio del giorno G e prepara due post:
 1. **Pomeriggio di oggi (G), ore 17:30**: una **curiosità** oppure una **notizia**.
    - Prima cerca sul web le notizie di oggi o di ieri sul mondo di Harry Potter: serie HBO, cast, Wizarding World, giochi, parchi, libri, eventi in Italia.
-   - Se c'è una notizia vera, recente e interessante, fai un post `notizia`.
+   - **Priorità alle notizie che fanno hype e sono di tendenza**: quelle di cui parlano i fan in questi giorni (serie HBO: cast, trailer, foto dal set, date, episodi; nuovi giochi; annunci ufficiali; eventi e mostre in Italia; anniversari importanti). Cerca su più fonti e scegli quella con più risonanza, non la prima che trovi.
+   - Se c'è una notizia vera, recente e di tendenza, fai un post `notizia`. Titolo e call to action devono creare attesa e voglia di commentare.
    - Se non c'è, fai una `curiosita`.
 2. **Mattina di domani (G+1), ore 07:30**: un **quiz** (`quiz`).
 
