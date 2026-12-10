@@ -16,5 +16,17 @@
   "slot": "manuale",
   "tipo": "quiz",
   "argomento": "Wingardium Leviosa (pubblicato a mano)"
+ },
+ {
+  "data": "2026-12-10",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "trailer finale serie HBO: appare Pix"
+ },
+ {
+  "data": "2026-12-11",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Patronus di Hermione"
  }
 ]
