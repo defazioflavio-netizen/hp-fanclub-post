@@ -28,5 +28,17 @@
   "slot": "mattina",
   "tipo": "quiz",
   "argomento": "Patronus di Hermione"
+ },
+ {
+  "data": "2026-12-11",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "cracker magico di Natale: cappello da ammiraglio e topolini"
+ },
+ {
+  "data": "2026-12-12",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Leotordo, il gufo di Ron"
  }
 ]

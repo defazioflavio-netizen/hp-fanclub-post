@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-12",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Leotordo, il gufo di Ron",
+  "sfondo": "notte",
+  "domanda": "Come si chiama il *gufetto* che Sirius regala a Ron?",
+  "opzioni": [
+    "Errol",
+    "Hermes",
+    "Leotordo",
+    "Edvige"
+  ],
+  "corretta": "C",
+  "spiegazione": "Dopo la fuga di Crosta, Sirius manda a Ron un minuscolo gufo: **Leotordo**, nome scelto da **Ginny**.",
+  "spiegazioni": [
+    "**Errol** è il vecchio gufo della famiglia Weasley",
+    "**Hermes** è il gufo di Percy, regalo da prefetto",
+    "**Edvige** è la civetta delle nevi di Harry"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialGradient id=\"moon\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.6\" stop-color=\"#e6c26e\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#e6c26e\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"body\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b08a5a\"/><stop offset=\"1\" stop-color=\"#6e4f2e\"/></linearGradient>\n<linearGradient id=\"wing\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9a7448\"/><stop offset=\"1\" stop-color=\"#5a3d22\"/></linearGradient>\n<linearGradient id=\"env\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"1\" stop-color=\"#e6c26e\"/></linearGradient></defs>\n<circle cx=\"200\" cy=\"190\" r=\"170\" fill=\"url(#moon)\"/>\n<g fill=\"#fff1c1\"><circle cx=\"60\" cy=\"70\" r=\"3\"/><circle cx=\"340\" cy=\"60\" r=\"2.5\"/><circle cx=\"330\" cy=\"300\" r=\"3\"/><circle cx=\"70\" cy=\"320\" r=\"2.5\"/><path d=\"M320 120 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z\"/><path d=\"M85 180 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3z\"/></g>\n<path d=\"M150 190 C90 140 60 120 40 150 C70 155 85 175 95 190 C80 195 70 210 75 225 C100 205 130 205 150 210z\" fill=\"url(#wing)\"/>\n<path d=\"M250 190 C310 140 340 120 360 150 C330 155 315 175 305 190 C320 195 330 210 325 225 C300 205 270 205 250 210z\" fill=\"url(#wing)\"/>\n<ellipse cx=\"200\" cy=\"205\" rx=\"55\" ry=\"62\" fill=\"url(#body)\"/>\n<ellipse cx=\"200\" cy=\"222\" rx=\"34\" ry=\"40\" fill=\"#e9d3a8\"/>\n<g stroke=\"#b08a5a\" stroke-width=\"2\" fill=\"none\"><path d=\"M185 210 q5 5 10 0\"/><path d=\"M205 210 q5 5 10 0\"/><path d=\"M190 228 q5 5 10 0\"/><path d=\"M200 240 q5 5 10 0\"/></g>\n<circle cx=\"200\" cy=\"150\" r=\"42\" fill=\"url(#body)\"/>\n<path d=\"M168 118 l-6 -18 l18 12z M232 118 l6 -18 l-18 12z\" fill=\"#6e4f2e\"/>\n<circle cx=\"183\" cy=\"148\" r=\"15\" fill=\"#fff1c1\"/><circle cx=\"217\" cy=\"148\" r=\"15\" fill=\"#fff1c1\"/>\n<circle cx=\"183\" cy=\"148\" r=\"8\" fill=\"#1a1208\"/><circle cx=\"217\" cy=\"148\" r=\"8\" fill=\"#1a1208\"/>\n<circle cx=\"186\" cy=\"145\" r=\"2.5\" fill=\"#fff\"/><circle cx=\"220\" cy=\"145\" r=\"2.5\" fill=\"#fff\"/>\n<path d=\"M194 160 l6 12 l6 -12z\" fill=\"#c9a24d\"/>\n<g transform=\"rotate(-8 200 290)\"><rect x=\"160\" y=\"268\" width=\"80\" height=\"52\" rx=\"4\" fill=\"url(#env)\" stroke=\"#c9a24d\" stroke-width=\"2\"/><path d=\"M160 270 l40 28 l40 -28\" fill=\"none\" stroke=\"#c9a24d\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"298\" r=\"9\" fill=\"#9e1b22\"/></g>\n<path d=\"M188 262 l-4 12 M212 262 l4 12\" stroke=\"#c9a24d\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n</svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCome si chiama il gufetto che Sirius regala a Ron?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE tu, quale animale porteresti a Hogwarts? 🦉🐈🐸\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quizharrypotter #ronweasley #gufo",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCome si chiama il gufetto che Sirius regala a Ron?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram!\n👉 instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}
