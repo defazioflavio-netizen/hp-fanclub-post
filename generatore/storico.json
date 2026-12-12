@@ -40,5 +40,17 @@
   "slot": "mattina",
   "tipo": "quiz",
   "argomento": "Leotordo, il gufo di Ron"
+ },
+ {
+  "data": "2026-12-12",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "prima mondiale serie HBO a Londra il 16 dicembre"
+ },
+ {
+  "data": "2026-12-13",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Pozione Polisucco"
  }
 ]
