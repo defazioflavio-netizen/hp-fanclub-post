@@ -52,5 +52,17 @@
   "slot": "mattina",
   "tipo": "quiz",
   "argomento": "Pozione Polisucco"
+ },
+ {
+  "data": "2026-12-13",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "primo film (Pietra Filosofale) torna nella top 10 Prime Video a 25 anni dall'uscita"
+ },
+ {
+  "data": "2026-12-14",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Kreacher, l'elfo domestico dei Black"
  }
 ]

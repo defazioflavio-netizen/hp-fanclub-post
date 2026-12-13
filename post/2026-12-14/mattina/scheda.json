@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-14",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Kreacher, l'elfo domestico dei Black",
+  "sfondo": "notte",
+  "domanda": "Come si chiama l'*elfo domestico* della famiglia Black?",
+  "opzioni": [
+    "Kreacher",
+    "Dobby",
+    "Winky",
+    "Hokey"
+  ],
+  "corretta": "A",
+  "spiegazione": "**Kreacher** serve da sempre i Black a Grimmauld Place: poi passa a **Harry**, per eredità di Sirius.",
+  "spiegazioni": [
+    "**Dobby** serviva la famiglia Malfoy",
+    "**Winky** serviva la famiglia Crouch",
+    "**Hokey** serviva l'anziana Hepzibah Smith"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialGradient id=\"glow\"><stop offset=\"0\" stop-color=\"#e6c26e\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#e6c26e\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"tray\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"1\" stop-color=\"#c9a24d\"/></linearGradient>\n<linearGradient id=\"dome\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.6\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#a8822f\"/></linearGradient>\n<linearGradient id=\"cloth\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7a1820\"/><stop offset=\"1\" stop-color=\"#4a0e13\"/></linearGradient>\n</defs>\n<circle cx=\"40\" cy=\"50\" r=\"2\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"90\" cy=\"30\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"350\" cy=\"40\" r=\"2\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"370\" cy=\"110\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"30\" cy=\"150\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"320\" cy=\"70\" r=\"1.2\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"60\" cy=\"90\" r=\"1.2\" fill=\"#fff1c1\" opacity=\"0.8\"/>\n<circle cx=\"200\" cy=\"230\" r=\"170\" fill=\"url(#glow)\"/>\n<ellipse cx=\"200\" cy=\"285\" rx=\"160\" ry=\"30\" fill=\"url(#cloth)\"/>\n<path d=\"M95 260 A105 105 0 0 1 305 260 Z\" fill=\"url(#dome)\"/>\n<path d=\"M120 245 A85 85 0 0 1 180 175\" fill=\"none\" stroke=\"#fff1c1\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.7\"/>\n<circle cx=\"200\" cy=\"150\" r=\"13\" fill=\"url(#tray)\" stroke=\"#a8822f\" stroke-width=\"3\"/>\n<ellipse cx=\"200\" cy=\"268\" rx=\"130\" ry=\"16\" fill=\"url(#tray)\" stroke=\"#a8822f\" stroke-width=\"3\"/>\n<g transform=\"translate(320 205)\"><rect x=\"-9\" y=\"0\" width=\"18\" height=\"55\" rx=\"3\" fill=\"#fff1c1\"/><path d=\"M0 -26 Q10 -10 0 -2 Q-10 -10 0 -26 Z\" fill=\"#e6c26e\"/><ellipse cx=\"0\" cy=\"55\" rx=\"18\" ry=\"5\" fill=\"#c9a24d\"/></g>\n<g transform=\"translate(80 205)\"><rect x=\"-9\" y=\"10\" width=\"18\" height=\"45\" rx=\"3\" fill=\"#fff1c1\"/><path d=\"M0 -14 Q10 2 0 10 Q-10 2 0 -14 Z\" fill=\"#e6c26e\"/><ellipse cx=\"0\" cy=\"55\" rx=\"18\" ry=\"5\" fill=\"#c9a24d\"/></g>\n<path d=\"M330 90 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z\" fill=\"#e6c26e\"/>\n<path d=\"M70 230 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\" fill=\"#e6c26e\"/>\n<path d=\"M260 110 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\" fill=\"#fff1c1\"/>\n</svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCome si chiama l'elfo domestico della famiglia Black?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nQual è il tuo elfo domestico preferito? 🧦\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quizharrypotter #elfidomestici #grimmauldplace",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCome si chiama l'elfo domestico della famiglia Black?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram!\n👉 instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}
