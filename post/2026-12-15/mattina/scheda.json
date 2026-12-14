@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-15",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade",
+  "sfondo": "candela",
+  "domanda": "Come si chiama il locale di *Madama Rosmerta* a Hogsmeade?",
+  "opzioni": [
+    "La Testa di Porco",
+    "Il Paiolo Magico",
+    "I Tre Manici di Scopa",
+    "Mielandia"
+  ],
+  "corretta": "C",
+  "spiegazione": "Ai **Tre Manici di Scopa** di Madama Rosmerta si scalda l'inverno con una **Burrobirra** schiumosa.",
+  "spiegazioni": [
+    "**La Testa di Porco** è il pub di Aberforth",
+    "**Il Paiolo Magico** è a Londra, gestito da Tom",
+    "**Mielandia** è il negozio di dolci del villaggio"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialGradient id=\"glow\"><stop offset=\"0\" stop-color=\"#e6c26e\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#e6c26e\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"mug\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#a8822f\"/><stop offset=\"0.45\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a26\"/></linearGradient>\n<linearGradient id=\"beer\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d9973a\"/><stop offset=\"1\" stop-color=\"#8a4f1a\"/></linearGradient>\n<linearGradient id=\"wood\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#6e4a28\"/><stop offset=\"1\" stop-color=\"#3d2916\"/></linearGradient>\n</defs>\n<circle cx=\"40\" cy=\"50\" r=\"2\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"95\" cy=\"28\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"355\" cy=\"45\" r=\"2\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"372\" cy=\"120\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"28\" cy=\"160\" r=\"1.5\" fill=\"#fff1c1\" opacity=\"0.8\"/><circle cx=\"315\" cy=\"75\" r=\"1.2\" fill=\"#fff1c1\" opacity=\"0.8\"/>\n<circle cx=\"200\" cy=\"215\" r=\"175\" fill=\"url(#glow)\"/>\n<rect x=\"30\" y=\"305\" width=\"340\" height=\"40\" rx=\"8\" fill=\"url(#wood)\"/>\n<path d=\"M170 95 Q160 75 175 60 Q190 45 180 25\" fill=\"none\" stroke=\"#fff1c1\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.45\"/>\n<path d=\"M215 95 Q228 72 214 55 Q200 38 214 20\" fill=\"none\" stroke=\"#fff1c1\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.35\"/>\n<path d=\"M262 160 Q320 160 320 215 Q320 268 262 268\" fill=\"none\" stroke=\"url(#mug)\" stroke-width=\"20\"/>\n<rect x=\"118\" y=\"130\" width=\"150\" height=\"180\" rx=\"14\" fill=\"url(#mug)\"/>\n<rect x=\"132\" y=\"145\" width=\"122\" height=\"150\" rx=\"8\" fill=\"url(#beer)\" opacity=\"0.35\"/>\n<rect x=\"118\" y=\"175\" width=\"150\" height=\"10\" fill=\"#a8822f\"/><rect x=\"118\" y=\"265\" width=\"150\" height=\"10\" fill=\"#a8822f\"/>\n<g fill=\"#fff8e6\"><circle cx=\"128\" cy=\"128\" r=\"20\"/><circle cx=\"158\" cy=\"112\" r=\"24\"/><circle cx=\"194\" cy=\"106\" r=\"26\"/><circle cx=\"230\" cy=\"112\" r=\"24\"/><circle cx=\"260\" cy=\"126\" r=\"20\"/><rect x=\"112\" y=\"118\" width=\"162\" height=\"26\" rx=\"12\"/></g>\n<path d=\"M126 145 Q122 165 128 172 Q134 165 130 145 Z\" fill=\"#fff8e6\"/>\n<g transform=\"translate(330 300)\"><path d=\"M0 -60 Q18 -30 0 -18 Q-18 -30 0 -60 Z\" fill=\"#e6c26e\"/><rect x=\"-11\" y=\"-18\" width=\"22\" height=\"22\" rx=\"3\" fill=\"#fff1c1\"/></g>\n<path d=\"M60 230 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z\" fill=\"#e6c26e\"/>\n<path d=\"M330 170 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\" fill=\"#fff1c1\"/>\n<path d=\"M90 90 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\" fill=\"#e6c26e\"/>\n</svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCome si chiama il locale di Madama Rosmerta a Hogsmeade?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE tu, cosa ordineresti per primo a Hogsmeade? 🍺\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quizharrypotter #hogsmeade #burrobirra",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCome si chiama il locale di Madama Rosmerta a Hogsmeade?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram!\n👉 instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}

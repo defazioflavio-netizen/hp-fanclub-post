@@ -64,5 +64,17 @@
   "slot": "mattina",
   "tipo": "quiz",
   "argomento": "Kreacher, l'elfo domestico dei Black"
+ },
+ {
+  "data": "2026-12-14",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "J.K. Rowling non sarà alla prima di Londra della serie HBO (16 dicembre)"
+ },
+ {
+  "data": "2026-12-15",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade"
  }
 ]
