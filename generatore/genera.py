@@ -89,7 +89,10 @@ h1{{font-size:{66 if len(s['domanda']) > 60 else 72}px;margin-top:8px;text-align
 .o span{{width:58px;height:58px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 30px "Cardo",serif;color:#0a0816;background:linear-gradient(180deg,#fff1c1,#c9a24d)}}
 .fb{{font:600 26px "Poppins";color:#0a0816;background:#e6c26e;padding:10px 22px;border-radius:999px;white-space:nowrap}}"""
     if lunghe:
-        stile += ".ill{height:300px}.ill svg{width:300px;height:300px}"
+        stile += ".ill{height:300px}.ill svg{width:300px;height:300px}.centro .cta{margin-top:32px}"
+    if versione == "facebook":
+        # una sola riga per "La risposta è su Instagram: @handle", così non esce dalla cornice
+        stile += ".centro .cta .piccolo{font-size:25px;white-space:nowrap}"
     stile += """
 .centro{flex:1;display:flex;flex-direction:column;justify-content:center}
 .centro .cta{margin-top:44px}
