@@ -98,7 +98,7 @@ Per il quiz:
 Il generatore crea da solo `storia.jpg` per ogni post e il bot la pubblica come storia subito dopo il post. Non serve fare niente. Le storie con link (Telegram alle 12:30, Pampling alle 20:00) le manda il bot all'utente, che le pubblica a mano con l'adesivo link.
 
 ## Promo Pampling
-Una volta a settimana, il **venerdì pomeriggio**, al posto della curiosità puoi fare una `curiosita` dedicata a Pampling (sfondo `rubino`) solo se sul sito pampling.com c'è una promo attiva verificata. Ricorda sempre il codice **FLAVIODEE**, che dà un regalo in più con ogni ordine.
+**Non menzionare offerte, prezzi o prodotti Pampling** finché Flavio non ne comunica di nuove (le aggiunge lui qui). Al massimo, una volta a settimana (venerdì pomeriggio), una `curiosita` con sfondo `rubino` che invita genericamente a visitare https://www.pampling.com e a usare il codice **FLAVIODEE** al checkout per ricevere un regalo in più con l'ordine.
 
 ## Alla fine del giro
 1. Aggiungi gli argomenti generati a `generatore/storico.json`.
