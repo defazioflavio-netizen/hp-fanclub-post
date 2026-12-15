@@ -28,7 +28,10 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "defazioflavio-netizen/hp-fanclub-pos
 # usa il commit esatto: evita che GitHub serva una versione vecchia (in cache) delle immagini
 RAMO = os.environ.get("GITHUB_SHA") or os.environ.get("GITHUB_REF_NAME", "main")
 GRAPH = "https://graph.facebook.com"
-FINESTRA_ORE = 4  # se un post è in ritardo di più di 4 ore non viene più pubblicato
+FINESTRA_ORE = 4
+# Storia automatica (immagine) dopo il post: disattivata, perché l'utente condivide il post vero
+# nella storia (cliccabile e con musica), cosa che l'API di Instagram non permette di fare.
+STORIA_AUTOMATICA = False  # se un post è in ritardo di più di 4 ore non viene più pubblicato
 
 
 # ------------------------------------------------------------------ utilità
@@ -361,7 +364,7 @@ def main():
         vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour < 23 or adesso >= quando - timedelta(hours=2))
         if not info.get("anteprima") and vicino:
             info["anteprima"] = bool(manda_anteprima(chiave, cartella, p, info.get("fb_inviato", False)))
-        if info.get("pubblicato") and p.get("storia") and not info.get("storia") and not info.get("storia_errore") \
+        if STORIA_AUTOMATICA and info.get("pubblicato") and p.get("storia") and not info.get("storia") and not info.get("storia_errore") \
                 and adesso <= quando + timedelta(hours=FINESTRA_ORE) and IG_TOKEN \
                 and os.path.isfile(os.path.join(cartella, p["storia"])):
             # post già uscito ma senza storia (es. post precedenti a questa funzione): la pubblica ora
@@ -385,7 +388,13 @@ def main():
                 media_id, link = pubblica_instagram(chiave, p)
                 info["pubblicato"] = media_id
                 avvisa(f"🎉 Pubblicato su Instagram: <b>{p['tipo']}</b> {p.get('argomento', '')}\n{link}")
-                if p.get("storia") and os.path.isfile(os.path.join(cartella, p["storia"])):
+                if link:
+                    tg("sendMessage", {"chat_id": TG_CHAT, "parse_mode": "HTML", "disable_web_page_preview": True,
+                                       "text": ("📱 <b>Condividi il post nella storia</b>\n"
+                                                f"1️⃣ Apri il post: {link}\n"
+                                                "2️⃣ Tocca l'aeroplanino ✈️ → «Aggiungi alla storia»\n"
+                                                "3️⃣ Aggiungi la musica 🎵 e pubblica")})
+                if STORIA_AUTOMATICA and p.get("storia") and os.path.isfile(os.path.join(cartella, p["storia"])):
                     try:
                         info["storia"] = pubblica_storia(chiave, p)
                         avvisa("📱 Pubblicata anche la storia del post.")

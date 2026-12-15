@@ -95,7 +95,7 @@ Per il quiz:
 "☕ QUIZ DEL BUONGIORNO ✨", la domanda, "A, B, C o D? Scrivi la tua risposta nei commenti 👇", "📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano", e un invito a seguire. Niente hashtag.
 
 ## Storie Instagram
-Il generatore crea da solo `storia.jpg` per ogni post e il bot la pubblica come storia subito dopo il post. Non serve fare niente. Le storie con link (Telegram alle 12:30, Pampling alle 20:00) le manda il bot all'utente, che le pubblica a mano con l'adesivo link.
+Dopo ogni post il bot manda a Flavio il link del post: lui lo condivide nella storia con la musica (l'API non lo permette). `storia.jpg` viene comunque generata ma non pubblicata. Le storie con link (Telegram alle 12:30, Pampling alle 20:00) le manda il bot all'utente, che le pubblica a mano con l'adesivo link.
 
 ## Promo Pampling
 **Non menzionare offerte, prezzi o prodotti Pampling** finché Flavio non ne comunica di nuove (le aggiunge lui qui). Al massimo, una volta a settimana (venerdì pomeriggio), una `curiosita` con sfondo `rubino` che invita genericamente a visitare https://www.pampling.com e a usare il codice **FLAVIODEE** al checkout per ricevere un regalo in più con l'ordine.
