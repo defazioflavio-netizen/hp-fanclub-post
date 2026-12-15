@@ -1,80 +1,92 @@
 [
- {
-  "data": "2026-12-09",
-  "slot": "pomeriggio",
-  "tipo": "notizia",
-  "argomento": "conto alla rovescia serie HBO (-16)"
- },
- {
-  "data": "2026-12-10",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "casa di Luna Lovegood"
- },
- {
-  "data": "2026-12-09",
-  "slot": "manuale",
-  "tipo": "quiz",
-  "argomento": "Wingardium Leviosa (pubblicato a mano)"
- },
- {
-  "data": "2026-12-10",
-  "slot": "pomeriggio",
-  "tipo": "notizia",
-  "argomento": "trailer finale serie HBO: appare Pix"
- },
- {
-  "data": "2026-12-11",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "Patronus di Hermione"
- },
- {
-  "data": "2026-12-11",
-  "slot": "pomeriggio",
-  "tipo": "curiosita",
-  "argomento": "cracker magico di Natale: cappello da ammiraglio e topolini"
- },
- {
-  "data": "2026-12-12",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "Leotordo, il gufo di Ron"
- },
- {
-  "data": "2026-12-12",
-  "slot": "pomeriggio",
-  "tipo": "notizia",
-  "argomento": "prima mondiale serie HBO a Londra il 16 dicembre"
- },
- {
-  "data": "2026-12-13",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "Pozione Polisucco"
- },
- {
-  "data": "2026-12-13",
-  "slot": "pomeriggio",
-  "tipo": "notizia",
-  "argomento": "primo film (Pietra Filosofale) torna nella top 10 Prime Video a 25 anni dall'uscita"
- },
- {
-  "data": "2026-12-14",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "Kreacher, l'elfo domestico dei Black"
- },
- {
-  "data": "2026-12-14",
-  "slot": "pomeriggio",
-  "tipo": "notizia",
-  "argomento": "J.K. Rowling non sarà alla prima di Londra della serie HBO (16 dicembre)"
- },
- {
-  "data": "2026-12-15",
-  "slot": "mattina",
-  "tipo": "quiz",
-  "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade"
- }
+  {
+    "data": "2026-12-09",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "conto alla rovescia serie HBO (-16)"
+  },
+  {
+    "data": "2026-12-10",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "casa di Luna Lovegood"
+  },
+  {
+    "data": "2026-12-09",
+    "slot": "manuale",
+    "tipo": "quiz",
+    "argomento": "Wingardium Leviosa (pubblicato a mano)"
+  },
+  {
+    "data": "2026-12-10",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "trailer finale serie HBO: appare Pix"
+  },
+  {
+    "data": "2026-12-11",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Patronus di Hermione"
+  },
+  {
+    "data": "2026-12-11",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "cracker magico di Natale: cappello da ammiraglio e topolini"
+  },
+  {
+    "data": "2026-12-12",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Leotordo, il gufo di Ron"
+  },
+  {
+    "data": "2026-12-12",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "prima mondiale serie HBO a Londra il 16 dicembre"
+  },
+  {
+    "data": "2026-12-13",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Pozione Polisucco"
+  },
+  {
+    "data": "2026-12-13",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "primo film (Pietra Filosofale) torna nella top 10 Prime Video a 25 anni dall'uscita"
+  },
+  {
+    "data": "2026-12-14",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Kreacher, l'elfo domestico dei Black"
+  },
+  {
+    "data": "2026-12-14",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "J.K. Rowling non sarà alla prima di Londra della serie HBO (16 dicembre)"
+  },
+  {
+    "data": "2026-12-15",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade"
+  },
+  {
+    "data": "2026-12-15",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "maglioni di Natale di Molly Weasley: Ron sempre bordeaux, Harry verde smeraldo"
+  },
+  {
+    "data": "2026-12-16",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Mantello dell'Invisibilità, regalo anonimo del primo Natale di Harry"
+  }
 ]

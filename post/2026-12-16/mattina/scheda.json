@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-16",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Mantello dell'Invisibilità, regalo anonimo del primo Natale di Harry",
+  "sfondo": "cielo",
+  "domanda": "Che regalo *anonimo* riceve Harry al suo primo Natale a Hogwarts?",
+  "opzioni": [
+    "Una Nimbus 2000",
+    "La Mappa del Malandrino",
+    "Uno Spioscopio",
+    "Il Mantello dell'Invisibilità"
+  ],
+  "corretta": "D",
+  "spiegazione": "Un **Mantello dell'Invisibilità** appartenuto a suo padre, con un biglietto senza firma: \"Usalo bene\".",
+  "spiegazioni": [
+    "La **Nimbus 2000** gliela manda la McGranitt",
+    "La **Mappa** gliela danno Fred e George",
+    "Lo **Spioscopio** è un regalo di compleanno di Ron"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialGradient id=\"glow\"><stop offset=\"0\" stop-color=\"#c9d8ff\" stop-opacity=\"0.45\"/><stop offset=\"1\" stop-color=\"#c9d8ff\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"cloak\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#d7e3ff\" stop-opacity=\"0.85\"/><stop offset=\"0.5\" stop-color=\"#8fa6d9\" stop-opacity=\"0.55\"/><stop offset=\"1\" stop-color=\"#4a5f9a\" stop-opacity=\"0.25\"/></linearGradient>\n<linearGradient id=\"box\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#b52a33\"/><stop offset=\"1\" stop-color=\"#6e1018\"/></linearGradient>\n<linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"1\" stop-color=\"#c9a24d\"/></linearGradient>\n</defs>\n<g fill=\"#fff1c1\" opacity=\"0.85\"><circle cx=\"40\" cy=\"50\" r=\"2\"/><circle cx=\"360\" cy=\"40\" r=\"2\"/><circle cx=\"370\" cy=\"150\" r=\"1.5\"/><circle cx=\"30\" cy=\"170\" r=\"1.5\"/><circle cx=\"300\" cy=\"80\" r=\"1.2\"/></g>\n<circle cx=\"200\" cy=\"200\" r=\"180\" fill=\"url(#glow)\"/>\n<path d=\"M95 260 L305 260 L290 345 L110 345 Z\" fill=\"url(#box)\"/>\n<rect x=\"90\" y=\"248\" width=\"220\" height=\"20\" rx=\"4\" fill=\"#8a1820\"/>\n<rect x=\"190\" y=\"248\" width=\"20\" height=\"97\" fill=\"url(#gold)\"/>\n<path d=\"M110 255 Q100 170 160 150 Q200 135 230 160 Q270 130 300 170 Q330 215 315 255 Q340 300 330 360 Q315 372 300 360 Q310 300 290 262 Z\" fill=\"url(#cloak)\"/>\n<path d=\"M140 250 Q150 190 185 165 M200 252 Q205 200 232 165 M255 252 Q270 210 292 178 M300 262 Q322 310 315 355\" stroke=\"#eef3ff\" stroke-width=\"3\" fill=\"none\" opacity=\"0.55\"/>\n<path d=\"M160 150 Q200 120 230 160\" stroke=\"#ffffff\" stroke-width=\"2\" fill=\"none\" opacity=\"0.5\"/>\n<g fill=\"#ffffff\" opacity=\"0.7\"><circle cx=\"190\" cy=\"200\" r=\"2.5\"/><circle cx=\"260\" cy=\"190\" r=\"2\"/><circle cx=\"305\" cy=\"300\" r=\"2\"/><circle cx=\"150\" cy=\"225\" r=\"1.8\"/></g>\n<g fill=\"#fff1c1\"><path d=\"M110 110 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z\"/><path d=\"M320 120 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\"/><path d=\"M80 220 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\"/></g>\n<g fill=\"#e6c26e\"><path d=\"M330 280 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z\"/><path d=\"M60 300 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z\"/></g>\n</svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nChe regalo anonimo riceve Harry al suo primo Natale a Hogwarts?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE tu, quale regalo magico vorresti trovare sotto l'albero? 🎁\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quizharrypotter #natale #hogwarts",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nChe regalo anonimo riceve Harry al suo primo Natale a Hogwarts?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}
