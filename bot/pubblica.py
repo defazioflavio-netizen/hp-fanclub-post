@@ -307,7 +307,7 @@ def pubblica_storia(chiave, p):
 STORIE_MANUALI = [
     # (ora, minuto, file, titolo, link)
     (12, 30, "storie/telegram.jpg", "📲 Storia di oggi: canale Telegram Radar Magico", "https://t.me/radarmagico"),
-    (20, 0, "storie/pampling.jpg", "🧦 Storia di oggi: Pampling codice FLAVIODEE", "https://www.pampling.com"),
+    (20, 0, "storie/pampling-{n}.jpg", "🧦 Storia di oggi: Pampling codice FLAVIODEE", "https://www.pampling.com"),
 ]
 
 
@@ -320,6 +320,10 @@ def manda_storie_manuali(stato):
         inizio = adesso.replace(hour=h, minute=m, second=0, microsecond=0)
         if chiave in fatte or not (inizio <= adesso < inizio + timedelta(hours=2)):
             continue
+        if "{n}" in file:  # più versioni: ne usa una diversa ogni giorno, a rotazione
+            versioni = sorted(f for f in os.listdir(os.path.join(RADICE, os.path.dirname(file)))
+                              if f.startswith(os.path.basename(file).split("{n}")[0]))
+            file = os.path.join(os.path.dirname(file), versioni[adesso.toordinal() % len(versioni)]) if versioni else file
         percorso = os.path.join(RADICE, file)
         if not os.path.isfile(percorso):
             continue
