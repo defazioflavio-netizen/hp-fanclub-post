@@ -1,16 +1,23 @@
-# Istruzioni per generare i post del giorno
+# Istruzioni per generare i post
 
-Queste istruzioni le segue Claude ogni giorno (attività pianificata delle 15:43, ora italiana).
+Queste istruzioni le seguono due attività pianificate di Claude (ora italiana):
+- **Giro settimanale – sabato pomeriggio**: prepara TUTTI i post della settimana successiva (da lunedì a domenica).
+- **Giro giornaliero – ogni pomeriggio**: controlla le notizie e, solo se c'è un "colpo di scena", aggiunge un post extra.
 Si possono modificare liberamente da GitHub per cambiare tono, format o regole.
 
-## Cosa generare a ogni giro
-Il giro gira nel pomeriggio del giorno G e prepara due post:
-1. **Pomeriggio di oggi (G), ore 17:30**: una **curiosità** oppure una **notizia**.
-   - Prima cerca sul web le notizie di oggi o di ieri sul mondo di Harry Potter: serie HBO, cast, Wizarding World, giochi, parchi, libri, eventi in Italia.
-   - **Priorità alle notizie che fanno hype e sono di tendenza**: quelle di cui parlano i fan in questi giorni (serie HBO: cast, trailer, foto dal set, date, episodi; nuovi giochi; annunci ufficiali; eventi e mostre in Italia; anniversari importanti). Cerca su più fonti e scegli quella con più risonanza, non la prima che trovi.
-   - Se c'è una notizia vera, recente e di tendenza, fai un post `notizia`. Titolo e call to action devono creare attesa e voglia di commentare.
-   - Se non c'è, fai una `curiosita`.
-2. **Mattina di domani (G+1), ore 07:30**: un **quiz** (`quiz`).
+## Giro settimanale (sabato)
+Prepara 14 post per i giorni da lunedì a domenica della settimana successiva:
+1. **Ogni mattina, ore 07:30**: un **quiz** (`quiz`), slot `mattina`.
+2. **Ogni pomeriggio, ore 17:30**: slot `pomeriggio`, una **curiosità** o una **notizia "che regge"** per qualche giorno (date ufficiali in arrivo, countdown alla serie, eventi già annunciati, anniversari di quella settimana). Mai notizie che rischiano di essere già vecchie quando escono. Il **venerdì** può essere la promo Pampling (vedi sotto).
+   - Prima cerca sul web cosa succede nel mondo di Harry Potter (serie HBO, cast, Wizarding World, giochi, parchi, libri, eventi in Italia) e usa le date e gli anniversari della settimana.
+   - Alterna gli argomenti: libri, film, personaggi, luoghi, creature, incantesimi, curiosità di produzione.
+La domenica mattina il bot manda all'utente su Telegram il **pacchetto Facebook** con tutti i post della settimana, che lui programma nel gruppo: per questo i post devono essere pronti entro sabato sera.
+
+## Giro giornaliero (ogni pomeriggio)
+1. Se mancano i post di oggi pomeriggio o di domani mattina (per esempio la settimana non è stata preparata), creali come nel giro settimanale.
+2. Cerca le notizie di oggi e di ieri sul mondo di Harry Potter. **Priorità alle notizie che fanno hype e sono di tendenza** (serie HBO: cast, trailer, foto dal set, date, episodi; nuovi giochi; annunci ufficiali; eventi e mostre in Italia). Cerca su più fonti.
+3. **Solo se c'è una notizia davvero importante o un colpo di scena** che farà parlare i fan, crea un post `notizia` extra per **oggi alle 19:30**, slot `sera` (se le 19:30 sono già passate, per domani alle 12:30, slot `mezzogiorno`). Se non c'è niente di forte, non creare nulla: meglio nessun post extra che uno debole.
+   - Il post extra arriva all'utente su Telegram con anteprima Instagram e versione Facebook da pubblicare subito.
 
 Se una cartella `post/<data>/<slot>/` esiste già, non rifarla.
 
@@ -82,14 +89,18 @@ Nei testi, `*parola*` diventa **dorata** nei titoli e `**parola**` diventa grass
 - Per le notizie, cita la fonte a parole ("secondo HBO…").
 
 **Facebook (`didascalia_fb`, per tutti i post)**
-Per curiosità e notizie: stessa immagine di Instagram, testo breve senza hashtag e con invito a seguire l'account Instagram ("👉 instagram.com/harry_potter_fanclub_italiano").
+Per curiosità e notizie: stessa immagine di Instagram, testo breve senza hashtag e con invito a seguire l'account Instagram ("👉 https://www.instagram.com/harry_potter_fanclub_italiano").
+**Tutti i link nei testi Facebook devono iniziare con `https://`**, altrimenti Facebook non li rende cliccabili (es. `https://www.instagram.com/harry_potter_fanclub_italiano`, `https://t.me/radarmagico`, `https://www.pampling.com`). Il bot comunque lo aggiunge da solo se manca.
 Per il quiz:
-"☕ QUIZ DEL BUONGIORNO ✨", la domanda, "A, B, C o D? Scrivi la tua risposta nei commenti 👇", "📸 La risposta la trovi sul nostro Instagram! 👉 instagram.com/harry_potter_fanclub_italiano", e un invito a seguire. Niente hashtag.
+"☕ QUIZ DEL BUONGIORNO ✨", la domanda, "A, B, C o D? Scrivi la tua risposta nei commenti 👇", "📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano", e un invito a seguire. Niente hashtag.
+
+## Storie Instagram
+Il generatore crea da solo `storia.jpg` per ogni post e il bot la pubblica come storia subito dopo il post. Non serve fare niente. Le storie con link (Telegram alle 12:30, Pampling alle 20:00) le manda il bot all'utente, che le pubblica a mano con l'adesivo link.
 
 ## Promo Pampling
 Una volta a settimana, il **venerdì pomeriggio**, al posto della curiosità puoi fare una `curiosita` dedicata a Pampling (sfondo `rubino`) solo se sul sito pampling.com c'è una promo attiva verificata. Ricorda sempre il codice **FLAVIODEE**, che dà un regalo in più con ogni ordine.
 
 ## Alla fine del giro
 1. Aggiungi gli argomenti generati a `generatore/storico.json`.
-2. Fai commit e push su `main` con messaggio "Post del <data>". Il bot su GitHub manda subito le anteprime su Telegram.
+2. Fai commit e push su `main` con messaggio "Post del <data>" (o "Post della settimana <lunedì>"). Il bot manda le anteprime Instagram il giorno prima di ogni post.
 3. Se il generatore segnala "punti bianchi" (testo troppo lungo), accorcia i testi e rigenera.

@@ -174,7 +174,7 @@ def manda_foto(cartella, nomi, didascalia, chiave):
     return bool(tg("sendMediaGroup", {"chat_id": TG_CHAT, "media": json.dumps(media)}))
 
 
-def manda_anteprima(chiave, cartella, p):
+def manda_anteprima(chiave, cartella, p, fb_gia_inviato=False):
     quando = orario_post(p).strftime("%d/%m alle %H:%M")
     if not manda_foto(cartella, p["immagini"], f"👀 Anteprima Instagram — {quando}", chiave):
         return False
@@ -187,11 +187,50 @@ def manda_anteprima(chiave, cartella, p):
                               "reply_markup": json.dumps(tasti)}):
         return False
     fb = p.get("facebook")
-    if fb:
+    if fb and not fb_gia_inviato:
         manda_foto(cartella, [fb["immagine"]],
                    f"📘 Per il gruppo Facebook — {quando}\n(salva l'immagine e copia il testo qui sotto)", chiave)
-        tg("sendMessage", {"chat_id": TG_CHAT, "text": fb["testo"][:4000]})
+        tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(fb["testo"])[:4000]})
     return True
+
+
+def link_cliccabili(testo):
+    """Facebook rende cliccabili solo i link con https:// davanti: lo aggiunge dove manca."""
+    return re.sub(r"(?<![\w@/.:])((?:www\.)?[a-z0-9-]+\.(?:com|it|me|org|net|io|ly)(?:/[^\s]*)?)",
+                  r"https://\1", testo or "", flags=re.I)
+
+
+GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
+
+
+def manda_pacchetto_facebook(stato, posts):
+    """La domenica mattina manda tutti i post Facebook della settimana successiva (lun-dom)."""
+    adesso = ora()
+    if adesso.weekday() != 6 or not (9 <= adesso.hour < 21):
+        return
+    lunedi = (adesso + timedelta(days=1)).date()
+    sett = lunedi.isoformat()
+    if stato.get("pacchetto_fb") == sett:
+        return
+    giorni = {(lunedi + timedelta(days=i)).isoformat() for i in range(7)}
+    scelti = [(k, c, p) for k, (c, p) in sorted(posts.items()) if p["data"] in giorni and p.get("facebook")]
+    if not scelti:
+        if stato.get("pacchetto_fb_avviso") != sett:
+            avvisa("⚠️ Il pacchetto Facebook della settimana non è pronto: i post non sono ancora stati generati.")
+            stato["pacchetto_fb_avviso"] = sett
+        return
+    fine = lunedi + timedelta(days=6)
+    avvisa(f"📘 <b>PACCHETTO FACEBOOK DELLA SETTIMANA</b>\n{lunedi.strftime('%d/%m')} – {fine.strftime('%d/%m')}: "
+           f"{len(scelti)} post.\n\nPer ognuno: salva l'immagine, copia il testo e programmalo nel gruppo "
+           "(Crea post → icona calendario → data e ora indicate).")
+    for k, cartella, p in scelti:
+        g = GIORNI[orario_post(p).weekday()]
+        quando = f"{g} {orario_post(p).strftime('%d/%m')} ore {p['orario']}"
+        manda_foto(cartella, [p["facebook"]["immagine"]], f"📅 {quando} — {p['tipo'].upper()}: {p.get('argomento', '')}"[:1000], k)
+        tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(p["facebook"]["testo"])[:4000]})
+        stato["post"].setdefault(k, {})["fb_inviato"] = True
+    avvisa("✅ Fine del pacchetto. Se esce una notizia importante durante la settimana, ti arriva un post extra.")
+    stato["pacchetto_fb"] = sett
 
 
 def _esc(t):
@@ -257,6 +296,45 @@ def pubblica_instagram(chiave, p):
     return pub["id"], link
 
 
+def pubblica_storia(chiave, p):
+    """Pubblica la storia (storia.jpg) che accompagna il post. Gli adesivi link non sono permessi dall'API."""
+    c = ig("POST", f"{IG_ID}/media", image_url=url_immagine(chiave, p["storia"]), media_type="STORIES")["id"]
+    aspetta_pronto(c)
+    return ig("POST", f"{IG_ID}/media_publish", creation_id=c)["id"]
+
+
+# Storie con link da pubblicare a mano (l'API non permette l'adesivo link)
+STORIE_MANUALI = [
+    # (ora, minuto, file, titolo, link)
+    (12, 30, "storie/telegram.jpg", "📲 Storia di oggi: canale Telegram Radar Magico", "https://t.me/radarmagico"),
+    (20, 0, "storie/pampling.jpg", "🧦 Storia di oggi: Pampling codice FLAVIODEE", "https://www.pampling.com"),
+]
+
+
+def manda_storie_manuali(stato):
+    adesso = ora()
+    fatte = stato.setdefault("storie_manuali", {})
+    oggi = adesso.strftime("%Y-%m-%d")
+    for h, m, file, titolo, link in STORIE_MANUALI:
+        chiave = f"{oggi}-{h}"
+        inizio = adesso.replace(hour=h, minute=m, second=0, microsecond=0)
+        if chiave in fatte or not (inizio <= adesso < inizio + timedelta(hours=2)):
+            continue
+        percorso = os.path.join(RADICE, file)
+        if not os.path.isfile(percorso):
+            continue
+        didascalia = (f"{titolo}\n\n1️⃣ Salva l'immagine\n2️⃣ Pubblicala come storia\n"
+                      "3️⃣ Aggiungi l'adesivo «Link» sotto la scritta, col link qui sotto 👇")
+        with open(percorso, "rb") as fh:
+            ok = tg("sendPhoto", {"chat_id": TG_CHAT, "caption": didascalia}, {"photo": fh})
+        if ok:
+            tg("sendMessage", {"chat_id": TG_CHAT, "text": f"<code>{link}</code>\n(tocca il link per copiarlo)",
+                               "parse_mode": "HTML", "disable_web_page_preview": True})
+            fatte[chiave] = True
+    for k in sorted(fatte)[:-20]:
+        fatte.pop(k)
+
+
 # ------------------------------------------------------------------ giro
 def main():
     if not (TG_TOKEN and TG_CHAT):
@@ -264,6 +342,8 @@ def main():
     stato = carica_stato()
     posts = elenca_post()
     leggi_click(stato, posts)
+    manda_storie_manuali(stato)
+    manda_pacchetto_facebook(stato, posts)
     adesso = ora()
 
     for chiave, (cartella, p) in sorted(posts.items()):
@@ -273,8 +353,10 @@ def main():
             info["anteprima"] = True  # post vecchio trovato ora: lo ignoriamo
             info["saltato"] = "troppo vecchio"
             continue
-        if not info.get("anteprima"):
-            info["anteprima"] = bool(manda_anteprima(chiave, cartella, p))
+        # anteprima Instagram: dalle 20 ore prima (di giorno), così i post della settimana non arrivano tutti insieme
+        vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour < 23 or adesso >= quando - timedelta(hours=2))
+        if not info.get("anteprima") and vicino:
+            info["anteprima"] = bool(manda_anteprima(chiave, cartella, p, info.get("fb_inviato", False)))
         if info.get("pubblicato") or info.get("decisione") == "no" or info.get("saltato"):
             continue
         if adesso >= quando:
@@ -289,6 +371,13 @@ def main():
                 media_id, link = pubblica_instagram(chiave, p)
                 info["pubblicato"] = media_id
                 avvisa(f"🎉 Pubblicato su Instagram: <b>{p['tipo']}</b> {p.get('argomento', '')}\n{link}")
+                if p.get("storia") and os.path.isfile(os.path.join(cartella, p["storia"])):
+                    try:
+                        info["storia"] = pubblica_storia(chiave, p)
+                        avvisa("📱 Pubblicata anche la storia del post.")
+                    except Exception as e:
+                        info["storia_errore"] = str(e)[:300]
+                        avvisa(f"⚠️ Post pubblicato, ma la storia non è andata: {_esc(str(e)[:200])}")
             except Exception as e:
                 tentativi = info.get("tentativi", 0) + 1
                 info["tentativi"] = tentativi

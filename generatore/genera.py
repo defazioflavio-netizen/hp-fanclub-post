@@ -179,7 +179,8 @@ def trova_chrome():
     sys.exit("Chrome/Chromium non trovato")
 
 
-def renderizza(html_testo, uscita_jpg):
+def renderizza(html_testo, uscita_jpg, dim=None):
+    W, H = dim or (globals()["W"], globals()["H"])
     with tempfile.TemporaryDirectory() as tmp:
         f_html = os.path.join(tmp, "p.html")
         f_png = os.path.join(tmp, "p.png")
@@ -200,6 +201,30 @@ def renderizza(html_testo, uscita_jpg):
         if bianchi > 5:
             raise RuntimeError(f"{uscita_jpg}: {bianchi} punti bianchi, probabilmente un testo troppo lungo")
         im.save(uscita_jpg, "JPEG", quality=92, optimize=True)
+
+
+TESTI_STORIA = {
+    "quiz": ("☕ IL QUIZ DI OGGI", "👆 Rispondi nell'ultimo post!"),
+    "notizia": ("📰 NOTIZIA DEL GIORNO", "👆 Leggila nell'ultimo post!"),
+    "curiosita": ("🪄 LO SAPEVI CHE…?", "👆 Scoprila nell'ultimo post!"),
+}
+
+
+def storia(s, cartella):
+    """Storia Instagram 1080x1920 con il post del giorno al centro.
+    Tutto il contenuto sta tra 250 e 1650 px (fuori dalle zone coperte dai pulsanti di Instagram)."""
+    titolo, invito = TESTI_STORIA.get(s["tipo"], TESTI_STORIA["curiosita"])
+    immagine = "file://" + os.path.join(cartella, "1.jpg")
+    stile = """html,body{width:1080px;height:1920px}.s{height:1920px;padding:0}.cornice{inset:40px}
+.st{position:absolute;top:255px;left:0;right:0;text-align:center;font:700 34px "Poppins";letter-spacing:6px;color:#e6c26e}
+.im{position:absolute;top:330px;left:110px;width:860px;height:1075px;border-radius:30px;overflow:hidden;border:4px solid #e6c26e;box-shadow:0 20px 70px #000a}
+.im img{width:100%;height:100%;display:block}
+.inv{position:absolute;top:1460px;left:0;right:0;text-align:center}
+.inv div{display:inline-block;font:700 46px "Poppins";color:#140f05;background:linear-gradient(180deg,#f0d080,#c9962f);border-radius:999px;padding:22px 52px;box-shadow:0 8px 40px #e6c26e55}
+.h{position:absolute;top:1575px;left:0;right:0;text-align:center;font:600 28px "Poppins";color:#cdbf9f}"""
+    corpo = (f'<div class="st">{titolo}</div><div class="im"><img src="{immagine}"></div>'
+             f'<div class="inv"><div>{invito}</div></div><div class="h">{HANDLE}</div>')
+    renderizza(pagina(corpo, stile, s.get("sfondo", "notte")), os.path.join(cartella, "storia.jpg"), (1080, 1920))
 
 
 def genera(scheda):
@@ -223,6 +248,8 @@ def genera(scheda):
         risultato["fonti"] = s.get("fonti", [])
     else:
         sys.exit("tipo sconosciuto: " + s["tipo"])
+    storia(s, cartella)
+    risultato["storia"] = "storia.jpg"
     if s["tipo"] != "quiz" and s.get("didascalia_fb"):
         risultato["facebook"] = {"immagine": "1.jpg", "testo": s["didascalia_fb"]}
     with open(os.path.join(cartella, "post.json"), "w", encoding="utf-8") as f:
