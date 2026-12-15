@@ -357,6 +357,16 @@ def main():
         vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour < 23 or adesso >= quando - timedelta(hours=2))
         if not info.get("anteprima") and vicino:
             info["anteprima"] = bool(manda_anteprima(chiave, cartella, p, info.get("fb_inviato", False)))
+        if info.get("pubblicato") and p.get("storia") and not info.get("storia") and not info.get("storia_errore") \
+                and adesso <= quando + timedelta(hours=FINESTRA_ORE) and IG_TOKEN \
+                and os.path.isfile(os.path.join(cartella, p["storia"])):
+            # post già uscito ma senza storia (es. post precedenti a questa funzione): la pubblica ora
+            try:
+                info["storia"] = pubblica_storia(chiave, p)
+                avvisa(f"📱 Pubblicata la storia del post {chiave}.")
+            except Exception as e:
+                info["storia_errore"] = str(e)[:300]
+                avvisa(f"⚠️ Storia del post {chiave} non pubblicata: {_esc(str(e)[:200])}")
         if info.get("pubblicato") or info.get("decisione") == "no" or info.get("saltato"):
             continue
         if adesso >= quando:
