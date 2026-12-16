@@ -1,5 +1,5 @@
 {
- "offset": 365422334,
+ "offset": 365422338,
  "post": {
   "2026-12-09/pomeriggio": {
    "anteprima": true,
@@ -60,7 +60,9 @@
    "pubblicato": "18028413830934069"
   },
   "2026-12-16/promo": {
-   "anteprima": true
+   "anteprima": true,
+   "decisione": "ok",
+   "pubblicato": "18444110923194748"
   }
  },
  "storie_manuali": {}
