@@ -1,0 +1,25 @@
+{
+  "data": "2026-12-17",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "sfondo": "rubino",
+  "argomento": "nucleo della bacchetta di Harry: piuma di fenice",
+  "domanda": "Qual è il *nucleo* della bacchetta di Harry?",
+  "opzioni": [
+    "Crine di unicorno",
+    "Piuma di fenice",
+    "Corda di cuore di drago",
+    "Capello di Veela"
+  ],
+  "corretta": "B",
+  "spiegazione": "Una **piuma di fenice**: la fenice di Silente ne donò solo un'altra, per la bacchetta di **Voldemort**.",
+  "spiegazioni": [
+    "Il **crine di unicorno** spunta dalla vecchia bacchetta di Ron",
+    "La **corda di cuore di drago** è in quella di Hermione",
+    "Un **capello di Veela** è nella bacchetta di Fleur"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs>\n<radialGradient id=\"g\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.55\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient>\n<linearGradient id=\"w\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8a5e34\"/><stop offset=\"1\" stop-color=\"#4a2e16\"/></linearGradient>\n<linearGradient id=\"f\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd27a\"/><stop offset=\"0.5\" stop-color=\"#e6662e\"/><stop offset=\"1\" stop-color=\"#9e1b22\"/></linearGradient>\n</defs>\n<circle cx=\"200\" cy=\"200\" r=\"180\" fill=\"url(#g)\"/>\n<g transform=\"rotate(-35 200 200)\">\n<path d=\"M200 60 C235 110 245 190 215 330 L200 350 L185 330 C155 190 165 110 200 60 Z\" fill=\"url(#f)\"/>\n<path d=\"M200 70 L200 345\" stroke=\"#fff1c1\" stroke-width=\"3\"/>\n<g stroke=\"#fff1c1\" stroke-width=\"1.5\" opacity=\"0.7\" fill=\"none\"><path d=\"M200 110 l-25 20\"/><path d=\"M200 140 l-30 22\"/><path d=\"M200 170 l-32 24\"/><path d=\"M200 200 l-30 24\"/><path d=\"M200 230 l-26 22\"/><path d=\"M200 110 l25 20\"/><path d=\"M200 140 l30 22\"/><path d=\"M200 170 l32 24\"/><path d=\"M200 200 l30 24\"/><path d=\"M200 230 l26 22\"/></g>\n</g>\n<g transform=\"rotate(40 200 200)\">\n<rect x=\"192\" y=\"50\" width=\"16\" height=\"300\" rx=\"7\" fill=\"url(#w)\"/>\n<rect x=\"190\" y=\"270\" width=\"20\" height=\"80\" rx=\"8\" fill=\"#3d2614\"/>\n<g fill=\"#c9a24d\"><rect x=\"188\" y=\"266\" width=\"24\" height=\"6\" rx=\"3\"/><rect x=\"188\" y=\"300\" width=\"24\" height=\"5\" rx=\"2\"/><rect x=\"188\" y=\"330\" width=\"24\" height=\"5\" rx=\"2\"/></g>\n<circle cx=\"200\" cy=\"48\" r=\"9\" fill=\"#fff1c1\"/>\n</g>\n<g fill=\"#fff1c1\"><path d=\"M70 80 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z\"/><path d=\"M330 300 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 l10 -4z\"/><circle cx=\"320\" cy=\"90\" r=\"3\"/><circle cx=\"90\" cy=\"320\" r=\"3\"/><circle cx=\"350\" cy=\"180\" r=\"2\"/></g>\n<g fill=\"#e6c26e\"><circle cx=\"110\" cy=\"130\" r=\"4\"/><circle cx=\"96\" cy=\"150\" r=\"2.5\"/><circle cx=\"125\" cy=\"112\" r=\"2.5\"/></g>\n</svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQual è il nucleo della bacchetta di Harry?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE la tua bacchetta, che nucleo avrebbe? 🪄\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quizharrypotter #bacchetta #olivander",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQual è il nucleo della bacchetta di Harry?\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie dal Mondo Magico 🪄"
+}

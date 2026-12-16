@@ -88,5 +88,17 @@
     "slot": "mattina",
     "tipo": "quiz",
     "argomento": "Mantello dell'Invisibilità, regalo anonimo del primo Natale di Harry"
+  },
+  {
+    "data": "2026-12-16",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Platano Picchiatore piantato l'anno in cui Lupin arrivò a Hogwarts, sopra il passaggio per la Stamberga Strillante"
+  },
+  {
+    "data": "2026-12-17",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "nucleo della bacchetta di Harry: piuma di fenice"
   }
 ]
