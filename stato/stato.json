@@ -59,10 +59,16 @@
    "anteprima": true,
    "pubblicato": "18028413830934069"
   },
+  "2026-12-16/pomeriggio": {
+   "anteprima": true
+  },
   "2026-12-16/promo": {
    "anteprima": true,
    "decisione": "ok",
    "pubblicato": "18444110923194748"
+  },
+  "2026-12-17/mattina": {
+   "anteprima": true
   }
  },
  "storie_manuali": {}
