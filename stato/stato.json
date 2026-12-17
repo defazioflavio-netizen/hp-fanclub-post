@@ -77,11 +77,14 @@
    "pubblicato": "18120732050115009"
   },
   "2026-12-17/sera": {
-   "anteprima": true
+   "anteprima": true,
+   "pubblicato": "17971582557211492"
   },
   "2026-12-18/mattina": {
    "anteprima": true
   }
  },
- "storie_manuali": {}
+ "storie_manuali": {
+  "2026-12-17-20": true
+ }
 }
