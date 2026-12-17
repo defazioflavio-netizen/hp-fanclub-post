@@ -100,5 +100,23 @@
     "slot": "mattina",
     "tipo": "quiz",
     "argomento": "nucleo della bacchetta di Harry: piuma di fenice"
+  },
+  {
+    "data": "2026-12-17",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Ballo del Ceppo la sera di Natale (Calice di Fuoco)"
+  },
+  {
+    "data": "2026-12-17",
+    "slot": "sera",
+    "tipo": "notizia",
+    "argomento": "prime reazioni alla serie HBO dopo la prima mondiale di Londra (16 dicembre)"
+  },
+  {
+    "data": "2026-12-18",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Il Paiolo Magico, ingresso di Diagon Alley"
   }
 ]
