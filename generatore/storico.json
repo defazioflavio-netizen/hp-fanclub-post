@@ -118,5 +118,17 @@
     "slot": "mattina",
     "tipo": "quiz",
     "argomento": "Il Paiolo Magico, ingresso di Diagon Alley"
+  },
+  {
+    "data": "2026-12-18",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "locomotiva dei film dell'Espresso per Hogwarts: Olton Hall (1937), esposta agli studi Warner di Londra"
+  },
+  {
+    "data": "2026-12-19",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Fuffi, il cane a tre teste di Hagrid a guardia della botola"
   }
 ]

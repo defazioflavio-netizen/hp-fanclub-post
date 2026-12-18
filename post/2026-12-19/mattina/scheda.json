@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-19",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Fuffi, il cane a tre teste di Hagrid a guardia della botola",
+  "domanda": "Come si chiama il *cane a tre teste* di Hagrid?",
+  "opzioni": [
+    "Norberto",
+    "Thor",
+    "Fierobecco",
+    "Fuffi"
+  ],
+  "corretta": "D",
+  "spiegazione": "**Fuffi** fa la guardia alla botola verso la **Pietra Filosofale**: basta un po' di musica per addormentarlo.",
+  "spiegazioni": [
+    "**Norberto** è il draghetto nato da Hagrid",
+    "**Thor** è il cane di Hagrid, ma ha una testa",
+    "**Fierobecco** è l'ippogrifo di Hagrid"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"g\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.45\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"w\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#7a5531\"/><stop offset=\"1\" stop-color=\"#3e2914\"/></linearGradient></defs><circle cx=\"200\" cy=\"230\" r=\"190\" fill=\"url(#g)\"/><path d=\"M40 330 L360 330 L320 260 L80 260 Z\" fill=\"url(#w)\" stroke=\"#c9a24d\" stroke-width=\"4\"/><path d=\"M90 300 L310 300 M70 315 L330 315 M100 280 L300 280\" stroke=\"#2a1a0e\" stroke-width=\"3\"/><rect x=\"175\" y=\"268\" width=\"50\" height=\"10\" rx=\"3\" fill=\"#c9a24d\"/><circle cx=\"200\" cy=\"290\" r=\"10\" fill=\"none\" stroke=\"#c9a24d\" stroke-width=\"4\"/><path d=\"M225 140 Q290 120 300 200 L300 300 L225 300 Z\" fill=\"none\"/><path d=\"M228 300 L228 140 Q300 110 305 220 L300 300 Z\" fill=\"none\" stroke=\"#e6c26e\" stroke-width=\"9\" stroke-linejoin=\"round\"/><line x1=\"235\" y1=\"150\" x2=\"235\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"245\" y1=\"156\" x2=\"245\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"255\" y1=\"162\" x2=\"255\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"265\" y1=\"168\" x2=\"265\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"275\" y1=\"174\" x2=\"275\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"285\" y1=\"180\" x2=\"285\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><line x1=\"295\" y1=\"186\" x2=\"295\" y2=\"290\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><rect x=\"215\" y=\"295\" width=\"100\" height=\"12\" rx=\"4\" fill=\"#9e1b22\"/><g transform=\"translate(80 120)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"7\" fill=\"#e6c26e\" transform=\"rotate(-20)\"/><rect x=\"7\" y=\"-34\" width=\"3\" height=\"34\" fill=\"#e6c26e\"/></g><g transform=\"translate(120 80)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"7\" fill=\"#e6c26e\" transform=\"rotate(-20)\"/><rect x=\"7\" y=\"-34\" width=\"3\" height=\"34\" fill=\"#e6c26e\"/></g><g transform=\"translate(300 90)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"7\" fill=\"#e6c26e\" transform=\"rotate(-20)\"/><rect x=\"7\" y=\"-34\" width=\"3\" height=\"34\" fill=\"#e6c26e\"/></g><g transform=\"translate(330 140)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"7\" fill=\"#e6c26e\" transform=\"rotate(-20)\"/><rect x=\"7\" y=\"-34\" width=\"3\" height=\"34\" fill=\"#e6c26e\"/></g><g transform=\"translate(60 200)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"7\" fill=\"#e6c26e\" transform=\"rotate(-20)\"/><rect x=\"7\" y=\"-34\" width=\"3\" height=\"34\" fill=\"#e6c26e\"/></g><path d=\"M340.0 48.0 L343.0 57.0 L352.0 60.0 L343.0 63.0 L340.0 72.0 L337.0 63.0 L328.0 60.0 L337.0 57.0 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M50.0 51.0 L52.2 57.8 L59.0 60.0 L52.2 62.2 L50.0 69.0 L47.8 62.2 L41.0 60.0 L47.8 57.8 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M360.0 192.0 L362.0 198.0 L368.0 200.0 L362.0 202.0 L360.0 208.0 L358.0 202.0 L352.0 200.0 L358.0 198.0 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCome si chiama il cane a tre teste di Hagrid?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE tu, quale creatura di Hagrid vorresti come animale domestico? 🐾\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #hagrid #pietrafilosofale #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCome si chiama il cane a tre teste di Hagrid?\nA) Norberto\nB) Thor\nC) Fierobecco\nD) Fuffi\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}
