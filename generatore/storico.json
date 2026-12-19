@@ -214,5 +214,17 @@
     "slot": "pomeriggio",
     "tipo": "curiosita",
     "argomento": "Specchio delle Brame: Erised è desire al contrario, trovato a Natale"
+  },
+  {
+    "data": "2026-12-19",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "primo Natale di Harry a Hogwarts: dai Dursley una moneta da 50 pence, da Hagrid un flauto intagliato"
+  },
+  {
+    "data": "2026-12-20",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Patronus di Piton: una cerva, come quello di Lily"
   }
 ]

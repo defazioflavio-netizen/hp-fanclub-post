@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-20",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Patronus di Piton: una cerva, come quello di Lily",
+  "domanda": "Che forma ha il *Patronus* di Severus Piton?",
+  "opzioni": [
+    "Una cerva",
+    "Una lontra",
+    "Un serpente",
+    "Un gatto"
+  ],
+  "corretta": "A",
+  "spiegazione": "Una **cerva**, come il Patronus di **Lily**: il segno del suo amore per lei, mai finito.",
+  "spiegazioni": [
+    "La **lontra** è il Patronus di Hermione",
+    "Il **serpente** è il simbolo di Serpeverde",
+    "Il **gatto** è la forma Animagus della McGranitt"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#eaf6ff\" stop-opacity=\"0.75\"/><stop offset=\"0.5\" stop-color=\"#bfe3ff\" stop-opacity=\"0.25\"/><stop offset=\"1\" stop-color=\"#bfe3ff\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"silver\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffffff\"/><stop offset=\"1\" stop-color=\"#9fd0f5\"/></linearGradient><linearGradient id=\"ground\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#1c2a3a\"/><stop offset=\"1\" stop-color=\"#0b121b\"/></linearGradient></defs>\n<circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/>\n<path d=\"M30 330 L60 230 L90 330 Z\" fill=\"#14202c\"/><path d=\"M310 330 L345 215 L380 330 Z\" fill=\"#14202c\"/><path d=\"M80 330 L100 270 L120 330 Z\" fill=\"#1a2836\"/>\n<ellipse cx=\"200\" cy=\"335\" rx=\"185\" ry=\"40\" fill=\"url(#ground)\"/>\n<ellipse cx=\"200\" cy=\"318\" rx=\"110\" ry=\"12\" fill=\"#cfe9ff\" opacity=\"0.25\"/>\n<g fill=\"url(#silver)\" stroke=\"#ffffff\" stroke-width=\"2\" stroke-linejoin=\"round\">\n<path d=\"M135 215 Q140 185 175 182 L240 180 Q256 170 266 146 L258 116 L276 136 L284 110 L290 138 Q306 142 322 150 Q326 158 316 160 L294 162 Q290 190 284 210 Q290 222 285 232 L280 250 L286 312 L276 312 L270 255 Q262 238 255 232 L248 312 L238 312 L240 234 Q205 240 180 236 L176 312 L166 312 L165 240 Q155 236 150 245 L148 312 L138 312 L140 240 Q130 228 135 215 Z\"/>\n</g>\n<path d=\"M132 214 Q120 200 126 190 Q134 198 138 206 Z\" fill=\"#eaf6ff\"/>\n<circle cx=\"298\" cy=\"148\" r=\"3\" fill=\"#1c2a3a\"/>\n<g fill=\"#ffffff\"><circle cx=\"110\" cy=\"170\" r=\"3\" opacity=\"0.8\"/><circle cx=\"330\" cy=\"180\" r=\"2.5\" opacity=\"0.7\"/><circle cx=\"240\" cy=\"140\" r=\"2\" opacity=\"0.8\"/><circle cx=\"160\" cy=\"150\" r=\"2\" opacity=\"0.6\"/><circle cx=\"300\" cy=\"270\" r=\"2.5\" opacity=\"0.6\"/><circle cx=\"100\" cy=\"280\" r=\"2\" opacity=\"0.6\"/></g>\n<path d=\"M60 53 L62 58 L67 60 L62 62 L60 67 L58 62 L53 60 L58 58 Z\" fill=\"#e6c26e\" opacity=\"0.85\"/><path d=\"M340 63 L342 68 L347 70 L342 72 L340 77 L338 72 L333 70 L338 68 Z\" fill=\"#e6c26e\" opacity=\"0.85\"/><path d=\"M330 243 L332 248 L337 250 L332 252 L330 257 L328 252 L323 250 L328 248 Z\" fill=\"#e6c26e\" opacity=\"0.85\"/><path d=\"M55 233 L57 238 L62 240 L57 242 L55 247 L53 242 L48 240 L53 238 Z\" fill=\"#e6c26e\" opacity=\"0.85\"/><path d=\"M200 33 L202 38 L207 40 L202 42 L200 47 L198 42 L193 40 L198 38 Z\" fill=\"#e6c26e\" opacity=\"0.85\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nChe forma ha il Patronus di Severus Piton?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nE il tuo Patronus, che forma avrebbe? 🦌\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #piton #patronus #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nChe forma ha il Patronus di Severus Piton?\nA) Una cerva\nB) Una lontra\nC) Un serpente\nD) Un gatto\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}
