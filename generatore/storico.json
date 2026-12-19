@@ -130,5 +130,89 @@
     "slot": "mattina",
     "tipo": "quiz",
     "argomento": "Fuffi, il cane a tre teste di Hagrid a guardia della botola"
+  },
+  {
+    "data": "2026-12-21",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "valore del Boccino d'Oro nel Quidditch: 150 punti"
+  },
+  {
+    "data": "2026-12-21",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "conto alla rovescia serie HBO (-4): venerdì 25 alle 9:00"
+  },
+  {
+    "data": "2026-12-22",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "il Frate Grasso, fantasma di Tassorosso"
+  },
+  {
+    "data": "2026-12-22",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Firebolt regalata da Sirius a Natale (Prigioniero di Azkaban), sequestrata dalla McGranitt"
+  },
+  {
+    "data": "2026-12-23",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Felix Felicis, la fortuna liquida"
+  },
+  {
+    "data": "2026-12-23",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Mandragole: il pianto dell'adulta è mortale, servono per curare i pietrificati (Camera dei Segreti)"
+  },
+  {
+    "data": "2026-12-24",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "drago a guardia delle camere più profonde della Gringott"
+  },
+  {
+    "data": "2026-12-24",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Vigilia di Natale a Godric's Hollow (Doni della Morte)"
+  },
+  {
+    "data": "2026-12-25",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "secondo nome di Harry: James"
+  },
+  {
+    "data": "2026-12-25",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "serie HBO uscita il 25 dicembre: episodi 1-2, poi ogni lunedì dal 4 gennaio, finale 8 febbraio"
+  },
+  {
+    "data": "2026-12-26",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "colore del Nottetempo: viola, a tre piani"
+  },
+  {
+    "data": "2026-12-26",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "lezione di volo del primo film girata all'Alnwick Castle (Northumberland)"
+  },
+  {
+    "data": "2026-12-27",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "aquila, simbolo di Corvonero"
+  },
+  {
+    "data": "2026-12-27",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Specchio delle Brame: Erised è desire al contrario, trovato a Natale"
   }
 ]
