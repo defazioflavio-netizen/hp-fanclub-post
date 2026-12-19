@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-26",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "colore del Nottetempo: viola, a tre piani",
+  "domanda": "Di che colore è il *Nottetempo*, l'autobus dei maghi?",
+  "opzioni": [
+    "Rosso",
+    "Verde",
+    "Blu",
+    "Viola"
+  ],
+  "corretta": "D",
+  "spiegazione": "**Viola** e a tre piani: Harry ci sale nel terzo libro, dopo la fuga da casa Dursley.",
+  "spiegazioni": [
+    "**Rosso** è l'Espresso per Hogwarts",
+    "**Verde** è il colore di Serpeverde",
+    "**Blu** e bronzo sono i colori di Corvonero"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"bus\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#8a4fd0\"/><stop offset=\"1\" stop-color=\"#4b2380\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><rect x=\"40\" y=\"318\" width=\"320\" height=\"10\" rx=\"5\" fill=\"#2a2a30\" opacity=\"0.6\"/><rect x=\"95\" y=\"80\" width=\"230\" height=\"230\" rx=\"18\" fill=\"url(#bus)\" stroke=\"#2d1450\" stroke-width=\"4\"/><rect x=\"95\" y=\"142\" width=\"230\" height=\"6\" fill=\"#2d1450\"/><rect x=\"95\" y=\"202\" width=\"230\" height=\"6\" fill=\"#2d1450\"/><rect x=\"112\" y=\"98\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"158\" y=\"98\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"204\" y=\"98\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"250\" y=\"98\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"112\" y=\"158\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"158\" y=\"158\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"204\" y=\"158\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"250\" y=\"158\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"112\" y=\"218\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"158\" y=\"218\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"204\" y=\"218\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"250\" y=\"218\" width=\"34\" height=\"26\" rx=\"4\" fill=\"#ffd98a\"/><rect x=\"296\" y=\"218\" width=\"22\" height=\"70\" rx=\"3\" fill=\"#2d1450\"/><rect x=\"102\" y=\"262\" width=\"180\" height=\"22\" rx=\"4\" fill=\"#c9a24d\"/><circle cx=\"140\" cy=\"312\" r=\"24\" fill=\"#1e1e24\"/><circle cx=\"140\" cy=\"312\" r=\"10\" fill=\"#6a6a74\"/><circle cx=\"280\" cy=\"312\" r=\"24\" fill=\"#1e1e24\"/><circle cx=\"280\" cy=\"312\" r=\"10\" fill=\"#6a6a74\"/><circle cx=\"322\" cy=\"285\" r=\"7\" fill=\"#fff1c1\"/><path d=\"M70 150 L20 150 M75 190 L35 190 M70 230 L15 230\" stroke=\"#e6c26e\" stroke-width=\"4\" stroke-linecap=\"round\" opacity=\"0.6\"/><path d=\"M70 72 L72.4 77.6 L78 80 L72.4 82.4 L70 88 L67.6 82.4 L62 80 L67.6 77.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M350 63 L352.1 67.9 L357 70 L352.1 72.1 L350 77 L347.9 72.1 L343 70 L347.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M360 195 L361.5 198.5 L365 200 L361.5 201.5 L360 205 L358.5 201.5 L355 200 L358.5 198.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M200 40 L201.5 43.5 L205 45 L201.5 46.5 L200 50 L198.5 46.5 L195 45 L198.5 43.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nDi che colore è il Nottetempo, l'autobus dei maghi?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nViaggeresti sul Nottetempo o preferisci la Metropolvere? 🚌\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #nottetempo #prigionierodiazkaban #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nDi che colore è il Nottetempo, l'autobus dei maghi?\nA) Rosso\nB) Verde\nC) Blu\nD) Viola\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

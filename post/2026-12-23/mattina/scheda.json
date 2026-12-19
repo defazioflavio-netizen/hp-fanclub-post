@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-23",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Felix Felicis, la fortuna liquida",
+  "domanda": "Quale pozione regala un'intera giornata *fortunata*?",
+  "opzioni": [
+    "Felix Felicis",
+    "Amortentia",
+    "Veritaserum",
+    "Pozione Restringente"
+  ],
+  "corretta": "A",
+  "spiegazione": "La **Felix Felicis**: Harry ne vince una fialetta a lezione da Lumacorno nel sesto libro.",
+  "spiegazioni": [
+    "L'**Amortentia** è il filtro d'amore più potente",
+    "Il **Veritaserum** obbliga a dire la verità",
+    "La **Pozione Restringente** fa rimpicciolire"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"liq\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"1\" stop-color=\"#d9a52e\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><rect x=\"180\" y=\"70\" width=\"40\" height=\"30\" rx=\"6\" fill=\"#5a3d22\"/><path d=\"M185 100 L185 160 C130 180 115 230 125 270 C140 330 260 330 275 270 C285 230 270 180 215 160 L215 100 Z\" fill=\"#e8f4ff\" fill-opacity=\"0.18\" stroke=\"#fff1c1\" stroke-width=\"4\"/><path d=\"M131 240 C135 320 265 320 269 240 C230 225 170 255 131 240 Z\" fill=\"url(#liq)\"/><circle cx=\"170\" cy=\"275\" r=\"6\" fill=\"#fff8e6\" opacity=\"0.8\"/><circle cx=\"215\" cy=\"290\" r=\"4\" fill=\"#fff8e6\" opacity=\"0.8\"/><circle cx=\"235\" cy=\"262\" r=\"5\" fill=\"#fff8e6\" opacity=\"0.7\"/><path d=\"M150 190 Q155 175 170 168\" stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" opacity=\"0.5\" stroke-linecap=\"round\"/><path d=\"M205 80 L205 92\" stroke=\"#c9a24d\" stroke-width=\"3\"/><path d=\"M120 340 L280 340\" stroke=\"#5a3d22\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M80 101 L82.7 107.3 L89 110 L82.7 112.7 L80 119 L77.3 112.7 L71 110 L77.3 107.3 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M320 112 L322.4 117.6 L328 120 L322.4 122.4 L320 128 L317.6 122.4 L312 120 L317.6 117.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M300 214 L301.8 218.2 L306 220 L301.8 221.8 L300 226 L298.2 221.8 L294 220 L298.2 218.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M95 244 L96.8 248.2 L101 250 L96.8 251.8 L95 256 L93.2 251.8 L89 250 L93.2 248.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M200 35 L201.5 38.5 L205 40 L201.5 41.5 L200 45 L198.5 41.5 L195 40 L198.5 38.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 295 L331.5 298.5 L335 300 L331.5 301.5 L330 305 L328.5 301.5 L325 300 L328.5 298.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQuale pozione regala un'intera giornata fortunata?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nPer cosa useresti la tua fialetta di fortuna? 🍀\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #pozioni #felixfelicis #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQuale pozione regala un'intera giornata fortunata?\nA) Felix Felicis\nB) Amortentia\nC) Veritaserum\nD) Pozione Restringente\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

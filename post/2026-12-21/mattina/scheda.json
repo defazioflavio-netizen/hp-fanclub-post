@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-21",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "valore del Boccino d'Oro nel Quidditch: 150 punti",
+  "domanda": "Quanti punti vale la cattura del *Boccino d'Oro*?",
+  "opzioni": [
+    "10 punti",
+    "150 punti",
+    "100 punti",
+    "50 punti"
+  ],
+  "corretta": "B",
+  "spiegazione": "**150 punti**: per questo chi prende il Boccino quasi sempre fa vincere la sua squadra.",
+  "spiegazioni": [
+    "**10 punti** è il valore di un gol con la Pluffa",
+    "**100 punti**: troppo pochi per il Boccino!",
+    "**50 punti**: il Boccino vale il triplo"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"b\" cx=\"0.35\" cy=\"0.35\" r=\"0.7\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></radialGradient><linearGradient id=\"w\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0\" stop-color=\"#fff8e6\" stop-opacity=\"0.2\"/><stop offset=\"1\" stop-color=\"#fff8e6\" stop-opacity=\"0.95\"/></linearGradient><linearGradient id=\"w2\" x1=\"1\" y1=\"0\" x2=\"0\" y2=\"0\"><stop offset=\"0\" stop-color=\"#fff8e6\" stop-opacity=\"0.2\"/><stop offset=\"1\" stop-color=\"#fff8e6\" stop-opacity=\"0.95\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><g transform=\"translate(400 0) scale(-1 1)\"><path d=\"M232 190 C270 140 330 120 375 130 C350 150 345 160 360 168 C330 172 325 182 340 192 C305 195 290 205 300 215 C270 210 250 205 232 205 Z\" fill=\"url(#w2)\" stroke=\"#e6c26e\" stroke-width=\"2\"/><path d=\"M240 192 C280 160 320 145 360 140 M245 198 C285 180 315 172 338 175 M248 203 C275 195 290 195 300 200\" stroke=\"#c9a24d\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.7\"/></g><path d=\"M232 190 C270 140 330 120 375 130 C350 150 345 160 360 168 C330 172 325 182 340 192 C305 195 290 205 300 215 C270 210 250 205 232 205 Z\" fill=\"url(#w)\" stroke=\"#e6c26e\" stroke-width=\"2\"/><path d=\"M240 192 C280 160 320 145 360 140 M245 198 C285 180 315 172 338 175 M248 203 C275 195 290 195 300 200\" stroke=\"#c9a24d\" stroke-width=\"1.5\" fill=\"none\" opacity=\"0.7\"/><circle cx=\"200\" cy=\"200\" r=\"38\" fill=\"url(#b)\" stroke=\"#8a6a25\" stroke-width=\"2\"/><path d=\"M168 190 Q200 175 232 190 M168 212 Q200 226 232 212\" stroke=\"#8a6a25\" stroke-width=\"2\" fill=\"none\"/><ellipse cx=\"188\" cy=\"186\" rx=\"10\" ry=\"6\" fill=\"#fff8e6\" opacity=\"0.7\"/><path d=\"M70 290 Q200 250 330 300\" stroke=\"#e6c26e\" stroke-width=\"2\" stroke-dasharray=\"4 8\" fill=\"none\" opacity=\"0.6\"/><path d=\"M70 82 L72.4 87.6 L78 90 L72.4 92.4 L70 98 L67.6 92.4 L62 90 L67.6 87.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 73 L332.1 77.9 L337 80 L332.1 82.1 L330 87 L327.9 82.1 L323 80 L327.9 77.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M320 314 L321.8 318.2 L326 320 L321.8 321.8 L320 326 L318.2 321.8 L314 320 L318.2 318.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M80 314 L81.8 318.2 L86 320 L81.8 321.8 L80 326 L78.2 321.8 L74 320 L78.2 318.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M200 85 L201.5 88.5 L205 90 L201.5 91.5 L200 95 L198.5 91.5 L195 90 L198.5 88.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQuanti punti vale la cattura del Boccino d'Oro?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nTu in che ruolo giocheresti a Quidditch? 🧹\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #quidditch #boccinodoro #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQuanti punti vale la cattura del Boccino d'Oro?\nA) 10 punti\nB) 150 punti\nC) 100 punti\nD) 50 punti\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

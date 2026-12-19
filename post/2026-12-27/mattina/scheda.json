@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-27",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "aquila, simbolo di Corvonero",
+  "domanda": "Quale animale è il simbolo della casa di *Corvonero*?",
+  "opzioni": [
+    "Aquila",
+    "Corvo",
+    "Gufo",
+    "Falco"
+  ],
+  "corretta": "A",
+  "spiegazione": "L'**aquila**: nei libri il simbolo è lei, anche se il nome della casa fa pensare al corvo!",
+  "spiegazioni": [
+    "Il **corvo** inganna: c'è solo nel nome della casa",
+    "Il **gufo** porta la posta, non è un simbolo",
+    "Il **falco** non è il simbolo di nessuna casa"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"br\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a5a2b\"/></linearGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M240 170 L310 120 L295 150 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M240 176 L332 154 L315 180 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M240 182 L354 188 L335 210 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M240 188 L376 222 L355 240 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M240 194 L398 256 L375 270 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M160 170 L90 120 L105 150 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M160 176 L68 154 L85 180 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M160 182 L46 188 L65 210 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M160 188 L24 222 L45 240 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><path d=\"M160 194 L2 256 L25 270 Z\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><ellipse cx=\"200\" cy=\"215\" rx=\"42\" ry=\"75\" fill=\"url(#br)\" stroke=\"#5a3d22\" stroke-width=\"2\"/><path d=\"M180 280 L200 330 L220 280 Z\" fill=\"#8a5a2b\" stroke=\"#5a3d22\" stroke-width=\"2\"/><circle cx=\"200\" cy=\"135\" r=\"30\" fill=\"#fff1c1\" stroke=\"#5a3d22\" stroke-width=\"2\"/><path d=\"M222 132 L250 142 L224 152 Z\" fill=\"#e6a23a\" stroke=\"#5a3d22\" stroke-width=\"1.5\"/><circle cx=\"210\" cy=\"128\" r=\"5\" fill=\"#1e1e24\"/><path d=\"M70 62 L72.4 67.6 L78 70 L72.4 72.4 L70 78 L67.6 72.4 L62 70 L67.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 63 L332.1 67.9 L337 70 L332.1 72.1 L330 77 L327.9 72.1 L323 70 L327.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M70 324 L71.8 328.2 L76 330 L71.8 331.8 L70 336 L68.2 331.8 L64 330 L68.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 324 L331.8 328.2 L336 330 L331.8 331.8 L330 336 L328.2 331.8 L324 330 L328.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQuale animale è il simbolo della casa di Corvonero?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nTu saresti un buon Corvonero? 🦅\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #corvonero #hogwarts #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQuale animale è il simbolo della casa di Corvonero?\nA) Aquila\nB) Corvo\nC) Gufo\nD) Falco\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

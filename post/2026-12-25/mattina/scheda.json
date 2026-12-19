@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-25",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "secondo nome di Harry: James",
+  "domanda": "Qual è il *secondo nome* di Harry Potter?",
+  "opzioni": [
+    "Arthur",
+    "James",
+    "Sirius",
+    "Albus"
+  ],
+  "corretta": "B",
+  "spiegazione": "**James**, come suo padre: il nome completo è **Harry James Potter**.",
+  "spiegazioni": [
+    "**Arthur** è il nome del papà di Ron",
+    "**Sirius** è il nome del padrino di Harry",
+    "**Albus** è il nome di battesimo di Silente"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><g transform=\"rotate(-6 200 200)\"><rect x=\"80\" y=\"110\" width=\"240\" height=\"170\" rx=\"8\" fill=\"#f3e2b8\" stroke=\"#c9a24d\" stroke-width=\"3\"/><path d=\"M80 118 L200 205 L320 118\" stroke=\"#c9a24d\" stroke-width=\"3\" fill=\"#ead39c\"/><circle cx=\"200\" cy=\"205\" r=\"26\" fill=\"#9e1b22\"/><circle cx=\"200\" cy=\"205\" r=\"18\" fill=\"none\" stroke=\"#c94048\" stroke-width=\"3\"/><path d=\"M192 196 L200 214 L208 196\" stroke=\"#6e1016\" stroke-width=\"3\" fill=\"none\"/><path d=\"M110 250 L180 250 M110 262 L160 262\" stroke=\"#8a6a25\" stroke-width=\"3\" stroke-linecap=\"round\"/></g><path d=\"M270 300 L340 230\" stroke=\"#5a3d22\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M336 234 Q360 200 348 180 Q330 210 336 234 Z\" fill=\"#fff8e6\"/><circle cx=\"270\" cy=\"302\" r=\"4\" fill=\"#2a2a30\"/><path d=\"M70 71 L72.7 77.3 L79 80 L72.7 82.7 L70 89 L67.3 82.7 L61 80 L67.3 77.3 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 83 L332.1 87.9 L337 90 L332.1 92.1 L330 97 L327.9 92.1 L323 90 L327.9 87.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M80 314 L81.8 318.2 L86 320 L81.8 321.8 L80 326 L78.2 321.8 L74 320 L78.2 318.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M200 55 L201.5 58.5 L205 60 L201.5 61.5 L200 65 L198.5 61.5 L195 60 L198.5 58.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 325 L341.5 328.5 L345 330 L341.5 331.5 L340 335 L338.5 331.5 L335 330 L338.5 328.5 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQual è il secondo nome di Harry Potter?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nLo sapevi o ti ha colto di sorpresa? 🎁\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #harrypotterfan #natale #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQual è il secondo nome di Harry Potter?\nA) Arthur\nB) James\nC) Sirius\nD) Albus\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}
