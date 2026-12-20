@@ -191,8 +191,11 @@ def manda_anteprima(chiave, cartella, p, fb_gia_inviato=False):
         return False
     fb = p.get("facebook")
     if fb and not fb_gia_inviato:
+        o = orario_post(p)
+        giorno = "OGGI" if o.date() == ora().date() else GIORNI[o.weekday()].upper() + " " + o.strftime("%d/%m")
         manda_foto(cartella, [fb["immagine"]],
-                   f"📘 Per il gruppo Facebook — {quando}\n(salva l'immagine e copia il testo qui sotto)", chiave)
+                   f"📘 FACEBOOK EXTRA (fuori dal pacchetto) — {giorno} ore {p['orario']}\n"
+                   f"{p['tipo'].upper()}: {p.get('argomento', '')}\n(salva l'immagine e copia il testo qui sotto)"[:1000], chiave)
         tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(fb["testo"])[:4000]})
     return True
 
