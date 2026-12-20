@@ -1,230 +1,236 @@
 [
-  {
-    "data": "2026-12-09",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "conto alla rovescia serie HBO (-16)"
-  },
-  {
-    "data": "2026-12-10",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "casa di Luna Lovegood"
-  },
-  {
-    "data": "2026-12-09",
-    "slot": "manuale",
-    "tipo": "quiz",
-    "argomento": "Wingardium Leviosa (pubblicato a mano)"
-  },
-  {
-    "data": "2026-12-10",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "trailer finale serie HBO: appare Pix"
-  },
-  {
-    "data": "2026-12-11",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Patronus di Hermione"
-  },
-  {
-    "data": "2026-12-11",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "cracker magico di Natale: cappello da ammiraglio e topolini"
-  },
-  {
-    "data": "2026-12-12",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Leotordo, il gufo di Ron"
-  },
-  {
-    "data": "2026-12-12",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "prima mondiale serie HBO a Londra il 16 dicembre"
-  },
-  {
-    "data": "2026-12-13",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Pozione Polisucco"
-  },
-  {
-    "data": "2026-12-13",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "primo film (Pietra Filosofale) torna nella top 10 Prime Video a 25 anni dall'uscita"
-  },
-  {
-    "data": "2026-12-14",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Kreacher, l'elfo domestico dei Black"
-  },
-  {
-    "data": "2026-12-14",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "J.K. Rowling non sarà alla prima di Londra della serie HBO (16 dicembre)"
-  },
-  {
-    "data": "2026-12-15",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade"
-  },
-  {
-    "data": "2026-12-15",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "maglioni di Natale di Molly Weasley: Ron sempre bordeaux, Harry verde smeraldo"
-  },
-  {
-    "data": "2026-12-16",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Mantello dell'Invisibilità, regalo anonimo del primo Natale di Harry"
-  },
-  {
-    "data": "2026-12-16",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Platano Picchiatore piantato l'anno in cui Lupin arrivò a Hogwarts, sopra il passaggio per la Stamberga Strillante"
-  },
-  {
-    "data": "2026-12-17",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "nucleo della bacchetta di Harry: piuma di fenice"
-  },
-  {
-    "data": "2026-12-17",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Ballo del Ceppo la sera di Natale (Calice di Fuoco)"
-  },
-  {
-    "data": "2026-12-17",
-    "slot": "sera",
-    "tipo": "notizia",
-    "argomento": "prime reazioni alla serie HBO dopo la prima mondiale di Londra (16 dicembre)"
-  },
-  {
-    "data": "2026-12-18",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Il Paiolo Magico, ingresso di Diagon Alley"
-  },
-  {
-    "data": "2026-12-18",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "locomotiva dei film dell'Espresso per Hogwarts: Olton Hall (1937), esposta agli studi Warner di Londra"
-  },
-  {
-    "data": "2026-12-19",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Fuffi, il cane a tre teste di Hagrid a guardia della botola"
-  },
-  {
-    "data": "2026-12-21",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "valore del Boccino d'Oro nel Quidditch: 150 punti"
-  },
-  {
-    "data": "2026-12-21",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "conto alla rovescia serie HBO (-4): venerdì 25 alle 9:00"
-  },
-  {
-    "data": "2026-12-22",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "il Frate Grasso, fantasma di Tassorosso"
-  },
-  {
-    "data": "2026-12-22",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Firebolt regalata da Sirius a Natale (Prigioniero di Azkaban), sequestrata dalla McGranitt"
-  },
-  {
-    "data": "2026-12-23",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Felix Felicis, la fortuna liquida"
-  },
-  {
-    "data": "2026-12-23",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Mandragole: il pianto dell'adulta è mortale, servono per curare i pietrificati (Camera dei Segreti)"
-  },
-  {
-    "data": "2026-12-24",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "drago a guardia delle camere più profonde della Gringott"
-  },
-  {
-    "data": "2026-12-24",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Vigilia di Natale a Godric's Hollow (Doni della Morte)"
-  },
-  {
-    "data": "2026-12-25",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "secondo nome di Harry: James"
-  },
-  {
-    "data": "2026-12-25",
-    "slot": "pomeriggio",
-    "tipo": "notizia",
-    "argomento": "serie HBO uscita il 25 dicembre: episodi 1-2, poi ogni lunedì dal 4 gennaio, finale 8 febbraio"
-  },
-  {
-    "data": "2026-12-26",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "colore del Nottetempo: viola, a tre piani"
-  },
-  {
-    "data": "2026-12-26",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "lezione di volo del primo film girata all'Alnwick Castle (Northumberland)"
-  },
-  {
-    "data": "2026-12-27",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "aquila, simbolo di Corvonero"
-  },
-  {
-    "data": "2026-12-27",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "Specchio delle Brame: Erised è desire al contrario, trovato a Natale"
-  },
-  {
-    "data": "2026-12-19",
-    "slot": "pomeriggio",
-    "tipo": "curiosita",
-    "argomento": "primo Natale di Harry a Hogwarts: dai Dursley una moneta da 50 pence, da Hagrid un flauto intagliato"
-  },
-  {
-    "data": "2026-12-20",
-    "slot": "mattina",
-    "tipo": "quiz",
-    "argomento": "Patronus di Piton: una cerva, come quello di Lily"
-  }
+ {
+  "data": "2026-12-09",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "conto alla rovescia serie HBO (-16)"
+ },
+ {
+  "data": "2026-12-10",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "casa di Luna Lovegood"
+ },
+ {
+  "data": "2026-12-09",
+  "slot": "manuale",
+  "tipo": "quiz",
+  "argomento": "Wingardium Leviosa (pubblicato a mano)"
+ },
+ {
+  "data": "2026-12-10",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "trailer finale serie HBO: appare Pix"
+ },
+ {
+  "data": "2026-12-11",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Patronus di Hermione"
+ },
+ {
+  "data": "2026-12-11",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "cracker magico di Natale: cappello da ammiraglio e topolini"
+ },
+ {
+  "data": "2026-12-12",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Leotordo, il gufo di Ron"
+ },
+ {
+  "data": "2026-12-12",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "prima mondiale serie HBO a Londra il 16 dicembre"
+ },
+ {
+  "data": "2026-12-13",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Pozione Polisucco"
+ },
+ {
+  "data": "2026-12-13",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "primo film (Pietra Filosofale) torna nella top 10 Prime Video a 25 anni dall'uscita"
+ },
+ {
+  "data": "2026-12-14",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Kreacher, l'elfo domestico dei Black"
+ },
+ {
+  "data": "2026-12-14",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "J.K. Rowling non sarà alla prima di Londra della serie HBO (16 dicembre)"
+ },
+ {
+  "data": "2026-12-15",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "I Tre Manici di Scopa, il locale di Madama Rosmerta a Hogsmeade"
+ },
+ {
+  "data": "2026-12-15",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "maglioni di Natale di Molly Weasley: Ron sempre bordeaux, Harry verde smeraldo"
+ },
+ {
+  "data": "2026-12-16",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Mantello dell'Invisibilità, regalo anonimo del primo Natale di Harry"
+ },
+ {
+  "data": "2026-12-16",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Platano Picchiatore piantato l'anno in cui Lupin arrivò a Hogwarts, sopra il passaggio per la Stamberga Strillante"
+ },
+ {
+  "data": "2026-12-17",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "nucleo della bacchetta di Harry: piuma di fenice"
+ },
+ {
+  "data": "2026-12-17",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Ballo del Ceppo la sera di Natale (Calice di Fuoco)"
+ },
+ {
+  "data": "2026-12-17",
+  "slot": "sera",
+  "tipo": "notizia",
+  "argomento": "prime reazioni alla serie HBO dopo la prima mondiale di Londra (16 dicembre)"
+ },
+ {
+  "data": "2026-12-18",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Il Paiolo Magico, ingresso di Diagon Alley"
+ },
+ {
+  "data": "2026-12-18",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "locomotiva dei film dell'Espresso per Hogwarts: Olton Hall (1937), esposta agli studi Warner di Londra"
+ },
+ {
+  "data": "2026-12-19",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Fuffi, il cane a tre teste di Hagrid a guardia della botola"
+ },
+ {
+  "data": "2026-12-21",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "valore del Boccino d'Oro nel Quidditch: 150 punti"
+ },
+ {
+  "data": "2026-12-21",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "conto alla rovescia serie HBO (-4): venerdì 25 alle 9:00"
+ },
+ {
+  "data": "2026-12-22",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "il Frate Grasso, fantasma di Tassorosso"
+ },
+ {
+  "data": "2026-12-22",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Firebolt regalata da Sirius a Natale (Prigioniero di Azkaban), sequestrata dalla McGranitt"
+ },
+ {
+  "data": "2026-12-23",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Felix Felicis, la fortuna liquida"
+ },
+ {
+  "data": "2026-12-23",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Mandragole: il pianto dell'adulta è mortale, servono per curare i pietrificati (Camera dei Segreti)"
+ },
+ {
+  "data": "2026-12-24",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "drago a guardia delle camere più profonde della Gringott"
+ },
+ {
+  "data": "2026-12-24",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Vigilia di Natale a Godric's Hollow (Doni della Morte)"
+ },
+ {
+  "data": "2026-12-25",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "secondo nome di Harry: James"
+ },
+ {
+  "data": "2026-12-25",
+  "slot": "pomeriggio",
+  "tipo": "notizia",
+  "argomento": "serie HBO uscita il 25 dicembre: episodi 1-2, poi ogni lunedì dal 4 gennaio, finale 8 febbraio"
+ },
+ {
+  "data": "2026-12-26",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "colore del Nottetempo: viola, a tre piani"
+ },
+ {
+  "data": "2026-12-26",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "lezione di volo del primo film girata all'Alnwick Castle (Northumberland)"
+ },
+ {
+  "data": "2026-12-27",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "aquila, simbolo di Corvonero"
+ },
+ {
+  "data": "2026-12-27",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Specchio delle Brame: Erised è desire al contrario, trovato a Natale"
+ },
+ {
+  "data": "2026-12-19",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "primo Natale di Harry a Hogwarts: dai Dursley una moneta da 50 pence, da Hagrid un flauto intagliato"
+ },
+ {
+  "data": "2026-12-20",
+  "slot": "mattina",
+  "tipo": "quiz",
+  "argomento": "Patronus di Piton: una cerva, come quello di Lily"
+ },
+ {
+  "data": "2026-12-20",
+  "slot": "pomeriggio",
+  "tipo": "curiosita",
+  "argomento": "Natale nella Sala Grande (Pietra Filosofale): dodici altissimi abeti, agrifoglio e vischio"
+ }
 ]
