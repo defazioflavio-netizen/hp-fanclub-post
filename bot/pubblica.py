@@ -349,6 +349,13 @@ def main():
     stato = carica_stato()
     posts = elenca_post()
     leggi_click(stato, posts)
+    rimanda = os.environ.get("RIMANDA_FB", "").strip()
+    if rimanda in posts:
+        cartella, p = posts[rimanda]
+        fb = p.get("facebook")
+        if fb:
+            manda_foto(cartella, [fb["immagine"]], f"📘 Versione Facebook — {p['tipo'].upper()}: {p.get('argomento', '')}"[:1000], rimanda)
+            tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(fb["testo"])[:4000]})
     manda_storie_manuali(stato)
     manda_pacchetto_facebook(stato, posts)
     adesso = ora()

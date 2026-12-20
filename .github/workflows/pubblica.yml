@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"   # ogni 15 minuti ok
   workflow_dispatch:          # pulsante "Run workflow" per lanciarlo a mano
+    inputs:
+      rimanda_fb:
+        description: "Rimanda su Telegram la versione Facebook di un post (es. 2026-12-20/pomeriggio)"
+        required: false
+        default: ""
   push:
     paths:
       - "post/**"             # appena arrivano post nuovi manda subito le anteprime
@@ -34,6 +39,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          RIMANDA_FB: ${{ github.event.inputs.rimanda_fb }}
         run: python bot/pubblica.py
 
       - name: Salva lo stato
