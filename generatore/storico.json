@@ -232,5 +232,11 @@
     "slot": "pomeriggio",
     "tipo": "curiosita",
     "argomento": "Natale nella Sala Grande (Pietra Filosofale): dodici altissimi abeti, agrifoglio e vischio"
+  },
+  {
+    "data": "2026-12-22",
+    "slot": "sera",
+    "tipo": "notizia",
+    "argomento": "docuserie dietro le quinte 'Making Magic' (8 episodi) su HBO Max dal 29 dicembre"
   }
 ]
