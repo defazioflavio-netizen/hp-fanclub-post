@@ -144,11 +144,16 @@
    "fb_inviato": true
   },
   "2026-12-24/pomeriggio": {
+   "anteprima": true,
    "fb_inviato": true
+  },
+  "2026-12-24/vigilia": {
+   "anteprima": true
   },
   "2026-12-25/mattina": {
    "fb_inviato": true
   },
+  "2026-12-25/natale": {},
   "2026-12-25/pomeriggio": {
    "fb_inviato": true
   },
