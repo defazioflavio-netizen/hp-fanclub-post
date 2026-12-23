@@ -371,7 +371,7 @@ def main():
             info["saltato"] = "troppo vecchio"
             continue
         # anteprima Instagram: dalle 20 ore prima (di giorno), così i post della settimana non arrivano tutti insieme
-        vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour < 23 or adesso >= quando - timedelta(hours=2))
+        vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour or adesso >= quando - timedelta(hours=2))
         if not info.get("anteprima") and vicino:
             info["anteprima"] = bool(manda_anteprima(chiave, cartella, p, info.get("fb_inviato", False)))
         if STORIA_AUTOMATICA and info.get("pubblicato") and p.get("storia") and not info.get("storia") and not info.get("storia_errore") \
