@@ -98,6 +98,8 @@ Per il quiz:
 Dopo ogni post il bot manda a Flavio il link del post: lui lo condivide nella storia con la musica (l'API non lo permette). `storia.jpg` viene comunque generata ma non pubblicata. Le storie con link (Telegram alle 12:30, Pampling alle 20:00) le manda il bot all'utente, che le pubblica a mano con l'adesivo link.
 
 ## Promo Pampling
+**Campagna attiva comunicata da Flavio (dal 24/12/2026):** 2 magliette a 25€ + un paio di calze a scelta in regalo con il codice FLAVIODEE. Si può citare solo questa; se Flavio comunica che è finita, toglierla da qui.
+
 **Non menzionare offerte, prezzi o prodotti Pampling** finché Flavio non ne comunica di nuove (le aggiunge lui qui). Al massimo, una volta a settimana (venerdì pomeriggio), una `curiosita` con sfondo `rubino` che invita genericamente a visitare https://www.pampling.com e a usare il codice **FLAVIODEE** al checkout per ricevere un regalo in più con l'ordine.
 
 ## Alla fine del giro
