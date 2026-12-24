@@ -155,7 +155,9 @@
   "2026-12-25/mattina": {
    "fb_inviato": true
   },
-  "2026-12-25/natale": {},
+  "2026-12-25/natale": {
+   "anteprima": true
+  },
   "2026-12-25/pomeriggio": {
    "fb_inviato": true
   },
