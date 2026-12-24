@@ -146,13 +146,15 @@
   },
   "2026-12-24/pomeriggio": {
    "anteprima": true,
-   "fb_inviato": true
+   "fb_inviato": true,
+   "pubblicato": "18146221135618807"
   },
   "2026-12-24/vigilia": {
    "anteprima": true,
    "pubblicato": "18002832333019892"
   },
   "2026-12-25/mattina": {
+   "anteprima": true,
    "fb_inviato": true
   },
   "2026-12-25/natale": {
