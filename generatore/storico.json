@@ -238,5 +238,89 @@
     "slot": "sera",
     "tipo": "notizia",
     "argomento": "docuserie dietro le quinte 'Making Magic' (8 episodi) su HBO Max dal 29 dicembre"
+  },
+  {
+    "data": "2026-12-28",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Grattastinchi, il gatto di Hermione (Serraglio Stregato)"
+  },
+  {
+    "data": "2026-12-28",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "ingresso visitatori del Ministero: cabina telefonica, numero 62442 (MAGIC)"
+  },
+  {
+    "data": "2026-12-29",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "professoressa Pomona Sprite, insegnante di Erbologia"
+  },
+  {
+    "data": "2026-12-29",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Algabranchia della seconda prova del Torneo Tremaghi (Calice di Fuoco)"
+  },
+  {
+    "data": "2026-12-30",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "anno dei G.U.F.O.: il quinto"
+  },
+  {
+    "data": "2026-12-30",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "le 142 scale di Hogwarts che si spostano"
+  },
+  {
+    "data": "2026-12-31",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Thestral che trainano le carrozze di Hogwarts"
+  },
+  {
+    "data": "2026-12-31",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "Tom Riddle nato il 31 dicembre 1926: 100 anni (Principe Mezzosangue)"
+  },
+  {
+    "data": "2027-01-01",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "incantesimo Oblivion: cancella i ricordi (Allock)"
+  },
+  {
+    "data": "2027-01-01",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "promo Pampling: 2 magliette a 25€ + calze in regalo con FLAVIODEE"
+  },
+  {
+    "data": "2027-01-02",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Olivander, il negozio di bacchette di Diagon Alley"
+  },
+  {
+    "data": "2027-01-02",
+    "slot": "pomeriggio",
+    "tipo": "curiosita",
+    "argomento": "nome di Edvige trovato da Harry nella Storia della Magia"
+  },
+  {
+    "data": "2027-01-03",
+    "slot": "mattina",
+    "tipo": "quiz",
+    "argomento": "Molliccio e incantesimo Riddikulus"
+  },
+  {
+    "data": "2027-01-03",
+    "slot": "pomeriggio",
+    "tipo": "notizia",
+    "argomento": "serie HBO: episodio 3 nella notte tra domenica 3 e lunedì 4 gennaio"
   }
 ]
