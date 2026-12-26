@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-03",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Molliccio e incantesimo Riddikulus",
+  "domanda": "Con quale incantesimo si sconfigge un *Molliccio*?",
+  "opzioni": [
+    "Lumos",
+    "Stupeficium",
+    "Riddikulus",
+    "Expecto Patronum"
+  ],
+  "corretta": "C",
+  "spiegazione": "**Riddikulus**: si trasforma la paura in qualcosa di **buffo**, e la risata sconfigge il Molliccio.",
+  "spiegazioni": [
+    "**Lumos** accende la punta della bacchetta",
+    "**Stupeficium** schianta l'avversario",
+    "**Expecto Patronum** scaccia i Dissennatori"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M40 340 L360 340\" stroke=\"#3a4a6e\" stroke-width=\"4\"/><rect x=\"120\" y=\"80\" width=\"160\" height=\"250\" rx=\"6\" fill=\"#5a3d22\" stroke=\"#3a2614\" stroke-width=\"4\"/><path d=\"M110 80 L290 80 L280 62 L120 62 Z\" fill=\"#6e4a2a\" stroke=\"#3a2614\" stroke-width=\"3\"/><rect x=\"132\" y=\"95\" width=\"66\" height=\"220\" rx=\"4\" fill=\"#6e4a2a\" stroke=\"#3a2614\" stroke-width=\"2\"/><path d=\"M202 95 L262 105 L262 305 L202 315 Z\" fill=\"#7a5530\" stroke=\"#3a2614\" stroke-width=\"2\"/><path d=\"M198 95 L202 95 L202 315 L198 315 Z\" fill=\"#1a0f0a\"/><path d=\"M199 100 L201 100 L201 310 L199 310 Z\" fill=\"#ffcf7a\" opacity=\"0.7\"/><circle cx=\"190\" cy=\"205\" r=\"5\" fill=\"#e6c26e\"/><circle cx=\"212\" cy=\"205\" r=\"5\" fill=\"#e6c26e\"/><path d=\"M130 330 L130 345 M270 330 L270 345\" stroke=\"#3a2614\" stroke-width=\"8\"/><path d=\"M95 130 Q85 150 95 170 M80 120 Q66 150 80 180 M305 130 Q315 150 305 170 M320 120 Q334 150 320 180\" stroke=\"#e6c26e\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M150 50 L160 38 M200 46 L200 30 M250 50 L240 38\" stroke=\"#e6c26e\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M70 62 L72.4 67.6 L78 70 L72.4 72.4 L70 78 L67.6 72.4 L62 70 L67.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 63 L332.1 67.9 L337 70 L332.1 72.1 L330 77 L327.9 72.1 L323 70 L327.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M70 324 L71.8 328.2 L76 330 L71.8 331.8 L70 336 L68.2 331.8 L64 330 L68.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 324 L331.8 328.2 L336 330 L331.8 331.8 L330 336 L328.2 331.8 L324 330 L328.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCon quale incantesimo si sconfigge un Molliccio?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nIn cosa si trasformerebbe il tuo Molliccio? 👀\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #molliccio #incantesimi #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCon quale incantesimo si sconfigge un Molliccio?\nA) Lumos\nB) Stupeficium\nC) Riddikulus\nD) Expecto Patronum\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

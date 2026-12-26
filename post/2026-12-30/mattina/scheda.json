@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-30",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "anno dei G.U.F.O.: il quinto",
+  "domanda": "In quale anno a Hogwarts si sostengono i *G.U.F.O.*?",
+  "opzioni": [
+    "Al terzo anno",
+    "Al sesto anno",
+    "Al quinto anno",
+    "Al settimo anno"
+  ],
+  "corretta": "C",
+  "spiegazione": "Al **quinto anno**: dai voti dei G.U.F.O. dipende quali materie si potranno seguire dopo, fino ai **M.A.G.O.**",
+  "spiegazioni": [
+    "Al **terzo** si scelgono le materie facoltative",
+    "Al **sesto** iniziano i corsi per i M.A.G.O.",
+    "Al **settimo** si sostengono i M.A.G.O."
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M95 95 L285 85 L300 320 L110 330 Z\" fill=\"#f5e6c8\" stroke=\"#c9a24d\" stroke-width=\"3\"/><path d=\"M95 95 Q80 100 88 115 L103 112 Z M300 320 Q315 315 308 300 L293 305 Z\" fill=\"#e6d2a6\"/><path d=\"M125 130 L265 123 M127 160 L250 154 M129 190 L268 183 M131 220 L240 214 M133 250 L262 244\" stroke=\"#8a6a25\" stroke-width=\"5\" stroke-linecap=\"round\" opacity=\"0.6\"/><circle cx=\"245\" cy=\"285\" r=\"26\" fill=\"#9e1b22\" stroke=\"#e6c26e\" stroke-width=\"4\"/><path d=\"M232 285 L242 295 L260 275\" stroke=\"#fff1c1\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M70 345 Q60 300 80 290 L105 292 Q120 300 112 345 Z\" fill=\"#1e1e24\" stroke=\"#c9a24d\" stroke-width=\"3\"/><ellipse cx=\"92\" cy=\"292\" rx=\"22\" ry=\"6\" fill=\"#3a3a4a\" stroke=\"#c9a24d\" stroke-width=\"2\"/><path d=\"M95 290 Q150 160 330 60 Q290 140 200 210 Q140 255 95 290 Z\" fill=\"#fff1c1\" stroke=\"#c9a24d\" stroke-width=\"2\"/><path d=\"M95 290 Q190 180 320 70\" stroke=\"#c9a24d\" stroke-width=\"2\" fill=\"none\"/><path d=\"M70 62 L72.4 67.6 L78 70 L72.4 72.4 L70 78 L67.6 72.4 L62 70 L67.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 63 L332.1 67.9 L337 70 L332.1 72.1 L330 77 L327.9 72.1 L323 70 L327.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M70 324 L71.8 328.2 L76 330 L71.8 331.8 L70 336 L68.2 331.8 L64 330 L68.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 324 L331.8 328.2 L336 330 L331.8 331.8 L330 336 L328.2 331.8 L324 330 L328.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nIn quale anno a Hogwarts si sostengono i G.U.F.O.?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nIn quale materia avresti preso Eccezionale? 📜\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #hogwarts #magiaescuola #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nIn quale anno a Hogwarts si sostengono i G.U.F.O.?\nA) Al terzo anno\nB) Al sesto anno\nC) Al quinto anno\nD) Al settimo anno\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

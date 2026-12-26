@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-01",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "incantesimo Oblivion: cancella i ricordi (Allock)",
+  "domanda": "Cosa fa l'incantesimo *Oblivion*?",
+  "opzioni": [
+    "Apre le serrature",
+    "Fa il solletico",
+    "Crea uno scudo",
+    "Cancella i ricordi"
+  ],
+  "corretta": "D",
+  "spiegazione": "**Cancella i ricordi**: Allock voleva usarlo su Harry e Ron, ma la bacchetta rotta di Ron glielo fece **rimbalzare addosso**!",
+  "spiegazioni": [
+    "Le serrature si aprono con **Alohomora**",
+    "Il solletico si fa con **Rictusempra**",
+    "Lo scudo si crea con **Protego**"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M95 320 L250 165\" stroke=\"#5a3d22\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M95 320 L135 280\" stroke=\"#3a2614\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"128\" cy=\"287\" r=\"4\" fill=\"#c9a24d\"/><circle cx=\"114\" cy=\"301\" r=\"4\" fill=\"#c9a24d\"/><circle cx=\"255\" cy=\"160\" r=\"40\" fill=\"url(#cglow)\"/><path d=\"M255 160 Q300 120 270 95 Q240 75 225 110 Q215 140 260 130 Q305 115 315 75\" stroke=\"#dfe6ff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.9\"/><path d=\"M262 152 Q320 150 330 115 Q335 90 310 95\" stroke=\"#dfe6ff\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\"0.6\"/><circle cx=\"315\" cy=\"75\" r=\"8\" fill=\"#dfe6ff\" opacity=\"0.8\"/><circle cx=\"335\" cy=\"60\" r=\"5\" fill=\"#dfe6ff\" opacity=\"0.55\"/><circle cx=\"350\" cy=\"48\" r=\"3\" fill=\"#dfe6ff\" opacity=\"0.35\"/><circle cx=\"310\" cy=\"95\" r=\"5\" fill=\"#dfe6ff\" opacity=\"0.6\"/><rect x=\"150\" y=\"70\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#f5e6c8\" opacity=\"0.5\" transform=\"rotate(-12 173 87)\"/><rect x=\"300\" y=\"190\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#f5e6c8\" opacity=\"0.3\" transform=\"rotate(10 320 205)\"/><rect x=\"220\" y=\"40\" width=\"30\" height=\"22\" rx=\"3\" fill=\"#f5e6c8\" opacity=\"0.18\"/><path d=\"M70 62 L72.4 67.6 L78 70 L72.4 72.4 L70 78 L67.6 72.4 L62 70 L67.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 63 L332.1 67.9 L337 70 L332.1 72.1 L330 77 L327.9 72.1 L323 70 L327.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M70 324 L71.8 328.2 L76 330 L71.8 331.8 L70 336 L68.2 331.8 L64 330 L68.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 324 L331.8 328.2 L336 330 L331.8 331.8 L330 336 L328.2 331.8 L324 330 L328.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCosa fa l'incantesimo Oblivion?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nC'è qualcosa del 2026 che vorresti dimenticare? 😄🎆 Buon anno!\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #incantesimi #capodanno #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCosa fa l'incantesimo Oblivion?\nA) Apre le serrature\nB) Fa il solletico\nC) Crea uno scudo\nD) Cancella i ricordi\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

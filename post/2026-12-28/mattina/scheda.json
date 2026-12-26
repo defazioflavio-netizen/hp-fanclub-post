@@ -1,0 +1,24 @@
+{
+  "data": "2026-12-28",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Grattastinchi, il gatto di Hermione (Serraglio Stregato)",
+  "domanda": "Come si chiama il gatto di *Hermione*?",
+  "opzioni": [
+    "Mrs Purr",
+    "Grattastinchi",
+    "Trevor",
+    "Fierobecco"
+  ],
+  "corretta": "B",
+  "spiegazione": "**Grattastinchi**, il gattone rosso che Hermione compra al **Serraglio Stregato** di Diagon Alley nel terzo libro.",
+  "spiegazioni": [
+    "**Mrs Purr** è la gatta del custode Gazza",
+    "**Trevor** è il rospo di Neville",
+    "**Fierobecco** è l'ippogrifo di Hagrid"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><ellipse cx=\"200\" cy=\"300\" rx=\"120\" ry=\"22\" fill=\"#9e1b22\" opacity=\"0.8\"/><ellipse cx=\"200\" cy=\"292\" rx=\"115\" ry=\"20\" fill=\"#c43a3a\"/><path d=\"M290 280 Q340 260 330 210 Q325 190 312 200 Q318 240 280 262 Z\" fill=\"#c8742e\" stroke=\"#7a3f15\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"240\" rx=\"88\" ry=\"62\" fill=\"#d9853a\" stroke=\"#7a3f15\" stroke-width=\"2\"/><path d=\"M150 230 Q160 215 172 230 M215 210 Q228 196 240 212 M180 262 Q195 250 210 265\" stroke=\"#a85c22\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"160\" r=\"58\" fill=\"#e09442\" stroke=\"#7a3f15\" stroke-width=\"2\"/><path d=\"M150 135 L148 82 L185 112 Z M250 135 L252 82 L215 112 Z\" fill=\"#e09442\" stroke=\"#7a3f15\" stroke-width=\"2\"/><path d=\"M156 125 L155 96 L176 113 Z M244 125 L245 96 L224 113 Z\" fill=\"#f2b9a0\"/><ellipse cx=\"178\" cy=\"155\" rx=\"12\" ry=\"9\" fill=\"#e6c26e\"/><ellipse cx=\"222\" cy=\"155\" rx=\"12\" ry=\"9\" fill=\"#e6c26e\"/><ellipse cx=\"178\" cy=\"155\" rx=\"3\" ry=\"8\" fill=\"#1e1e24\"/><ellipse cx=\"222\" cy=\"155\" rx=\"3\" ry=\"8\" fill=\"#1e1e24\"/><path d=\"M193 175 L207 175 L200 183 Z\" fill=\"#8a3a2a\"/><path d=\"M200 183 Q192 192 184 188 M200 183 Q208 192 216 188\" stroke=\"#7a3f15\" stroke-width=\"2\" fill=\"none\"/><path d=\"M150 178 L112 172 M150 185 L114 190 M250 178 L288 172 M250 185 L286 190\" stroke=\"#fff1c1\" stroke-width=\"1.5\"/><ellipse cx=\"160\" cy=\"290\" rx=\"20\" ry=\"11\" fill=\"#e09442\" stroke=\"#7a3f15\" stroke-width=\"2\"/><ellipse cx=\"240\" cy=\"290\" rx=\"20\" ry=\"11\" fill=\"#e09442\" stroke=\"#7a3f15\" stroke-width=\"2\"/><path d=\"M70 62 L72.4 67.6 L78 70 L72.4 72.4 L70 78 L67.6 72.4 L62 70 L67.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 63 L332.1 67.9 L337 70 L332.1 72.1 L330 77 L327.9 72.1 L323 70 L327.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M70 324 L71.8 328.2 L76 330 L71.8 331.8 L70 336 L68.2 331.8 L64 330 L68.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M330 324 L331.8 328.2 L336 330 L331.8 331.8 L330 336 L328.2 331.8 L324 330 L328.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCome si chiama il gatto di Hermione?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nTu che animale porteresti a Hogwarts? 🐈🦉🐸\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #grattastinchi #hermionegranger #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCome si chiama il gatto di Hermione?\nA) Mrs Purr\nB) Grattastinchi\nC) Trevor\nD) Fierobecco\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}
