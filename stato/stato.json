@@ -3,19 +3,6 @@
  "offset": 365422339,
  "pacchetto_fb": "2026-12-28",
  "post": {
-  "2026-12-09/pomeriggio": {
-   "anteprima": true,
-   "decisione": "ok",
-   "pubblicato": "18253229650310222"
-  },
-  "2026-12-10/mattina": {
-   "anteprima": true,
-   "pubblicato": "18149679244501850"
-  },
-  "2026-12-10/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "18129693806515016"
-  },
   "2026-12-11/mattina": {
    "anteprima": true,
    "pubblicato": "18001174590048581"
@@ -226,19 +213,23 @@
    "anteprima": true,
    "fb_inviato": true
   },
+  "2026-12-31/mezzogiorno": {},
   "2026-12-31/pomeriggio": {},
   "2027-01-01/mattina": {
    "fb_inviato": true
   },
   "2027-01-01/mezzanotte": {},
+  "2027-01-01/mezzogiorno": {},
   "2027-01-01/pomeriggio": {},
   "2027-01-02/mattina": {
    "fb_inviato": true
   },
+  "2027-01-02/mezzogiorno": {},
   "2027-01-02/pomeriggio": {},
   "2027-01-03/mattina": {
    "fb_inviato": true
   },
+  "2027-01-03/mezzogiorno": {},
   "2027-01-03/pomeriggio": {}
  },
  "storie_manuali": {
