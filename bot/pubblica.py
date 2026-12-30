@@ -135,8 +135,43 @@ def leggi_click(stato, posts):
                                               "reply_markup": json.dumps({"inline_keyboard": [[
                                                   {"text": risposta, "callback_data": "x|" + chiave}]]})})
         elif msg and str(msg.get("chat", {}).get("id")) == str(TG_CHAT):
-            if (msg.get("text") or "").strip().lower() in ("/stato", "stato", "/start"):
+            cmd = (msg.get("text") or "").strip().lower().lstrip("/").split("@")[0]
+            if cmd in ("stato", "start"):
                 manda_riepilogo(stato, posts)
+            elif cmd == "instagram":
+                comando_instagram(stato, posts)
+            elif cmd == "oggi":
+                comando_oggi(posts)
+            elif cmd in ("aiuto", "help", "comandi"):
+                avvisa("🤖 <b>Comandi</b>\n/oggi — quiz e post di oggi per Facebook\n"
+                       "/instagram — anteprime Instagram dei prossimi post (una volta sola)\n/stato — elenco dei prossimi post")
+
+
+def comando_oggi(posts):
+    """Manda le versioni Facebook dei post di oggi (quiz, pomeriggio, eventuali extra)."""
+    oggi = ora().date().isoformat()
+    scelti = [(k, c, p) for k, (c, p) in sorted(posts.items(), key=lambda x: orario_post(x[1][1])) if p["data"] == oggi]
+    if not scelti:
+        avvisa("📘 Per oggi non c'è ancora nessun post programmato.")
+        return
+    avvisa(f"📘 <b>FACEBOOK DI OGGI</b>: {len(scelti)} post")
+    for k, c, p in scelti:
+        if not manda_facebook(k, c, p):
+            avvisa(f"(Il post delle {p['orario']} non ha una versione Facebook)")
+
+
+def comando_instagram(stato, posts):
+    """Manda una volta le anteprime Instagram dei post non ancora usciti di oggi e domani (con ✅/❌), poi basta."""
+    adesso = ora()
+    scelti = [(k, c, p) for k, (c, p) in sorted(posts.items(), key=lambda x: orario_post(x[1][1]))
+              if adesso - timedelta(minutes=5) <= orario_post(p) <= adesso + timedelta(hours=36)
+              and not stato["post"].get(k, {}).get("pubblicato")]
+    if not scelti:
+        avvisa("📸 Nessun post Instagram in programma nelle prossime 36 ore.")
+        return
+    avvisa(f"📸 <b>ANTEPRIME INSTAGRAM</b>: {len(scelti)} post (escono da soli all'orario, tocca ❌ per fermarne uno)")
+    for k, c, p in scelti:
+        manda_anteprima(k, c, p, fb_gia_inviato=True)
 
 
 def manda_riepilogo(stato, posts):
@@ -368,6 +403,12 @@ def main():
         raise SystemExit("Mancano i secret TELEGRAM_TOKEN / TELEGRAM_CHAT_ID")
     stato = carica_stato()
     posts = elenca_post()
+    if stato.get("comandi") != 1:  # menu dei comandi nella chat del bot
+        if tg("setMyCommands", {"commands": json.dumps([
+                {"command": "oggi", "description": "Quiz e post di oggi per Facebook"},
+                {"command": "instagram", "description": "Anteprime Instagram dei prossimi post"},
+                {"command": "stato", "description": "Elenco dei prossimi post"}])}):
+            stato["comandi"] = 1
     leggi_click(stato, posts)
     for rimanda in [k.strip() for k in os.environ.get("RIMANDA_FB", "").split(",") if k.strip()]:
         if rimanda in posts and manda_facebook(rimanda, *posts[rimanda]):
