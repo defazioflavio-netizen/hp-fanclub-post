@@ -1,6 +1,6 @@
 {
  "comandi": 1,
- "offset": 365422338,
+ "offset": 365422339,
  "pacchetto_fb": "2026-12-28",
  "post": {
   "2026-12-09/pomeriggio": {
@@ -221,6 +221,7 @@
    "anteprima": true,
    "fb_inviato": true
   },
+  "2026-12-31/capodanno": {},
   "2026-12-31/mattina": {
    "anteprima": true,
    "fb_inviato": true
@@ -229,6 +230,7 @@
   "2027-01-01/mattina": {
    "fb_inviato": true
   },
+  "2027-01-01/mezzanotte": {},
   "2027-01-01/pomeriggio": {},
   "2027-01-02/mattina": {
    "fb_inviato": true
