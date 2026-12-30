@@ -217,34 +217,25 @@
    "pubblicato": "17922689241490674"
   },
   "2026-12-30/pomeriggio": {
-   "anteprima": true,
-   "fb_inviato": true
+   "anteprima": true
   },
   "2026-12-31/mattina": {
    "anteprima": true,
    "fb_inviato": true
   },
-  "2026-12-31/pomeriggio": {
-   "fb_inviato": true
-  },
+  "2026-12-31/pomeriggio": {},
   "2027-01-01/mattina": {
    "fb_inviato": true
   },
-  "2027-01-01/pomeriggio": {
-   "fb_inviato": true
-  },
+  "2027-01-01/pomeriggio": {},
   "2027-01-02/mattina": {
    "fb_inviato": true
   },
-  "2027-01-02/pomeriggio": {
-   "fb_inviato": true
-  },
+  "2027-01-02/pomeriggio": {},
   "2027-01-03/mattina": {
    "fb_inviato": true
   },
-  "2027-01-03/pomeriggio": {
-   "fb_inviato": true
-  }
+  "2027-01-03/pomeriggio": {}
  },
  "storie_manuali": {
   "2026-12-17-20": true,

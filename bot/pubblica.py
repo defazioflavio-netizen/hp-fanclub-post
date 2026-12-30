@@ -31,7 +31,11 @@ GRAPH = "https://graph.facebook.com"
 FINESTRA_ORE = 4
 # Storia automatica (immagine) dopo il post: disattivata, perché l'utente condivide il post vero
 # nella storia (cliccabile e con musica), cosa che l'API di Instagram non permette di fare.
-STORIA_AUTOMATICA = False  # se un post è in ritardo di più di 4 ore non viene più pubblicato
+STORIA_AUTOMATICA = False
+# Su Telegram arriva SOLO il materiale per Facebook: quiz della settimana (domenica) e ogni pomeriggio il post del giorno.
+# Instagram si pubblica da solo, senza anteprime né avvisi (restano solo gli avvisi di errore).
+SOLO_FACEBOOK = True
+ORA_FB_POMERIGGIO = 14  # se un post è in ritardo di più di 4 ore non viene più pubblicato
 
 
 # ------------------------------------------------------------------ utilità
@@ -209,6 +213,18 @@ def link_cliccabili(testo):
 GIORNI = ["Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato", "Domenica"]
 
 
+def manda_facebook(chiave, cartella, p):
+    fb = p.get("facebook")
+    if not fb:
+        return False
+    o = orario_post(p)
+    giorno = "OGGI" if o.date() == ora().date() else GIORNI[o.weekday()].upper() + " " + o.strftime("%d/%m")
+    ok = manda_foto(cartella, [fb["immagine"]],
+                    f"📘 FACEBOOK — {giorno} ore {p['orario']}\n{p['tipo'].upper()}: {p.get('argomento', '')}"[:1000], chiave)
+    tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(fb["testo"])[:4000]})
+    return bool(ok)
+
+
 def manda_pacchetto_facebook(stato, posts):
     """La domenica mattina manda tutti i post Facebook della settimana successiva (lun-dom)."""
     adesso = ora()
@@ -219,23 +235,24 @@ def manda_pacchetto_facebook(stato, posts):
     if stato.get("pacchetto_fb") == sett:
         return
     giorni = {(lunedi + timedelta(days=i)).isoformat() for i in range(7)}
-    scelti = [(k, c, p) for k, (c, p) in sorted(posts.items()) if p["data"] in giorni and p.get("facebook")]
+    scelti = [(k, c, p) for k, (c, p) in sorted(posts.items()) if p["data"] in giorni and p.get("facebook")
+              and (not SOLO_FACEBOOK or p.get("tipo") == "quiz")]
     if not scelti:
         if stato.get("pacchetto_fb_avviso") != sett:
             avvisa("⚠️ Il pacchetto Facebook della settimana non è pronto: i post non sono ancora stati generati.")
             stato["pacchetto_fb_avviso"] = sett
         return
     fine = lunedi + timedelta(days=6)
-    avvisa(f"📘 <b>PACCHETTO FACEBOOK DELLA SETTIMANA</b>\n{lunedi.strftime('%d/%m')} – {fine.strftime('%d/%m')}: "
-           f"{len(scelti)} post.\n\nPer ognuno: salva l'immagine, copia il testo e programmalo nel gruppo "
-           "(Crea post → icona calendario → data e ora indicate).")
+    avvisa(f"📘 <b>QUIZ DEL BUONGIORNO DELLA SETTIMANA</b>\n{lunedi.strftime('%d/%m')} – {fine.strftime('%d/%m')}: "
+           f"{len(scelti)} quiz.\n\nPer ognuno: salva l'immagine, copia il testo e programmalo nel gruppo "
+           "(Crea post → icona calendario → data e ora indicate). Le notizie del pomeriggio ti arrivano giorno per giorno.")
     for k, cartella, p in scelti:
         g = GIORNI[orario_post(p).weekday()]
         quando = f"{g} {orario_post(p).strftime('%d/%m')} ore {p['orario']}"
         manda_foto(cartella, [p["facebook"]["immagine"]], f"📅 {quando} — {p['tipo'].upper()}: {p.get('argomento', '')}"[:1000], k)
         tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(p["facebook"]["testo"])[:4000]})
         stato["post"].setdefault(k, {})["fb_inviato"] = True
-    avvisa("✅ Fine del pacchetto. Se esce una notizia importante durante la settimana, ti arriva un post extra.")
+    avvisa("✅ Fine dei quiz della settimana.")
     stato["pacchetto_fb"] = sett
 
 
@@ -352,14 +369,11 @@ def main():
     stato = carica_stato()
     posts = elenca_post()
     leggi_click(stato, posts)
-    rimanda = os.environ.get("RIMANDA_FB", "").strip()
-    if rimanda in posts:
-        cartella, p = posts[rimanda]
-        fb = p.get("facebook")
-        if fb:
-            manda_foto(cartella, [fb["immagine"]], f"📘 Versione Facebook — {p['tipo'].upper()}: {p.get('argomento', '')}"[:1000], rimanda)
-            tg("sendMessage", {"chat_id": TG_CHAT, "text": link_cliccabili(fb["testo"])[:4000]})
-    manda_storie_manuali(stato)
+    for rimanda in [k.strip() for k in os.environ.get("RIMANDA_FB", "").split(",") if k.strip()]:
+        if rimanda in posts and manda_facebook(rimanda, *posts[rimanda]):
+            stato["post"].setdefault(rimanda, {})["fb_inviato"] = True
+    if not SOLO_FACEBOOK:
+        manda_storie_manuali(stato)
     manda_pacchetto_facebook(stato, posts)
     adesso = ora()
 
@@ -372,7 +386,15 @@ def main():
             continue
         # anteprima Instagram: dalle 20 ore prima (di giorno), così i post della settimana non arrivano tutti insieme
         vicino = adesso >= quando - timedelta(hours=20) and (8 <= adesso.hour or adesso >= quando - timedelta(hours=2))
-        if not info.get("anteprima") and vicino:
+        if SOLO_FACEBOOK:
+            # quiz: arrivano col pacchetto della domenica (se mancano, la sera prima); altri post: il giorno stesso dal pomeriggio
+            if p.get("tipo") == "quiz":
+                da = quando - timedelta(hours=11)
+            else:
+                da = min(quando - timedelta(hours=1), quando.replace(hour=ORA_FB_POMERIGGIO, minute=0))
+            if not info.get("fb_inviato") and da <= adesso <= quando + timedelta(hours=2) and 7 <= adesso.hour:
+                info["fb_inviato"] = manda_facebook(chiave, cartella, p) or info.get("fb_inviato", False)
+        elif not info.get("anteprima") and vicino:
             info["anteprima"] = bool(manda_anteprima(chiave, cartella, p, info.get("fb_inviato", False)))
         if STORIA_AUTOMATICA and info.get("pubblicato") and p.get("storia") and not info.get("storia") and not info.get("storia_errore") \
                 and adesso <= quando + timedelta(hours=FINESTRA_ORE) and IG_TOKEN \
@@ -397,8 +419,9 @@ def main():
             try:
                 media_id, link = pubblica_instagram(chiave, p)
                 info["pubblicato"] = media_id
-                avvisa(f"🎉 Pubblicato su Instagram: <b>{p['tipo']}</b> {p.get('argomento', '')}\n{link}")
-                if link:
+                if not SOLO_FACEBOOK:
+                    avvisa(f"🎉 Pubblicato su Instagram: <b>{p['tipo']}</b> {p.get('argomento', '')}\n{link}")
+                if link and not SOLO_FACEBOOK:
                     tg("sendMessage", {"chat_id": TG_CHAT, "parse_mode": "HTML", "disable_web_page_preview": True,
                                        "text": ("📱 <b>Condividi il post nella storia</b>\n"
                                                 f"1️⃣ Apri il post: {link}\n"
