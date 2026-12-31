@@ -1,260 +1,260 @@
 {
-  "comandi": 1,
-  "offset": 365422339,
-  "pacchetto_fb": "2026-12-28",
-  "post": {
-    "2026-12-11/mattina": {
-      "anteprima": true,
-      "pubblicato": "18001174590048581"
-    },
-    "2026-12-11/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18120176963087207"
-    },
-    "2026-12-12/mattina": {
-      "anteprima": true,
-      "pubblicato": "17959866390336628"
-    },
-    "2026-12-12/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18109932053339078"
-    },
-    "2026-12-13/mattina": {
-      "anteprima": true,
-      "pubblicato": "17876417553648051"
-    },
-    "2026-12-13/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "17884005585633045"
-    },
-    "2026-12-14/mattina": {
-      "anteprima": true,
-      "pubblicato": "18149830528605988"
-    },
-    "2026-12-14/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "17995254657109404"
-    },
-    "2026-12-15/mattina": {
-      "anteprima": true,
-      "pubblicato": "18349283827287340",
-      "storia": "17943555687124842"
-    },
-    "2026-12-15/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18424105537080056"
-    },
-    "2026-12-16/mattina": {
-      "anteprima": true,
-      "pubblicato": "18028413830934069"
-    },
-    "2026-12-16/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18658014628012771"
-    },
-    "2026-12-16/promo": {
-      "anteprima": true,
-      "decisione": "ok",
-      "pubblicato": "18444110923194748"
-    },
-    "2026-12-17/mattina": {
-      "anteprima": true,
-      "pubblicato": "18097789865682702"
-    },
-    "2026-12-17/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18120732050115009"
-    },
-    "2026-12-17/sera": {
-      "anteprima": true,
-      "pubblicato": "17971582557211492"
-    },
-    "2026-12-18/mattina": {
-      "anteprima": true,
-      "pubblicato": "18102241364124235"
-    },
-    "2026-12-18/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "18363281842171608"
-    },
-    "2026-12-19/mattina": {
-      "anteprima": true,
-      "pubblicato": "18138793462835011"
-    },
-    "2026-12-19/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "17967018666256490"
-    },
-    "2026-12-20/mattina": {
-      "anteprima": true,
-      "pubblicato": "18098416190279031"
-    },
-    "2026-12-20/pomeriggio": {
-      "anteprima": true,
-      "pubblicato": "17898853830433582"
-    },
-    "2026-12-21/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17998675095114915"
-    },
-    "2026-12-21/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17908221918609173"
-    },
-    "2026-12-22/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17964727545269234"
-    },
-    "2026-12-22/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18106301879062960"
-    },
-    "2026-12-22/sera": {
-      "anteprima": true,
-      "saltato": "fuori orario"
-    },
-    "2026-12-23/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18108442604029246"
-    },
-    "2026-12-23/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17922083943557055"
-    },
-    "2026-12-24/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18119240693631553"
-    },
-    "2026-12-24/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18146221135618807"
-    },
-    "2026-12-24/vigilia": {
-      "anteprima": true,
-      "pubblicato": "18002832333019892"
-    },
-    "2026-12-25/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18521183881100453"
-    },
-    "2026-12-25/natale": {
-      "anteprima": true,
-      "pubblicato": "17960084493037346"
-    },
-    "2026-12-25/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18154578022560183"
-    },
-    "2026-12-26/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18123640304590521"
-    },
-    "2026-12-26/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18124225046089562"
-    },
-    "2026-12-27/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18117628643267824"
-    },
-    "2026-12-27/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18175440544474910"
-    },
-    "2026-12-28/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18002416694833765"
-    },
-    "2026-12-28/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17922170874498975"
-    },
-    "2026-12-29/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18136010494835915"
-    },
-    "2026-12-29/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18103007162121297"
-    },
-    "2026-12-29/sera": {
-      "anteprima": true,
-      "saltato": "fuori orario"
-    },
-    "2026-12-30/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17922689241490674"
-    },
-    "2026-12-30/pomeriggio": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "18120814004161007"
-    },
-    "2026-12-31/capodanno": {
-      "pubblicato": "18123665228088922"
-    },
-    "2026-12-31/mattina": {
-      "anteprima": true,
-      "fb_inviato": true,
-      "pubblicato": "17961288294032883"
-    },
-    "2026-12-31/mezzogiorno": {
-      "pubblicato": "18175750510468171"
-    },
-    "2026-12-31/pomeriggio": {
-      "fb_inviato": true,
-      "pubblicato": "18115755014232091"
-    },
-    "2027-01-01/mattina": {
-      "fb_inviato": true
-    },
-    "2027-01-01/mezzanotte": {
-      "pubblicato": "18015546755778789"
-    },
-    "2027-01-01/mezzogiorno": {
-      "fb_inviato": true
-    },
-    "2027-01-01/pomeriggio": {},
-    "2027-01-02/mattina": {
-      "fb_inviato": true
-    },
-    "2027-01-02/mezzogiorno": {
-      "fb_inviato": true
-    },
-    "2027-01-02/pomeriggio": {},
-    "2027-01-03/mattina": {
-      "fb_inviato": true
-    },
-    "2027-01-03/mezzogiorno": {
-      "fb_inviato": true
-    },
-    "2027-01-03/pomeriggio": {}
+ "comandi": 1,
+ "offset": 365422339,
+ "pacchetto_fb": "2026-12-28",
+ "post": {
+  "2026-12-11/mattina": {
+   "anteprima": true,
+   "pubblicato": "18001174590048581"
   },
-  "storie_manuali": {
-    "2026-12-17-20": true,
-    "2026-12-19-20": true,
-    "2026-12-20-12": true,
-    "2026-12-26-20": true,
-    "2026-12-28-20": true,
-    "2026-12-30-12": true
-  }
+  "2026-12-11/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18120176963087207"
+  },
+  "2026-12-12/mattina": {
+   "anteprima": true,
+   "pubblicato": "17959866390336628"
+  },
+  "2026-12-12/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18109932053339078"
+  },
+  "2026-12-13/mattina": {
+   "anteprima": true,
+   "pubblicato": "17876417553648051"
+  },
+  "2026-12-13/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "17884005585633045"
+  },
+  "2026-12-14/mattina": {
+   "anteprima": true,
+   "pubblicato": "18149830528605988"
+  },
+  "2026-12-14/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "17995254657109404"
+  },
+  "2026-12-15/mattina": {
+   "anteprima": true,
+   "pubblicato": "18349283827287340",
+   "storia": "17943555687124842"
+  },
+  "2026-12-15/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18424105537080056"
+  },
+  "2026-12-16/mattina": {
+   "anteprima": true,
+   "pubblicato": "18028413830934069"
+  },
+  "2026-12-16/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18658014628012771"
+  },
+  "2026-12-16/promo": {
+   "anteprima": true,
+   "decisione": "ok",
+   "pubblicato": "18444110923194748"
+  },
+  "2026-12-17/mattina": {
+   "anteprima": true,
+   "pubblicato": "18097789865682702"
+  },
+  "2026-12-17/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18120732050115009"
+  },
+  "2026-12-17/sera": {
+   "anteprima": true,
+   "pubblicato": "17971582557211492"
+  },
+  "2026-12-18/mattina": {
+   "anteprima": true,
+   "pubblicato": "18102241364124235"
+  },
+  "2026-12-18/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "18363281842171608"
+  },
+  "2026-12-19/mattina": {
+   "anteprima": true,
+   "pubblicato": "18138793462835011"
+  },
+  "2026-12-19/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "17967018666256490"
+  },
+  "2026-12-20/mattina": {
+   "anteprima": true,
+   "pubblicato": "18098416190279031"
+  },
+  "2026-12-20/pomeriggio": {
+   "anteprima": true,
+   "pubblicato": "17898853830433582"
+  },
+  "2026-12-21/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17998675095114915"
+  },
+  "2026-12-21/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17908221918609173"
+  },
+  "2026-12-22/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17964727545269234"
+  },
+  "2026-12-22/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18106301879062960"
+  },
+  "2026-12-22/sera": {
+   "anteprima": true,
+   "saltato": "fuori orario"
+  },
+  "2026-12-23/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18108442604029246"
+  },
+  "2026-12-23/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17922083943557055"
+  },
+  "2026-12-24/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18119240693631553"
+  },
+  "2026-12-24/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18146221135618807"
+  },
+  "2026-12-24/vigilia": {
+   "anteprima": true,
+   "pubblicato": "18002832333019892"
+  },
+  "2026-12-25/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18521183881100453"
+  },
+  "2026-12-25/natale": {
+   "anteprima": true,
+   "pubblicato": "17960084493037346"
+  },
+  "2026-12-25/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18154578022560183"
+  },
+  "2026-12-26/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18123640304590521"
+  },
+  "2026-12-26/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18124225046089562"
+  },
+  "2026-12-27/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18117628643267824"
+  },
+  "2026-12-27/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18175440544474910"
+  },
+  "2026-12-28/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18002416694833765"
+  },
+  "2026-12-28/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17922170874498975"
+  },
+  "2026-12-29/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18136010494835915"
+  },
+  "2026-12-29/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18103007162121297"
+  },
+  "2026-12-29/sera": {
+   "anteprima": true,
+   "saltato": "fuori orario"
+  },
+  "2026-12-30/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17922689241490674"
+  },
+  "2026-12-30/pomeriggio": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "18120814004161007"
+  },
+  "2026-12-31/capodanno": {
+   "pubblicato": "18123665228088922"
+  },
+  "2026-12-31/mattina": {
+   "anteprima": true,
+   "fb_inviato": true,
+   "pubblicato": "17961288294032883"
+  },
+  "2026-12-31/mezzogiorno": {
+   "pubblicato": "18175750510468171"
+  },
+  "2026-12-31/pomeriggio": {
+   "fb_inviato": true,
+   "pubblicato": "18115755014232091"
+  },
+  "2027-01-01/mattina": {
+   "fb_inviato": true
+  },
+  "2027-01-01/mezzanotte": {
+   "pubblicato": "18015546755778789"
+  },
+  "2027-01-01/mezzogiorno": {
+   "fb_inviato": true
+  },
+  "2027-01-01/pomeriggio": {},
+  "2027-01-02/mattina": {
+   "fb_inviato": true
+  },
+  "2027-01-02/mezzogiorno": {
+   "fb_inviato": true
+  },
+  "2027-01-02/pomeriggio": {},
+  "2027-01-03/mattina": {
+   "fb_inviato": true
+  },
+  "2027-01-03/mezzogiorno": {
+   "fb_inviato": true
+  },
+  "2027-01-03/pomeriggio": {}
+ },
+ "storie_manuali": {
+  "2026-12-17-20": true,
+  "2026-12-19-20": true,
+  "2026-12-20-12": true,
+  "2026-12-26-20": true,
+  "2026-12-28-20": true,
+  "2026-12-30-12": true
+ }
 }
