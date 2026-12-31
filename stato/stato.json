@@ -209,14 +209,20 @@
    "fb_inviato": true,
    "pubblicato": "18120814004161007"
   },
-  "2026-12-31/capodanno": {},
+  "2026-12-31/capodanno": {
+   "pubblicato": "18123665228088922"
+  },
   "2026-12-31/mattina": {
    "anteprima": true,
    "fb_inviato": true,
    "pubblicato": "17961288294032883"
   },
-  "2026-12-31/mezzogiorno": {},
-  "2026-12-31/pomeriggio": {},
+  "2026-12-31/mezzogiorno": {
+   "pubblicato": "18175750510468171"
+  },
+  "2026-12-31/pomeriggio": {
+   "fb_inviato": true
+  },
   "2027-01-01/mattina": {
    "fb_inviato": true
   },
