@@ -227,7 +227,9 @@
   "2027-01-01/mattina": {
    "fb_inviato": true
   },
-  "2027-01-01/mezzanotte": {},
+  "2027-01-01/mezzanotte": {
+   "pubblicato": "18015546755778789"
+  },
   "2027-01-01/mezzogiorno": {},
   "2027-01-01/pomeriggio": {},
   "2027-01-02/mattina": {
