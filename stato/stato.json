@@ -3,64 +3,6 @@
  "offset": 365422339,
  "pacchetto_fb": "2026-12-28",
  "post": {
-  "2026-12-11/mattina": {
-   "anteprima": true,
-   "pubblicato": "18001174590048581"
-  },
-  "2026-12-11/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "18120176963087207"
-  },
-  "2026-12-12/mattina": {
-   "anteprima": true,
-   "pubblicato": "17959866390336628"
-  },
-  "2026-12-12/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "18109932053339078"
-  },
-  "2026-12-13/mattina": {
-   "anteprima": true,
-   "pubblicato": "17876417553648051"
-  },
-  "2026-12-13/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "17884005585633045"
-  },
-  "2026-12-14/mattina": {
-   "anteprima": true,
-   "pubblicato": "18149830528605988"
-  },
-  "2026-12-14/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "17995254657109404"
-  },
-  "2026-12-15/mattina": {
-   "anteprima": true,
-   "pubblicato": "18349283827287340",
-   "storia": "17943555687124842"
-  },
-  "2026-12-15/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "18424105537080056"
-  },
-  "2026-12-16/mattina": {
-   "anteprima": true,
-   "pubblicato": "18028413830934069"
-  },
-  "2026-12-16/pomeriggio": {
-   "anteprima": true,
-   "pubblicato": "18658014628012771"
-  },
-  "2026-12-16/promo": {
-   "anteprima": true,
-   "decisione": "ok",
-   "pubblicato": "18444110923194748"
-  },
-  "2026-12-17/mattina": {
-   "anteprima": true,
-   "pubblicato": "18097789865682702"
-  },
   "2026-12-17/pomeriggio": {
    "anteprima": true,
    "pubblicato": "18120732050115009"
@@ -253,7 +195,21 @@
   "2027-01-03/mezzogiorno": {
    "fb_inviato": true
   },
-  "2027-01-03/pomeriggio": {}
+  "2027-01-03/pomeriggio": {},
+  "2027-01-04/mattina": {},
+  "2027-01-04/pomeriggio": {},
+  "2027-01-05/mattina": {},
+  "2027-01-05/pomeriggio": {},
+  "2027-01-06/mattina": {},
+  "2027-01-06/pomeriggio": {},
+  "2027-01-07/mattina": {},
+  "2027-01-07/pomeriggio": {},
+  "2027-01-08/mattina": {},
+  "2027-01-08/pomeriggio": {},
+  "2027-01-09/mattina": {},
+  "2027-01-09/pomeriggio": {},
+  "2027-01-10/mattina": {},
+  "2027-01-10/pomeriggio": {}
  },
  "storie_manuali": {
   "2026-12-17-20": true,
