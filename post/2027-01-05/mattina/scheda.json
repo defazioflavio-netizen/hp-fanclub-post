@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-05",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Fierobecco è un Ippogrifo",
+  "domanda": "Che creatura magica è *Fierobecco*?",
+  "opzioni": [
+    "Thestral",
+    "Grifone",
+    "Drago",
+    "Ippogrifo"
+  ],
+  "corretta": "D",
+  "spiegazione": "Metà cavallo e metà aquila: per avvicinarsi bisogna prima fare **un inchino**.",
+  "spiegazioni": [
+    "**Thestral**: cavalli alati visibili a pochi",
+    "**Grifone**: metà aquila e metà leone",
+    "**Drago**: come quelli del Torneo Tremaghi"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M250 70 Q320 150 230 300 L215 292 Q270 170 250 70 Z\" fill=\"#cfd6e6\"/><path d=\"M250 70 Q180 160 215 292 L230 300 Q200 190 250 70 Z\" fill=\"#9aa6bf\"/><path d=\"M222 296 L195 350\" stroke=\"#e6c26e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M240 110 Q222 190 222 290\" stroke=\"#6e7a94\" stroke-width=\"3\" fill=\"none\"/><path d=\"M236 140 L210 160 M232 180 L206 198 M228 220 L205 236 M244 150 L270 168 M238 195 L262 212 M232 240 L252 256\" stroke=\"#6e7a94\" stroke-width=\"2\"/><path d=\"M100 260 q-14 -30 10 -40 q24 10 10 40 z\" fill=\"#e6c26e\" opacity=\"0.8\"/><path d=\"M118 300 q-14 -30 10 -40 q24 10 10 40 z\" fill=\"#e6c26e\" opacity=\"0.6\"/><path d=\"M95 150 l-8 -22 M110 146 l0 -24 M125 150 l8 -22\" stroke=\"#e6c26e\" stroke-width=\"6\" stroke-linecap=\"round\" opacity=\"0.8\"/><circle cx=\"110\" cy=\"160\" r=\"10\" fill=\"#e6c26e\" opacity=\"0.8\"/><path d=\"M60 62 L62.4 67.6 L68 70 L62.4 72.4 L60 78 L57.6 72.4 L52 70 L57.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 63 L342.1 67.9 L347 70 L342.1 72.1 L340 77 L337.9 72.1 L333 70 L337.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M62 324 L63.8 328.2 L68 330 L63.8 331.8 L62 336 L60.2 331.8 L56 330 L60.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M338 324 L339.8 328.2 L344 330 L339.8 331.8 L338 336 L336.2 331.8 L332 330 L336.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nChe creatura magica è Fierobecco?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nAvresti il coraggio di fare l'inchino? 🪶\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #fierobecco #creaturemagiche #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nChe creatura magica è Fierobecco?\nA) Thestral\nB) Grifone\nC) Drago\nD) Ippogrifo\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

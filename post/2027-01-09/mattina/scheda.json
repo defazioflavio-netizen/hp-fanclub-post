@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-09",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Remus Lupin, professore di Difesa contro le Arti Oscure al terzo anno",
+  "domanda": "Chi insegna Difesa contro le Arti Oscure al *terzo anno*?",
+  "opzioni": [
+    "Raptor",
+    "Allock",
+    "Moody",
+    "Lupin"
+  ],
+  "corretta": "D",
+  "spiegazione": "**Remus Lupin**, che proprio quell'anno insegna a Harry l'incanto **Patronus**.",
+  "spiegazioni": [
+    "**Raptor** la insegna al primo anno",
+    "**Allock** la insegna al secondo anno",
+    "**Moody** (o chi ne prende il posto) al quarto"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M90 110 L200 130 L310 110 L310 300 L200 320 L90 300 Z\" fill=\"#2e1e3e\" stroke=\"#e6c26e\" stroke-width=\"4\"/><path d=\"M200 130 L200 320\" stroke=\"#e6c26e\" stroke-width=\"3\"/><path d=\"M104 128 L190 144 L190 302 L104 288 Z\" fill=\"#f3e6c4\"/><path d=\"M210 144 L296 128 L296 288 L210 302 Z\" fill=\"#f3e6c4\"/><path d=\"M117 160 L178 170 M117 180 L178 190 M117 200 L170 209 M117 220 L178 230 M117 240 L165 248\" stroke=\"#8a6a25\" stroke-width=\"3\"/><path d=\"M253 170 L283 180 L280 222 Q270 250 253 260 Q236 250 226 222 L223 180 Z\" fill=\"#9e1b22\" stroke=\"#c9a24d\" stroke-width=\"3\"/><path d=\"M253 190 L253 240 M236 212 L270 212\" stroke=\"#fff1c1\" stroke-width=\"4\"/><path d=\"M150 90 L330 50\" stroke=\"#5a3d22\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M150 90 L185 82\" stroke=\"#3a2614\" stroke-width=\"11\" stroke-linecap=\"round\"/><circle cx=\"336\" cy=\"48\" r=\"20\" fill=\"url(#cglow)\"/><path d=\"M336 36 L339.6 44.4 L348 48 L339.6 51.6 L336 60 L332.4 51.6 L324 48 L332.4 44.4 Z\" fill=\"#fff1c1\" opacity=\"1\"/><path d=\"M60 62 L62.4 67.6 L68 70 L62.4 72.4 L60 78 L57.6 72.4 L52 70 L57.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 63 L342.1 67.9 L347 70 L342.1 72.1 L340 77 L337.9 72.1 L333 70 L337.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M62 324 L63.8 328.2 L68 330 L63.8 331.8 L62 336 L60.2 331.8 L56 330 L60.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M338 324 L339.8 328.2 L344 330 L339.8 331.8 L338 336 L336.2 331.8 L332 330 L336.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nChi insegna Difesa contro le Arti Oscure al terzo anno?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nQual è stato il tuo professore preferito? 🛡️\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #lupin #artioscure #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nChi insegna Difesa contro le Arti Oscure al terzo anno?\nA) Raptor\nB) Allock\nC) Moody\nD) Lupin\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

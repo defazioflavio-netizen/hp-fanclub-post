@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-08",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "figurine delle Cioccorane (la prima di Harry è Silente)",
+  "domanda": "Cosa si trova in ogni *Cioccorana*?",
+  "opzioni": [
+    "Una figurina",
+    "Una caramella",
+    "Una moneta d'oro",
+    "Una piuma"
+  ],
+  "corretta": "A",
+  "spiegazione": "Una **figurina** di maghi e streghe famosi: la prima di Harry, sul treno, è di **Silente**.",
+  "spiegazioni": [
+    "Le **Gelatine Tuttigusti+1** sono un'altra cosa",
+    "Le **monete d'oro** sono i Galeoni",
+    "Le **Piume di Zucchero** si comprano a Mielandia"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M110 320 L110 200 L160 160 L210 200 L210 320 Z\" fill=\"#5a2a6e\" stroke=\"#e6c26e\" stroke-width=\"4\"/><path d=\"M110 200 L210 200\" stroke=\"#e6c26e\" stroke-width=\"3\"/><circle cx=\"160\" cy=\"255\" r=\"22\" fill=\"none\" stroke=\"#e6c26e\" stroke-width=\"3\"/><path d=\"M148 255 L158 265 L174 246\" stroke=\"#e6c26e\" stroke-width=\"4\" fill=\"none\"/><g transform=\"rotate(12 280 220)\"><rect x=\"220\" y=\"130\" width=\"120\" height=\"170\" rx=\"10\" fill=\"#fff1c1\" stroke=\"#c9a24d\" stroke-width=\"4\"/><rect x=\"234\" y=\"146\" width=\"92\" height=\"100\" rx=\"6\" fill=\"#1b2a4e\"/><path d=\"M280 164 L289.6 186.4 L312 196 L289.6 205.6 L280 228 L270.4 205.6 L248 196 L270.4 186.4 Z\" fill=\"#e6c26e\" opacity=\"1\"/><path d=\"M240 266 L320 266 M250 282 L310 282\" stroke=\"#8a6a25\" stroke-width=\"5\" stroke-linecap=\"round\"/></g><path d=\"M86 152 L100 140 M100 176 L80 176\" stroke=\"#e6c26e\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M60 62 L62.4 67.6 L68 70 L62.4 72.4 L60 78 L57.6 72.4 L52 70 L57.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 63 L342.1 67.9 L347 70 L342.1 72.1 L340 77 L337.9 72.1 L333 70 L337.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M62 324 L63.8 328.2 L68 330 L63.8 331.8 L62 336 L60.2 331.8 L56 330 L60.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M338 324 L339.8 328.2 L344 330 L339.8 331.8 L338 336 L336.2 331.8 L332 330 L336.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCosa si trova in ogni Cioccorana?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nHai mai collezionato figurine? 🐸\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #cioccorane #dolcimagici #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCosa si trova in ogni Cioccorana?\nA) Una figurina\nB) Una caramella\nC) Una moneta d'oro\nD) Una piuma\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

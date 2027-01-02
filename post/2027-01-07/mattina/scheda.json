@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-07",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Giratempo di Hermione al terzo anno",
+  "domanda": "Cosa usa Hermione per seguire *più lezioni* insieme?",
+  "opzioni": [
+    "Passaporta",
+    "Pensatoio",
+    "Giratempo",
+    "Ricordella"
+  ],
+  "corretta": "C",
+  "spiegazione": "Un **Giratempo**, avuto con il permesso della McGranitt: ogni giro della clessidra porta indietro di **un'ora**.",
+  "spiegazioni": [
+    "**Passaporta**: trasporta chi la tocca",
+    "**Pensatoio**: serve a rivedere i ricordi",
+    "**Ricordella**: diventa rossa se dimentichi qualcosa"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><path d=\"M200 20 Q170 50 200 80\" stroke=\"url(#gold)\" stroke-width=\"3\" fill=\"none\"/><path d=\"M200 20 Q230 50 200 80\" stroke=\"url(#gold)\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"200\" cy=\"210\" r=\"120\" fill=\"none\" stroke=\"url(#gold)\" stroke-width=\"10\"/><ellipse cx=\"200\" cy=\"210\" rx=\"120\" ry=\"40\" fill=\"none\" stroke=\"url(#gold)\" stroke-width=\"6\" transform=\"rotate(-30 200 210)\"/><circle cx=\"200\" cy=\"90\" r=\"10\" fill=\"none\" stroke=\"url(#gold)\" stroke-width=\"5\"/><path d=\"M160 140 L240 140 L240 148 L212 208 L240 268 L240 276 L160 276 L160 268 L188 208 L160 148 Z\" fill=\"#ffffff\" opacity=\"0.18\" stroke=\"#fff1c1\" stroke-width=\"3\"/><path d=\"M172 152 L228 152 L204 200 L196 200 Z\" fill=\"#e6c26e\"/><path d=\"M196 216 L204 216 L206 250 L226 266 L174 266 L194 250 Z\" fill=\"#e6c26e\"/><path d=\"M150 136 L250 136 M150 280 L250 280\" stroke=\"url(#gold)\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M60 62 L62.4 67.6 L68 70 L62.4 72.4 L60 78 L57.6 72.4 L52 70 L57.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 63 L342.1 67.9 L347 70 L342.1 72.1 L340 77 L337.9 72.1 L333 70 L337.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M62 324 L63.8 328.2 L68 330 L63.8 331.8 L62 336 L60.2 331.8 L56 330 L60.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M338 324 L339.8 328.2 L344 330 L339.8 331.8 L338 336 L336.2 331.8 L332 330 L336.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nCosa usa Hermione per seguire più lezioni insieme?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nTu per cosa useresti un Giratempo? ⏳\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #giratempo #hermione #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nCosa usa Hermione per seguire più lezioni insieme?\nA) Passaporta\nB) Pensatoio\nC) Giratempo\nD) Ricordella\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}

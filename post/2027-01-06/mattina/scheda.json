@@ -1,0 +1,24 @@
+{
+  "data": "2027-01-06",
+  "slot": "mattina",
+  "orario": "07:30",
+  "tipo": "quiz",
+  "argomento": "Sibilla Cooman, insegnante di Divinazione",
+  "domanda": "Quale materia insegna la professoressa *Cooman*?",
+  "opzioni": [
+    "Aritmanzia",
+    "Divinazione",
+    "Astronomia",
+    "Rune Antiche"
+  ],
+  "corretta": "B",
+  "spiegazione": "Sibilla Cooman legge il futuro nelle **sfere di cristallo** e nelle **foglie di tè**.",
+  "spiegazioni": [
+    "**Aritmanzia** la insegna la prof. Vector",
+    "**Astronomia** è della professoressa Sinistra",
+    "**Rune Antiche** studia antichi alfabeti magici"
+  ],
+  "illustrazione_svg": "<svg viewBox=\"0 0 400 400\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gold\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff1c1\"/><stop offset=\"0.5\" stop-color=\"#e6c26e\"/><stop offset=\"1\" stop-color=\"#8a6a25\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.5\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"cglow\"><stop offset=\"0\" stop-color=\"#ffcf7a\" stop-opacity=\"0.7\"/><stop offset=\"1\" stop-color=\"#ffcf7a\" stop-opacity=\"0\"/></radialGradient></defs><circle cx=\"200\" cy=\"200\" r=\"190\" fill=\"url(#glow)\"/><circle cx=\"200\" cy=\"200\" r=\"150\" fill=\"#1b2a4e\" opacity=\"0.6\"/><ellipse cx=\"200\" cy=\"330\" rx=\"120\" ry=\"12\" fill=\"#0a0816\" opacity=\"0.5\"/><path d=\"M150 320 L170 270 L230 270 L250 320 Z\" fill=\"#5a3d22\" stroke=\"#3a2614\" stroke-width=\"3\"/><circle cx=\"200\" cy=\"190\" r=\"90\" fill=\"#7cc0f2\" opacity=\"0.25\"/><circle cx=\"200\" cy=\"190\" r=\"86\" fill=\"none\" stroke=\"#cfe8ff\" stroke-width=\"3\" opacity=\"0.7\"/><path d=\"M150 170 Q190 130 240 160 Q200 190 160 215 Q210 230 250 205\" stroke=\"#fff1c1\" stroke-width=\"4\" fill=\"none\" opacity=\"0.7\"/><circle cx=\"172\" cy=\"155\" r=\"14\" fill=\"#ffffff\" opacity=\"0.6\"/><path d=\"M262 300 L330 300 Q326 336 296 338 Q266 336 262 300 Z\" fill=\"#fff1c1\"/><path d=\"M330 308 Q346 312 336 324\" stroke=\"#fff1c1\" stroke-width=\"5\" fill=\"none\"/><ellipse cx=\"296\" cy=\"342\" rx=\"42\" ry=\"6\" fill=\"#e6c26e\"/><circle cx=\"288\" cy=\"306\" r=\"3\" fill=\"#5a3d22\"/><circle cx=\"302\" cy=\"308\" r=\"2\" fill=\"#5a3d22\"/><path d=\"M60 62 L62.4 67.6 L68 70 L62.4 72.4 L60 78 L57.6 72.4 L52 70 L57.6 67.6 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M340 63 L342.1 67.9 L347 70 L342.1 72.1 L340 77 L337.9 72.1 L333 70 L337.9 67.9 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M62 324 L63.8 328.2 L68 330 L63.8 331.8 L62 336 L60.2 331.8 L56 330 L60.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/><path d=\"M338 324 L339.8 328.2 L344 330 L339.8 331.8 L338 336 L336.2 331.8 L332 330 L336.2 328.2 Z\" fill=\"#fff1c1\" opacity=\"0.9\"/></svg>",
+  "didascalia_ig": "☕ Quiz del buongiorno! ✨\n\nQuale materia insegna la professoressa Cooman?\nScrivi la tua risposta nei commenti PRIMA di scorrere 👇\nPoi scorri ➡️ per scoprire se hai indovinato!\n\nTu credi alle profezie? 🔮\n\n🔔 Segui @harry_potter_fanclub_italiano per un nuovo quiz ogni mattina\n\n#harrypotter #harrypotteritalia #divinazione #hogwarts #quizharrypotter",
+  "didascalia_fb": "☕ QUIZ DEL BUONGIORNO ✨\n\nQuale materia insegna la professoressa Cooman?\nA) Aritmanzia\nB) Divinazione\nC) Astronomia\nD) Rune Antiche\n\nA, B, C o D? Scrivi la tua risposta nei commenti 👇\n\n📸 La risposta la trovi sul nostro Instagram! 👉 https://www.instagram.com/harry_potter_fanclub_italiano\n\nSeguici anche lì: ogni mattina un nuovo quiz e ogni pomeriggio curiosità e notizie 🪄"
+}
